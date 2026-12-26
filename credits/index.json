@@ -33,11 +33,11 @@
  },
  {
   "part": "audio",
-  "title": "Kokoro-82M v1.1-zh 语音模型（sherpa-onnx int8 版），说话人 5",
+  "title": "Kokoro-82M v1.1-zh 语音模型（sherpa-onnx int8 版），说话人 45",
   "author": "hexgrad；k2-fsa sherpa-onnx 转换",
   "url": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh",
   "license": "Apache-2.0",
-  "modified": "用 tools/voice.py 离线合成全部中文语音（public/voice/*.m4a），0.9 倍速、去静音、响度对齐"
+  "modified": "用 tools/voice.py 离线合成全部中文语音（public/voice/*.m4a），正常语速、去头尾静音、响度对齐 -16 LUFS、峰值 ≤ -1.5 dBFS，个别字用同音字纠正读音"
  },
  {
   "part": "audio",
