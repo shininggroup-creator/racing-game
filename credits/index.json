@@ -1,0 +1,764 @@
+[
+ {
+  "part": "aqua",
+  "title": "海底隧道（玻璃拱、肋条、路面、焦散、沙地、礁石、海带、光柱、气泡、水色）和程序小鱼群（梅鲷、倒吊、沙丁鱼、鲹、笛鲷）",
+  "author": "本项目自己用代码生成",
+  "url": "",
+  "license": "自有，无外部素材",
+  "modified": "全部程序生成，不下载任何贴图或模型；海洋动物模型的出处见 public/sea/sea.json 和对应的 credits 文件"
+ },
+ {
+  "part": "audio",
+  "title": "座头鲸歌声（阿拉斯加，原速录音）",
+  "author": "NOAA PMEL Acoustics Program",
+  "url": "https://pmel.noaa.gov/acoustics/whales/sounds/sounds_akhump.html",
+  "license": "公有领域（NOAA PMEL：public information, may be distributed freely；注明来源 NOAA PMEL Acoustics Program 和网址）",
+  "modified": "截取 24 秒、去低频噪声、降噪、淡入淡出、转 AAC（public/snd/whale.m4a）"
+ },
+ {
+  "part": "audio",
+  "title": "large-crowd-medium-distance-stereo（看台人声）",
+  "author": "eguobyte",
+  "url": "https://commons.wikimedia.org/wiki/File:360703_eguobyte_large-crowd-medium-distance-stereo.wav",
+  "license": "CC0 1.0",
+  "modified": "截取 25 秒做成无缝循环、高通 120Hz、响度对齐、转 AAC（public/snd/crowd.m4a）"
+ },
+ {
+  "part": "audio",
+  "title": "applause-2（掌声）",
+  "author": "Sandermotions",
+  "url": "https://commons.wikimedia.org/wiki/File:277021_sandermotions_applause-2.wav",
+  "license": "CC0 1.0",
+  "modified": "截取 6.2 秒、尾巴淡出、响度对齐、转 AAC（public/snd/applause.m4a）"
+ },
+ {
+  "part": "audio",
+  "title": "Kokoro-82M v1.1-zh 语音模型（sherpa-onnx int8 版），说话人 5",
+  "author": "hexgrad；k2-fsa sherpa-onnx 转换",
+  "url": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh",
+  "license": "Apache-2.0",
+  "modified": "用 tools/voice.py 离线合成全部中文语音（public/voice/*.m4a），0.9 倍速、去静音、响度对齐"
+ },
+ {
+  "part": "audio",
+  "title": "引擎声、轮胎、风、海浪、泡泡、混响、提示音、终点小号、背景音乐",
+  "author": "本游戏自己写的合成程序（src/audio.js、src/audio/*.js）",
+  "url": "",
+  "license": "本项目自有",
+  "modified": "实时合成，没有用别人的录音"
+ },
+ {
+  "part": "circuit",
+  "title": "岛屿树 1（远近的大树）",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/island_tree_01",
+  "license": "CC0",
+  "modified": "模型渲染成树木面片图集，或减面压缩成 rocks.glb；贴图缩小转 webp"
+ },
+ {
+  "part": "circuit",
+  "title": "岛屿树 2",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/island_tree_02",
+  "license": "CC0",
+  "modified": "模型渲染成树木面片图集，或减面压缩成 rocks.glb；贴图缩小转 webp"
+ },
+ {
+  "part": "circuit",
+  "title": "蓝花楹树（换色当桉树用）",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/jacaranda_tree",
+  "license": "CC0",
+  "modified": "模型渲染成树木面片图集，或减面压缩成 rocks.glb；贴图缩小转 webp"
+ },
+ {
+  "part": "circuit",
+  "title": "灌木",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/searsia_lucida",
+  "license": "CC0",
+  "modified": "模型渲染成树木面片图集，或减面压缩成 rocks.glb；贴图缩小转 webp"
+ },
+ {
+  "part": "circuit",
+  "title": "岩石",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/rock_07",
+  "license": "CC0",
+  "modified": "模型渲染成树木面片图集，或减面压缩成 rocks.glb；贴图缩小转 webp"
+ },
+ {
+  "part": "circuit",
+  "title": "岩壁石块",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/rock_face_01",
+  "license": "CC0",
+  "modified": "模型渲染成树木面片图集，或减面压缩成 rocks.glb；贴图缩小转 webp"
+ },
+ {
+  "part": "circuit",
+  "title": "崖壁贴图（地面岩石、山洞口崖面）",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/cliff_side",
+  "license": "CC0",
+  "modified": "模型渲染成树木面片图集，或减面压缩成 rocks.glb；贴图缩小转 webp"
+ },
+ {
+  "part": "circuit",
+  "title": "砾石贴图（缓冲区砾石）",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/gravel_floor",
+  "license": "CC0",
+  "modified": "模型渲染成树木面片图集，或减面压缩成 rocks.glb；贴图缩小转 webp"
+ },
+ {
+  "part": "circuit",
+  "title": "赛道、看台、维修区、起跑架、大屏、护栏、海面、远山、观众点阵等",
+  "author": "本项目自己用代码生成",
+  "url": "",
+  "license": "自有",
+  "modified": "程序生成"
+ },
+ {
+  "part": "mountain",
+  "title": "岩壁 3（隧道爆破岩面、洞口岩脸）",
+  "author": "Dario Barresi（拍摄）、Rico Cilliers（处理），Poly Haven",
+  "url": "https://polyhaven.com/a/rock_face_03",
+  "license": "CC0",
+  "modified": "颜色、法线、粗糙度三张图缩小转 webp：rockface_c / rockface_n / rockface_r"
+ },
+ {
+  "part": "mountain",
+  "title": "蕨类 2（洞口植物）",
+  "author": "Poly Haven",
+  "url": "https://polyhaven.com/a/fern_02",
+  "license": "CC0",
+  "modified": "颜色图和透明图合成一张带透明的 webp：fern_c"
+ },
+ {
+  "part": "mountain",
+  "title": "隧道标志、深度牌、瓷砖、出口小人图案",
+  "author": "本项目自绘（代码画布生成）",
+  "url": "",
+  "license": "本项目",
+  "modified": "无外部素材"
+ },
+ {
+  "part": "cars",
+  "title": "安静的电动轿车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "wintrez",
+  "url": "https://sketchfab.com/3d-models/tesla-m3-model-3a602469d7874d1397efa67182198705",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "意大利敞篷跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "vicent091036 (via three.js examples ferrari.glb)",
+  "url": "https://sketchfab.com/3d-models/57bf6cc56931426e87494f554df1dab6",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "德国大尾翼跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Karol Miklas",
+  "url": "https://sketchfab.com/3d-models/free-1975-porsche-911-930-turbo-8568d9d14a994b9cae59499f0dbed21e",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "美国长车头跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Harri3D",
+  "url": "https://sketchfab.com/3d-models/corvette-stingray-edabade6d6074197ba73a52809e398a4",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "日本街头赛车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Lexyc16",
+  "url": "https://sketchfab.com/3d-models/nissan-skyline-r34-gt-r-ff8fb2251dfa4bb9979e7022c5a6666c",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "日本弯道小跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Lexyc16",
+  "url": "https://sketchfab.com/3d-models/mazda-rx-7-fd-d35ff630df614771b82e7b2f59035b1e",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "美国大马力跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "dmitry04",
+  "url": "https://sketchfab.com/3d-models/dodge-viper-2010-feb6d7152f23488a96e23ed34e29c3b9",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "德国流线型跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Yan Carvalho",
+  "url": "https://sketchfab.com/3d-models/mercedes-benz-amg-gt-661dcab94455463784651a3ebc63cfb9",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "瑞典超级跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "RongstadJ",
+  "url": "https://sketchfab.com/3d-models/koenigsegg-agera-rs-a30e098257254fcfa1323f2841e26d13",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "意大利优雅跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "lazercar",
+  "url": "https://sketchfab.com/3d-models/alfa-romeo-competizione-8c-f866f83f56c94bb282481053420ee6d4",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "美国肌肉跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "andikapratamaw",
+  "url": "https://sketchfab.com/3d-models/chevrolet-camaro-ss-2009-e0dc72a58f01413b8b9ba67e2bd09344",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "美国老式肌肉车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Artem P",
+  "url": "https://sketchfab.com/3d-models/dodge-challenger-1970-915d29c2e6af4ef8a48a93337835f3c8",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "意大利楔形跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Lexyc16",
+  "url": "https://sketchfab.com/3d-models/2021-lamborghini-countach-lpi-800-4-d76b94884432422b966d1a7f8815afb5",
+  "license": "CC BY-NC 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "意大利宽体跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "tiedtke",
+  "url": "https://sketchfab.com/3d-models/lamborghini-diablo-sv-95-free-asset-2b332bf284534c35b4ed39f31039accd",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "德国方盒子小车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Lexyc16",
+  "url": "https://sketchfab.com/3d-models/bmw-m3-coupe-e30-1986-8fa21fe97a6042a2a09e0b09fd546b91",
+  "license": "CC BY-NC 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "意大利尖头跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Desiccated_Lemon",
+  "url": "https://sketchfab.com/3d-models/free-lamborghini-gallardo-2004-e6a7d7e98f4c46ca841eb930184b0f09",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "德国专业比赛赛车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "mrDiG",
+  "url": "https://sketchfab.com/3d-models/porsche-911-gt3-r-2019-bd46472ba1244653810e4e03f219af1a",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "日本超级跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "TGRRRR",
+  "url": "https://sketchfab.com/3d-models/nissan-gt-r-2008-red-c8cd27c3c8cf4e2d86da031f1e98f8c8",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "英国蝴蝶门跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Márcio Meireles",
+  "url": "https://sketchfab.com/3d-models/mclaren-570s-coupe-869feee8011d4803894318f6f0ddf2c6",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "意大利大嘴巴跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Marcos Gigena",
+  "url": "https://sketchfab.com/3d-models/maserati-granturismo-mc-stradale-c4aa1cf6461048e3b75a77ff027f90c6",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "日本弹出大灯跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Lexyc16",
+  "url": "https://sketchfab.com/3d-models/honda-nsx-1990-1cc15628a00a4739a6b6c01128927c8d",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "德国赛车引擎跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "hashikemu",
+  "url": "https://sketchfab.com/3d-models/mercedes-amg-project-one-287716b5aeb24b0b934452526827eb52",
+  "license": "CC BY-NC 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "日本方头四驱车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Lexyc16",
+  "url": "https://sketchfab.com/3d-models/nissan-skyline-r32-gt-r-8810e677eca543a6b840cf67dd064aa4",
+  "license": "CC BY-NC 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "德国中置四驱跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "IPfuentes",
+  "url": "https://sketchfab.com/3d-models/audi-r8-3d-model-d999506c52cf4313aad5220f4af2da6c",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "美国电动敞篷车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "metarex.4d",
+  "url": "https://sketchfab.com/3d-models/tesla-roadster-2020-1fbf29e297bd4a17ac39a00a378441d8",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "德国鸥翼门老爷车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Lexyc16",
+  "url": "https://sketchfab.com/3d-models/mercedes-benz-300-sl-gullwing-505241c829c540a4921533000736904e",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "意大利侧鳃跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Lexyc16",
+  "url": "https://sketchfab.com/3d-models/ferrari-testarossa-82b38bec977044be82822ce598abafc6",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "法国超快跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Abdul.Hannan",
+  "url": "https://sketchfab.com/3d-models/bugatti-veyron-164-f5e9b76a11604276aacd468c8332f4ea",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "日本老式小跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "Lexyc16",
+  "url": "https://sketchfab.com/3d-models/nissan-fairlady-z-s30240z-1978-0d9286ebb8cc426e993e1d398b874a34",
+  "license": "CC BY-NC 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "cars",
+  "title": "意大利四排气跑车（3D 车模型（已去掉车标和品牌字样，重新加工））",
+  "author": "jpo1703",
+  "url": "https://sketchfab.com/3d-models/pagani-zonda-c12-de954b33bc8e4552903f98941ae41be2",
+  "license": "CC BY 4.0",
+  "modified": "减面、去车标、换材质、改尺寸"
+ },
+ {
+  "part": "sea",
+  "title": "蓝鲸（Blue Whale - Textured）",
+  "author": "Bohdan Lvov",
+  "url": "https://sketchfab.com/3d-models/blue-whale-textured-d24d19021c724c3a9134eebcb76b0e0f",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "虎鲸（Female Orca）",
+  "author": "neurodolphin",
+  "url": "https://sketchfab.com/3d-models/female-orca-e5eb46758cd242efabe49954cdd16980",
+  "license": "CC BY-NC 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "宽吻海豚（Game-Ready dolphin (Swimming)）",
+  "author": "Allie2k",
+  "url": "https://sketchfab.com/3d-models/game-ready-dolphin-swimming-b621ec8894734bc79c04338edff3cd0d",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "大白鲨（Great White Shark）",
+  "author": "Mateus Schwaab",
+  "url": "https://sketchfab.com/3d-models/great-white-shark-e4f107a6d87b424fb165aba9a53d0665",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "双髻鲨（Model 73A - Great Hammerhead Shark）",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-73a-great-hammerhead-shark-77d52f2b0e084fe7bcefbc86b920f080",
+  "license": "CC BY-NC 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "礁鲨（Model 54A - Caribbean Reef Shark）",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-54a-caribbean-reef-shark-210302e0e0e74c36834fb00aaa14c7c2",
+  "license": "CC BY-NC 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "平背海龟（Model 53A - Flatback Sea Turtle）",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-53a-flatback-sea-turtle-442372b7f02b4730882d41d959726156",
+  "license": "CC BY-NC 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "鹦嘴鱼（Knobsnout Parrotfish, Scarus ovifrons）",
+  "author": "ffish.asia / floraZia.com",
+  "url": "https://sketchfab.com/3d-models/knobsnout-parrotfish-scarus-ovifrons-dac672386dd741af8485fcab811b9db4",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "狮子鱼（Luna Lionfish, Pterois lunulata）",
+  "author": "ffish.asia / floraZia.com",
+  "url": "https://sketchfab.com/3d-models/luna-lionfish-pterois-lunulata-701f33ba0db84058900232bf7ee91fec",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "梭子鱼（Red Barracuda, Sphyraena pinguis）",
+  "author": "ffish.asia / floraZia.com",
+  "url": "https://sketchfab.com/3d-models/red-barracuda-sphyraena-pinguis-8771a3aa9d1a40a19e31a45da2b4e2ef",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "海月水母（Simple Moon Jellyfish (Baked Animation)）",
+  "author": "n-",
+  "url": "https://sketchfab.com/3d-models/simple-moon-jellyfish-baked-animation-3d911c511f2744ec9bfb99d46d2d6e14",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "招潮蟹（Dancing Crab - Uca Mjoebergi）",
+  "author": "Bohdan Lvov",
+  "url": "https://sketchfab.com/3d-models/dancing-crab-uca-mjoebergi-280863886fee409ab3c8168f07caa89f",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "海星（Starfish - Low Poly/Animated/PBR/Free）",
+  "author": "Wanna Be Thor",
+  "url": "https://sketchfab.com/3d-models/starfish-low-polyanimatedpbrfree-85eaf9ad00124684bdad9e7d3f1ff880",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "脑珊瑚（Brain Coral - Platygyra daedalea）",
+  "author": "jordanmakesmaps",
+  "url": "https://sketchfab.com/3d-models/brain-coral-platygyra-daedalea-0e9aa3ac05034dba8ebd3d0b8f24357a",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "杯形珊瑚（Pocillopora Damicornis）",
+  "author": "The Smithsonian Institution",
+  "url": "https://sketchfab.com/3d-models/pocillopora-damicornis-925b1db06f1d407f8bbca23d91031049",
+  "license": "CC0"
+ },
+ {
+  "part": "sea",
+  "title": "鸟巢珊瑚（Seriatopora hystrix）",
+  "author": "The Smithsonian Institution",
+  "url": "https://sketchfab.com/3d-models/seriatopora-hystrix-b6be88ce19e14e5bb038918d111430d5",
+  "license": "CC0"
+ },
+ {
+  "part": "sea",
+  "title": "花边珊瑚（Stylaster sanguineus）",
+  "author": "The Smithsonian Institution",
+  "url": "https://sketchfab.com/3d-models/stylaster-sanguineus-4f1ddd8352944d16bf3b821b3e71b473",
+  "license": "CC0"
+ },
+ {
+  "part": "sea",
+  "title": "海藻（Claret Tall Seaweed）",
+  "author": "Ben Laret",
+  "url": "https://sketchfab.com/3d-models/claret-tall-seaweed-6a07131b52b34d8992861d3c3ba82a29",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "沉船（Wreck of cruise ship, Saudi Red Sea Coast）",
+  "author": "Sircher",
+  "url": "https://sketchfab.com/3d-models/wreck-of-cruise-ship-saudi-red-sea-coast-0c3b206157764a358fb2b16e4d90f0b3",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "鲸鲨（Whale Shark 3D Model）",
+  "author": "CanYuTsai",
+  "url": "https://sketchfab.com/3d-models/whale-shark-3d-modelzip-f9a2d0397d79403b82c57a2df59732d5",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "南露脊鲸（Model 55A - Southern Right Whale）",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-55a-southern-right-whale-3bddfdfafc6c43758df9b94bc9e0fe9e",
+  "license": "CC BY-NC 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "虎鲨（Tiger Shark）",
+  "author": "cebraVFX",
+  "url": "https://sketchfab.com/3d-models/tiger-shark-8a19770317984b4a9628934acd587a67",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "灰鲭鲨（Model 62A - Shortfin Mako Shark）",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-62a-shortfin-mako-d5727703d975454893724ea58d195ddf",
+  "license": "CC BY-NC 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "黑鳍鲨（Model 9A - Blacktip Shark）",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-9a-blacktip-shark-3bdfcf9c47134d4b9dc9888963622be9",
+  "license": "CC BY-NC 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "蝠鲼（Model 84A - Manta Ray Feeding）",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-84a-manta-ray-feeding-7dfe925693d24f7395ea8166c3de042c",
+  "license": "CC BY-NC 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "魟鱼（Common Stingray）",
+  "author": "Ian Christopher",
+  "url": "https://sketchfab.com/3d-models/common-stingray-87fc0c78eafa4a9f95b5739d9b9a23c0",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "绿海龟（Model 46A - Green sea turtle with shark bite）",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-46a-subadult-green-sea-turtle-79d10dc4aa45412ca40f7cf6f099230c",
+  "license": "CC BY-NC 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "棱皮龟（Model 72A - Juvenile Leatherback Sea Turtle）",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-74a-juvenile-leatherback-sea-turtle-820022879ce84a8fab0b95994fd2e6c7",
+  "license": "CC BY-NC 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "宽吻海豚（Model 61A - Bottlenose Dolphin）",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-61a-bottlenose-dolphin-2ec20f15b08c4c2fb16e4df5d837b893",
+  "license": "CC BY-NC 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "斑海豹（Dotted White Seal - Free Giveaway）",
+  "author": "Kugatsu Tsukai 3D Models Hub",
+  "url": "https://sketchfab.com/3d-models/dotted-white-seal-free-giveaway-676115a924214e8289b9e03fb9b9a4ab",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "金枪鱼（Tuna）",
+  "author": "Carlos.Maciel",
+  "url": "https://sketchfab.com/3d-models/tuna-9f13325cce744c29b5c3bf28ead2a8e6",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "石斑鱼（Black Grouper）",
+  "author": "jrshah",
+  "url": "https://sketchfab.com/3d-models/black-grouper-69df7327a3f14e0e8d222bd5b94b76d3",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "翻车鱼（Sunfish / Poisson Lune）",
+  "author": "Batton",
+  "url": "https://sketchfab.com/3d-models/sunfish-poisson-lune-73fa95c5743845e58a2686da7a1f247e",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "美洲鳗鲡（Model 71A - American Eel）",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-71a-american-eel-222b6b95698a438da7562d44766376c3",
+  "license": "CC BY-NC 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "鲭鱼（Mackerel）",
+  "author": "Amy Scott-Murray",
+  "url": "https://sketchfab.com/3d-models/mackerel-4e73d0ba00744cd7af781ff44637b0a7",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "小丑鱼（Clownfish）",
+  "author": "zixisun02",
+  "url": "https://sketchfab.com/3d-models/clownfish-47ba2679d91a4f14b3fc0bf8e3805af5",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "粉蓝倒吊（Powder Blue Tang）",
+  "author": "raptorhazel",
+  "url": "https://sketchfab.com/3d-models/powder-blue-tang-69f490fa9b4e4bf08f1132bc88b4c707",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "黄倒吊（Oxidane - Yellow Tang）",
+  "author": "JayNme",
+  "url": "https://sketchfab.com/3d-models/oxidane-yellow-tang-5750f70ac6734728b0eb3ed81de9bb2d",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "帝王神仙鱼（Regal angelfish）",
+  "author": "rubykamen",
+  "url": "https://sketchfab.com/3d-models/regal-angelfish-9d803acdd8dd4e4ca00d3f2dfff1e318",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "钻嘴鱼（Copperband Butterflyfish）",
+  "author": "Dsanchez13",
+  "url": "https://sketchfab.com/3d-models/copperband-butterflyfish-f96d04dc6ccb4fe4861622ea24fae361",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "沙丁鱼（Sardine Swim）",
+  "author": "Drake",
+  "url": "https://sketchfab.com/3d-models/sardine-swim-1c006b4427184eaba81d95d55ccf343b",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "海马（Seahorse）",
+  "author": "Rigsters",
+  "url": "https://sketchfab.com/3d-models/seahorse-2651aa6a55944f34abdd12f29dcf99a2",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "非洲企鹅（Black-footed Penguin）",
+  "author": "Innovation Studio",
+  "url": "https://sketchfab.com/3d-models/black-footed-penguin-b10454cd501d4d7187842f471de153b7",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "小蓝企鹅（Little Blue Penguin / Kororā）",
+  "author": "Auckland Museum",
+  "url": "https://sketchfab.com/3d-models/little-blue-penguin-korora-8a58020139cf43bc821bfdfa01e13208",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "章鱼（Octopus）",
+  "author": "alfredonicolasalarcon",
+  "url": "https://sketchfab.com/3d-models/octopus-3e08df9bc33f462bafe1fb42110e8e88",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "鹦鹉螺（Nautilus 3D Model）",
+  "author": "Skache",
+  "url": "https://sketchfab.com/3d-models/nautilus-3d-model-3588500d9a9e410497f8cd97d9863ccb",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "水母（Jellyfish_001）",
+  "author": "n-",
+  "url": "https://sketchfab.com/3d-models/jellyfish-001-d89af687535340609df38ef3325b285a",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "水晶水母（Crystal Jellyfish (Leptomedusae)）",
+  "author": "n-",
+  "url": "https://sketchfab.com/3d-models/crystal-jellyfish-leptomedusae-38ac0d91213d447eb3366f615298ce8f",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "海胆（Red Sea Urchin Small）",
+  "author": "ADamAReese",
+  "url": "https://sketchfab.com/3d-models/red-sea-urchin-small-2adc33a3a8c74a3c8759745c46c612ff",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "海蛞蝓（Sea Slug — Chromodoris Annae）",
+  "author": "NestaEric",
+  "url": "https://sketchfab.com/3d-models/sea-slug-chromodoris-annae-c24c299cd3df4b13b3bfb01b0d4120da",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "海螺（Sea shell）",
+  "author": "blenderboom",
+  "url": "https://sketchfab.com/3d-models/sea-shell-742a5f4a7bc84abe8d0c645cdb411cc8",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "叶状珊瑚（Pavona Coral）",
+  "author": "CaptainObvious",
+  "url": "https://sketchfab.com/3d-models/pavona-coral-56651863b1a34eaa9f9255716ca7a2df",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "海绵和珊瑚（Coral Piece）",
+  "author": "Sharon Kunne",
+  "url": "https://sketchfab.com/3d-models/coral-piece-bd879158d2c9496fa40eb9a8fd8e75f8",
+  "license": "CC BY 4.0"
+ },
+ {
+  "part": "sea",
+  "title": "卷叶海藻（Claret Wiggle Seaweed）",
+  "author": "Ben Laret",
+  "url": "https://sketchfab.com/3d-models/claret-wiggle-seaweed-3f11b36110704b38abafc624a8e99d9c",
+  "license": "CC BY 4.0"
+ }
+]
