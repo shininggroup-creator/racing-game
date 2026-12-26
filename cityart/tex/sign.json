@@ -1,0 +1,305 @@
+{
+  "c": "sign.webp",
+  "w": 2048,
+  "h": 2048,
+  "cells": [
+    {
+      "id": "clayton_rd",
+      "type": "street",
+      "x": 8,
+      "y": 8,
+      "w": 1008,
+      "h": 144,
+      "mw": 1.5,
+      "mh": 0.22,
+      "text": "Clayton Rd"
+    },
+    {
+      "id": "centre_rd",
+      "type": "street",
+      "x": 1032,
+      "y": 8,
+      "w": 1008,
+      "h": 144,
+      "mw": 1.5,
+      "mh": 0.22,
+      "text": "Centre Rd"
+    },
+    {
+      "id": "wellington_rd",
+      "type": "street",
+      "x": 8,
+      "y": 168,
+      "w": 1008,
+      "h": 144,
+      "mw": 1.5,
+      "mh": 0.22,
+      "text": "Wellington Rd"
+    },
+    {
+      "id": "princes_hwy",
+      "type": "street",
+      "x": 1032,
+      "y": 168,
+      "w": 1008,
+      "h": 144,
+      "mw": 1.5,
+      "mh": 0.22,
+      "text": "Princes Hwy"
+    },
+    {
+      "id": "springvale_rd",
+      "type": "street",
+      "x": 8,
+      "y": 328,
+      "w": 1008,
+      "h": 144,
+      "mw": 1.5,
+      "mh": 0.22,
+      "text": "Springvale Rd"
+    },
+    {
+      "id": "police_rd",
+      "type": "street",
+      "x": 1032,
+      "y": 328,
+      "w": 1008,
+      "h": 144,
+      "mw": 1.5,
+      "mh": 0.22,
+      "text": "Police Rd"
+    },
+    {
+      "id": "north_rd",
+      "type": "street",
+      "x": 8,
+      "y": 488,
+      "w": 1008,
+      "h": 144,
+      "mw": 1.5,
+      "mh": 0.22,
+      "text": "North Rd"
+    },
+    {
+      "id": "wanda_st",
+      "type": "street",
+      "x": 1032,
+      "y": 488,
+      "w": 1008,
+      "h": 144,
+      "mw": 1.5,
+      "mh": 0.22,
+      "text": "Wanda St"
+    },
+    {
+      "id": "speed40",
+      "type": "speed",
+      "x": 8,
+      "y": 648,
+      "w": 304,
+      "h": 400,
+      "mw": 0.6,
+      "mh": 0.8,
+      "text": "40"
+    },
+    {
+      "id": "speed50",
+      "type": "speed",
+      "x": 328,
+      "y": 648,
+      "w": 304,
+      "h": 400,
+      "mw": 0.6,
+      "mh": 0.8,
+      "text": "50"
+    },
+    {
+      "id": "speed60",
+      "type": "speed",
+      "x": 648,
+      "y": 648,
+      "w": 304,
+      "h": 400,
+      "mw": 0.6,
+      "mh": 0.8,
+      "text": "60"
+    },
+    {
+      "id": "speed70",
+      "type": "speed",
+      "x": 968,
+      "y": 648,
+      "w": 304,
+      "h": 400,
+      "mw": 0.6,
+      "mh": 0.8,
+      "text": "70"
+    },
+    {
+      "id": "school40",
+      "type": "school",
+      "x": 1288,
+      "y": 648,
+      "w": 368,
+      "h": 512,
+      "mw": 0.75,
+      "mh": 1.05
+    },
+    {
+      "id": "bus",
+      "type": "bus",
+      "x": 1672,
+      "y": 648,
+      "w": 368,
+      "h": 512,
+      "mw": 0.48,
+      "mh": 0.68
+    },
+    {
+      "id": "stop",
+      "type": "stop",
+      "x": 8,
+      "y": 1064,
+      "w": 368,
+      "h": 368,
+      "mw": 0.75,
+      "mh": 0.75
+    },
+    {
+      "id": "give_way",
+      "type": "give_way",
+      "x": 392,
+      "y": 1064,
+      "w": 400,
+      "h": 368,
+      "mw": 0.9,
+      "mh": 0.82
+    },
+    {
+      "id": "turn_left",
+      "type": "turn",
+      "x": 808,
+      "y": 1176,
+      "w": 368,
+      "h": 368,
+      "mw": 0.85,
+      "mh": 0.85
+    },
+    {
+      "id": "turn_right",
+      "type": "turn",
+      "x": 1192,
+      "y": 1176,
+      "w": 368,
+      "h": 368,
+      "mw": 0.85,
+      "mh": 0.85
+    },
+    {
+      "id": "sale",
+      "type": "property",
+      "x": 1576,
+      "y": 1176,
+      "w": 464,
+      "h": 264,
+      "mw": 1.6,
+      "mh": 0.92,
+      "text": "FOR SALE"
+    },
+    {
+      "id": "lease",
+      "type": "property",
+      "x": 1576,
+      "y": 1456,
+      "w": 464,
+      "h": 264,
+      "mw": 1.6,
+      "mh": 0.92,
+      "text": "FOR LEASE"
+    },
+    {
+      "id": "parking2P",
+      "type": "parking",
+      "x": 8,
+      "y": 1448,
+      "w": 272,
+      "h": 400,
+      "mw": 0.38,
+      "mh": 0.55
+    },
+    {
+      "id": "parking1P",
+      "type": "parking",
+      "x": 296,
+      "y": 1448,
+      "w": 272,
+      "h": 400,
+      "mw": 0.38,
+      "mh": 0.55
+    },
+    {
+      "id": "pit",
+      "type": "race",
+      "x": 584,
+      "y": 1560,
+      "w": 480,
+      "h": 232,
+      "mw": 2.1,
+      "mh": 1.03,
+      "text": "PIT LANE"
+    },
+    {
+      "id": "paddock",
+      "type": "race",
+      "x": 1080,
+      "y": 1560,
+      "w": 480,
+      "h": 232,
+      "mw": 2.1,
+      "mh": 1.03,
+      "text": "PADDOCK"
+    },
+    {
+      "id": "exit",
+      "type": "race",
+      "x": 584,
+      "y": 1808,
+      "w": 480,
+      "h": 232,
+      "mw": 2.1,
+      "mh": 1.03,
+      "text": "EXIT"
+    },
+    {
+      "id": "entry",
+      "type": "race",
+      "x": 1080,
+      "y": 1808,
+      "w": 480,
+      "h": 232,
+      "mw": 2.1,
+      "mh": 1.03,
+      "text": "RACE ENTRY"
+    },
+    {
+      "id": "brake100",
+      "type": "race",
+      "x": 1576,
+      "y": 1736,
+      "w": 464,
+      "h": 304,
+      "mw": 1.5,
+      "mh": 1
+    },
+    {
+      "id": "chevron",
+      "type": "race",
+      "x": 8,
+      "y": 1864,
+      "w": 560,
+      "h": 176,
+      "mw": 2.4,
+      "mh": 0.76
+    }
+  ]
+}

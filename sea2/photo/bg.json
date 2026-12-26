@@ -1,0 +1,30 @@
+[
+  {
+    "id": "reefwall_a",
+    "w": 2048,
+    "h": 1024,
+    "file": "reefwall_a.webp",
+    "hm": 14
+  },
+  {
+    "id": "reefwall_b",
+    "w": 2048,
+    "h": 1024,
+    "file": "reefwall_b.webp",
+    "hm": 14
+  },
+  {
+    "id": "reefwall_c",
+    "w": 2048,
+    "h": 1024,
+    "file": "reefwall_c.webp",
+    "hm": 14
+  },
+  {
+    "id": "hallwin",
+    "w": 2048,
+    "h": 1024,
+    "file": "hallwin.webp",
+    "hm": 12
+  }
+]

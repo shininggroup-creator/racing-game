@@ -1,0 +1,105 @@
+{
+  "image": "race.webp",
+  "width": 3072,
+  "origin": "top-left",
+  "items": {
+    "garage": {
+      "x": 8,
+      "y": 8,
+      "w": 1200,
+      "h": 800,
+      "wm": 6,
+      "hm": 4,
+      "repeat": "x",
+      "file": "race_garage.webp"
+    },
+    "fence": {
+      "x": 1224,
+      "y": 8,
+      "w": 1440,
+      "h": 749,
+      "wm": 5,
+      "hm": 2.6,
+      "repeat": "x"
+    },
+    "stand": {
+      "x": 8,
+      "y": 824,
+      "w": 1440,
+      "h": 691,
+      "wm": 10,
+      "hm": 4.8,
+      "repeat": "x"
+    },
+    "scaffold": {
+      "x": 1464,
+      "y": 824,
+      "w": 1440,
+      "h": 691,
+      "wm": 10,
+      "hm": 4.8,
+      "repeat": "x"
+    },
+    "wall1": {
+      "x": 8,
+      "y": 1531,
+      "w": 960,
+      "h": 252,
+      "wm": 4,
+      "hm": 1.05,
+      "repeat": "x",
+      "file": "race_wall1.webp"
+    },
+    "wall2": {
+      "x": 984,
+      "y": 1531,
+      "w": 960,
+      "h": 252,
+      "wm": 4,
+      "hm": 1.05,
+      "repeat": "x",
+      "file": "race_wall2.webp"
+    },
+    "wall3": {
+      "x": 1960,
+      "y": 1531,
+      "w": 960,
+      "h": 252,
+      "wm": 4,
+      "hm": 1.05,
+      "repeat": "x",
+      "file": "race_wall3.webp"
+    },
+    "pitwall": {
+      "x": 8,
+      "y": 1799,
+      "w": 960,
+      "h": 230,
+      "wm": 5,
+      "hm": 1.2,
+      "repeat": "x",
+      "file": "race_pitwall.webp"
+    },
+    "tyres": {
+      "x": 984,
+      "y": 1799,
+      "w": 960,
+      "h": 229,
+      "wm": 4.2,
+      "hm": 1,
+      "repeat": "x",
+      "file": "race_tyres.webp"
+    },
+    "water": {
+      "x": 1960,
+      "y": 1799,
+      "w": 960,
+      "h": 216,
+      "wm": 4,
+      "hm": 0.9,
+      "repeat": "x",
+      "file": "race_water.webp"
+    }
+  },
+  "height": 2040
+}

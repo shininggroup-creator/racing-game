@@ -1,0 +1,719 @@
+[
+  {
+    "id": "walk",
+    "layers": true,
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "move": "in"
+  },
+  {
+    "id": "gloves",
+    "layers": false,
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "move": "left"
+  },
+  {
+    "id": "visor",
+    "layers": false,
+    "focus": [
+      0.5,
+      0.41
+    ],
+    "move": "in"
+  },
+  {
+    "id": "wall",
+    "layers": true,
+    "focus": [
+      0.325,
+      0.49
+    ],
+    "move": "right"
+  },
+  {
+    "id": "wheel",
+    "layers": false,
+    "focus": [
+      0.5,
+      0.51
+    ],
+    "move": "left"
+  },
+  {
+    "id": "duel",
+    "layers": false,
+    "focus": [
+      0.66,
+      0.5
+    ],
+    "move": "right"
+  },
+  {
+    "id": "finish",
+    "layers": false,
+    "focus": [
+      0.49,
+      0.54
+    ],
+    "move": "left"
+  },
+  {
+    "id": "crowd",
+    "layers": false,
+    "focus": [
+      0.49,
+      0.5
+    ],
+    "move": "right"
+  },
+  {
+    "id": "roof",
+    "layers": true,
+    "focus": [
+      0.62,
+      0.39
+    ],
+    "move": "in"
+  },
+  {
+    "id": "lift",
+    "layers": false,
+    "focus": [
+      0.46,
+      0.4
+    ],
+    "move": "left"
+  },
+  {
+    "id": "trophy",
+    "layers": true,
+    "focus": [
+      0.5,
+      0.43
+    ],
+    "move": "in"
+  },
+  {
+    "id": "podium",
+    "layers": true,
+    "focus": [
+      0.5,
+      0.54
+    ],
+    "move": "in"
+  },
+  {
+    "id": "screen",
+    "layers": false,
+    "focus": [
+      0.6,
+      0.357
+    ],
+    "move": "in",
+    "hole": [
+      0.37304688,
+      0.18457031,
+      0.82747396,
+      0.52929688
+    ]
+  },
+  {
+    "id": "aerial",
+    "layers": false,
+    "focus": [
+      0.59,
+      0.48
+    ],
+    "move": "right"
+  },
+  {
+    "id": "crowdin",
+    "layers": false,
+    "focus": [
+      0.68,
+      0.4
+    ],
+    "move": "left"
+  },
+  {
+    "id": "car",
+    "layers": false,
+    "focus": [
+      0.54,
+      0.49
+    ],
+    "move": "right"
+  },
+  {
+    "id": "exhaust",
+    "layers": false,
+    "focus": [
+      0.5,
+      0.53
+    ],
+    "move": "in"
+  },
+  {
+    "id": "grid",
+    "layers": false,
+    "focus": [
+      0.5,
+      0.43
+    ],
+    "move": "in"
+  },
+  {
+    "id": "launch",
+    "layers": false,
+    "focus": [
+      0.56,
+      0.51
+    ],
+    "move": "left"
+  },
+  {
+    "id": "dawnkart",
+    "layers": false,
+    "focus": [
+      0.46,
+      0.4
+    ],
+    "move": "right"
+  },
+  {
+    "id": "pit",
+    "layers": false,
+    "focus": [
+      0.54,
+      0.54
+    ],
+    "move": "left"
+  },
+  {
+    "id": "helmet",
+    "layers": false,
+    "focus": [
+      0.5,
+      0.48
+    ],
+    "move": "in"
+  },
+  {
+    "id": "tunnelwalk",
+    "layers": false,
+    "focus": [
+      0.5,
+      0.49
+    ],
+    "move": "in"
+  },
+  {
+    "id": "heli",
+    "layers": false,
+    "focus": [
+      0.35,
+      0.68
+    ],
+    "move": "left"
+  },
+  {
+    "id": "garagewall",
+    "layers": false,
+    "focus": [
+      0.5,
+      0.485
+    ],
+    "move": "in",
+    "hole": [
+      0.30859375,
+      0.26953125,
+      0.69140625,
+      0.70019531
+    ]
+  },
+  {
+    "id": "lineflag",
+    "layers": false,
+    "focus": [
+      0.54,
+      0.52
+    ],
+    "move": "left"
+  },
+  {
+    "id": "opendoor",
+    "layers": false,
+    "focus": [
+      0.56,
+      0.45
+    ],
+    "move": "in"
+  },
+  {
+    "id": "highfive",
+    "layers": false,
+    "focus": [
+      0.4,
+      0.48
+    ],
+    "move": "in"
+  },
+  {
+    "id": "teamwalk",
+    "layers": false,
+    "focus": [
+      0.46,
+      0.47
+    ],
+    "move": "right"
+  },
+  {
+    "id": "medal",
+    "layers": false,
+    "focus": [
+      0.56,
+      0.46
+    ],
+    "move": "in"
+  },
+  {
+    "id": "teamframe",
+    "layers": false,
+    "focus": [
+      0.5,
+      0.4839
+    ],
+    "move": "in",
+    "hole": [
+      0.29036458,
+      0.24804688,
+      0.70963542,
+      0.71972656
+    ]
+  },
+  {
+    "id": "sunsetcar",
+    "layers": false,
+    "focus": [
+      0.35,
+      0.31
+    ],
+    "move": "left"
+  },
+  {
+    "id": "stormsky",
+    "layers": false,
+    "focus": [
+      0.32,
+      0.31
+    ],
+    "move": "right"
+  },
+  {
+    "id": "rainhelmet",
+    "layers": false,
+    "focus": [
+      0.51,
+      0.44
+    ],
+    "move": "in"
+  },
+  {
+    "id": "raincar",
+    "layers": false,
+    "focus": [
+      0.57,
+      0.55
+    ],
+    "move": "left"
+  },
+  {
+    "id": "wheelspray",
+    "layers": false,
+    "focus": [
+      0.4,
+      0.58
+    ],
+    "move": "right"
+  },
+  {
+    "id": "rainduel",
+    "layers": false,
+    "focus": [
+      0.59,
+      0.51
+    ],
+    "move": "in"
+  },
+  {
+    "id": "raincorner",
+    "layers": false,
+    "focus": [
+      0.47,
+      0.57
+    ],
+    "move": "left"
+  },
+  {
+    "id": "rainscreen",
+    "layers": false,
+    "focus": [
+      0.5,
+      0.412
+    ],
+    "move": "in",
+    "hole": [
+      0.25,
+      0.201171875,
+      0.75,
+      0.623046875
+    ]
+  },
+  {
+    "id": "rainwin",
+    "layers": false,
+    "focus": [
+      0.54,
+      0.37
+    ],
+    "move": "in"
+  },
+  {
+    "id": "nightlap",
+    "layers": false,
+    "focus": [
+      0.65,
+      0.39
+    ],
+    "move": "left"
+  },
+  {
+    "id": "fireworks",
+    "layers": false,
+    "focus": [
+      0.5,
+      0.48
+    ],
+    "move": "in"
+  },
+  {
+    "id": "runhug",
+    "layers": false,
+    "focus": [
+      0.52,
+      0.44
+    ],
+    "move": "right"
+  },
+  {
+    "id": "confettirain",
+    "layers": false,
+    "focus": [
+      0.38,
+      0.4
+    ],
+    "move": "left"
+  },
+  {
+    "id": "kisscup",
+    "layers": false,
+    "focus": [
+      0.46,
+      0.47
+    ],
+    "move": "in"
+  },
+  {
+    "id": "bigwall",
+    "layers": false,
+    "focus": [
+      0.501,
+      0.333
+    ],
+    "move": "in",
+    "hole": [
+      0.22526042,
+      0.10058594,
+      0.77734375,
+      0.56640625
+    ]
+  },
+  {
+    "id": "cabinet",
+    "layers": false,
+    "focus": [
+      0.771,
+      0.488
+    ],
+    "move": "in",
+    "hole": [
+      0.64192708,
+      0.23046875,
+      0.89973958,
+      0.74609375
+    ]
+  },
+  {
+    "id": "driveoff",
+    "layers": false,
+    "focus": [
+      0.5,
+      0.71
+    ],
+    "move": "right"
+  },
+  {
+    "id": "seagate",
+    "layers": false,
+    "focus": [
+      0.54,
+      0.56
+    ],
+    "move": "in"
+  },
+  {
+    "id": "seawhaleshark",
+    "layers": false,
+    "focus": [
+      0.46,
+      0.43
+    ],
+    "move": "right"
+  },
+  {
+    "id": "seahelmet",
+    "layers": false,
+    "focus": [
+      0.5,
+      0.41
+    ],
+    "move": "in"
+  },
+  {
+    "id": "seaschool",
+    "layers": false,
+    "focus": [
+      0.53,
+      0.51
+    ],
+    "move": "left"
+  },
+  {
+    "id": "seashark",
+    "layers": false,
+    "focus": [
+      0.54,
+      0.47
+    ],
+    "move": "left"
+  },
+  {
+    "id": "seaturtle",
+    "layers": false,
+    "focus": [
+      0.43,
+      0.41
+    ],
+    "move": "right"
+  },
+  {
+    "id": "seascreen",
+    "layers": false,
+    "focus": [
+      0.5,
+      0.427734375
+    ],
+    "move": "in",
+    "hole": [
+      0.25,
+      0.216796875,
+      0.75,
+      0.638671875
+    ]
+  },
+  {
+    "id": "seaburst",
+    "layers": false,
+    "focus": [
+      0.5,
+      0.53
+    ],
+    "move": "in"
+  },
+  {
+    "id": "poddusk",
+    "layers": true,
+    "focus": [
+      0.390625,
+      0.5
+    ],
+    "move": "in",
+    "hole": [
+      0.140625,
+      0.08203125,
+      0.640625,
+      0.50390625
+    ],
+    "cup": [
+      0.3971354166666667,
+      0.73828125
+    ]
+  },
+  {
+    "id": "podnight",
+    "layers": true,
+    "focus": [
+      0.39388,
+      0.5
+    ],
+    "move": "in",
+    "hole": [
+      0.14388020833333334,
+      0.08203125,
+      0.6438802083333334,
+      0.50390625
+    ],
+    "cup": [
+      0.3971354166666667,
+      0.7236328125
+    ]
+  },
+  {
+    "id": "podrain",
+    "layers": true,
+    "focus": [
+      0.398438,
+      0.5
+    ],
+    "move": "in",
+    "hole": [
+      0.15364583333333334,
+      0.078125,
+      0.6432291666666666,
+      0.4912109375
+    ],
+    "cup": [
+      0.390625,
+      0.712890625
+    ]
+  },
+  {
+    "id": "podsea",
+    "layers": true,
+    "focus": [
+      0.366536,
+      0.5
+    ],
+    "move": "in",
+    "hole": [
+      0.12174479166666667,
+      0.0712890625,
+      0.611328125,
+      0.484375
+    ],
+    "cup": [
+      0.3821614583333333,
+      0.6953125
+    ]
+  },
+  {
+    "id": "podtwo",
+    "layers": true,
+    "focus": [
+      0.375,
+      0.5
+    ],
+    "move": "in",
+    "hole": [
+      0.125,
+      0.0693359375,
+      0.625,
+      0.4912109375
+    ],
+    "cup": [
+      0.4153645833333333,
+      0.69921875
+    ]
+  },
+  {
+    "id": "podrain2",
+    "layers": true,
+    "focus": [
+      0.398438,
+      0.5
+    ],
+    "move": "in",
+    "hole": [
+      0.1484375,
+      0.0673828125,
+      0.6484375,
+      0.4892578125
+    ],
+    "cup": [
+      0.4075520833333333,
+      0.6865234375
+    ]
+  },
+  {
+    "id": "podsea2",
+    "layers": true,
+    "focus": [
+      0.365885,
+      0.5
+    ],
+    "move": "in",
+    "hole": [
+      0.11588541666666667,
+      0.0625,
+      0.6158854166666666,
+      0.484375
+    ],
+    "cup": [
+      0.4049479166666667,
+      0.6923828125
+    ]
+  },
+  {
+    "id": "podday",
+    "layers": true,
+    "focus": [
+      0.390625,
+      0.5
+    ],
+    "move": "in",
+    "hole": [
+      0.140625,
+      0.08203125,
+      0.640625,
+      0.50390625
+    ],
+    "cup": [
+      0.3971354166666667,
+      0.73828125
+    ]
+  },
+  {
+    "id": "podday2",
+    "layers": true,
+    "focus": [
+      0.375,
+      0.5
+    ],
+    "move": "in",
+    "hole": [
+      0.125,
+      0.0693359375,
+      0.625,
+      0.4912109375
+    ],
+    "cup": [
+      0.4153645833333333,
+      0.69921875
+    ]
+  }
+]

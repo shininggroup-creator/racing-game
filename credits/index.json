@@ -1,5 +1,67 @@
 [
  {
+  "part": "ai",
+  "title": "说明：部分贴图由 AI 生成",
+  "author": "Jayden 车队用图像生成工具制作",
+  "url": "",
+  "license": "自制（AI 生成）",
+  "modified": "游戏里的水马、护墙、灯具、树、房子、商店、工厂、车站、医院、驾驶室、领奖台、开场和片尾短片画面、观众、海底造景和鱼群等照片感贴图，是用 AI 图像生成工具做的，人物、店名、品牌都是虚构的；下面每一条都标了“AI 生成”。"
+ },
+ {
+  "part": "ai",
+  "title": "赛场设施照片：维修墙、绿白轮胎墙、红白水马、赛道路面、看台和围网图集",
+  "author": "Jayden 车队用图像生成工具制作（race 组）",
+  "url": "",
+  "license": "自制（AI 生成）",
+  "file": "public/cityart/photo/race.webp, race.json, race_c/n/r.webp, race_pitwall.*, race_tyres.*, race_water.*",
+  "modified": "抠图、去色边、拼图集，转 webp（原图在 .work/gen/race/）"
+ },
+ {
+  "part": "ai",
+  "title": "开场海报背景 4 张（彩纸、闪电、夜场、速度线）",
+  "author": "Jayden 车队用图像生成工具制作（race 组）",
+  "url": "",
+  "license": "自制（AI 生成）",
+  "file": "public/intro/bg_confetti.webp, bg_lightning.webp, bg_night.webp, bg_speed.webp",
+  "modified": "缩到 1600×900，转 webp"
+ },
+ {
+  "part": "ai",
+  "title": "街道地面补充贴图：碎石路面、砖铺地、砾石、落叶垃圾、树皮覆盖、停车场",
+  "author": "Jayden 车队用图像生成工具制作（ground 组）",
+  "url": "",
+  "license": "自制（AI 生成）",
+  "file": "public/cityart/photo/aggregate_*, brick_*, gravel_*, litter_*, mulch_*, parking_*",
+  "modified": "裁成可四边平铺的方图，从亮度估算法线和 AO/粗糙度图，转 webp"
+ },
+ {
+  "part": "ai",
+  "title": "路边小物件图集（prop.webp）",
+  "author": "Jayden 车队用图像生成工具制作（ground 组）",
+  "url": "",
+  "license": "自制（AI 生成）",
+  "file": "public/cityart/photo/prop.webp, prop.json",
+  "modified": "抠透明、拼图集"
+ },
+ {
+  "part": "ai",
+  "title": "海底隧道鱼群照片（shoal.webp）和假山岩石（rockwork.webp、rockwork_d.webp）",
+  "author": "Jayden 车队用图像生成工具制作",
+  "url": "",
+  "license": "自制（AI 生成）",
+  "file": "public/sea2/photo/shoal.*, rockwork.*, rockwork_d.webp",
+  "modified": "抠图、去溢色、拼图集，岩石另做深度图"
+ },
+ {
+  "part": "ai",
+  "title": "旧版树图（leaves2、bark2、trees.json、trees2.json，现在的游戏已改用 trees3 那一套）",
+  "author": "Jayden 车队用图像生成工具制作（tree 组）",
+  "url": "",
+  "license": "自制（AI 生成）",
+  "file": "public/cityart/nature/leaves2.webp, bark2.webp, trees.json, trees2.json",
+  "modified": "抠图、拼图集"
+ },
+ {
   "part": "aqua",
   "title": "海底隧道（玻璃拱、肋条、路面、焦散、沙地、礁石、海带、光柱、气泡、水色）和程序小鱼群（梅鲷、倒吊、沙丁鱼、鲹、笛鲷）",
   "author": "本项目自己用代码生成",
@@ -33,19 +95,75 @@
  },
  {
   "part": "audio",
-  "title": "Kokoro-82M v1.1-zh 语音模型（sherpa-onnx int8 版），说话人 45",
+  "title": "Kokoro-82M v1.1-zh 语音模型（sherpa-onnx int8 版），说话人 45（第一版的语音；第二版已全部换成 Qwen3-TTS，见下）",
   "author": "hexgrad；k2-fsa sherpa-onnx 转换",
   "url": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh",
   "license": "Apache-2.0",
-  "modified": "用 tools/voice.py 离线合成全部中文语音（public/voice/*.m4a），正常语速、去头尾静音、响度对齐 -16 LUFS、峰值 ≤ -1.5 dBFS，个别字用同音字纠正读音"
+  "modified": "用 tools/voice.py 离线合成全部中文语音（public/voice/*.m4a），正常语速、去头尾静音、响度对齐 -16 LUFS、峰值 ≤ -1.5 dBFS，个别字用同音字纠正读音。第二版核对（2026-12-27）：public/voice 现有 421 个 m4a，和第一版的 250 个没有一个相同；public/voice/index.json 记的说话人只有 Qwen3-TTS 的 Vivian 和 Dylan"
  },
  {
   "part": "audio",
-  "title": "引擎声、轮胎、风、海浪、泡泡、混响、提示音、终点小号、背景音乐",
+  "title": "引擎声（10 种发动机 + 电动车）、换挡断油、回火、涡轮泄压、轮胎尖叫和沙沙声、湿路水花、风、雨、车顶雨、雷、现场解说喇叭声、直升机、水族馆水泵和水流、海浪、泡泡、混响、提示音、终点小号、背景音乐",
   "author": "本游戏自己写的合成程序（src/audio.js、src/audio/*.js）",
   "url": "",
   "license": "本项目自有",
-  "modified": "实时合成，没有用别人的录音"
+  "modified": "实时合成，没有用别人的录音（第二版 12-26：引擎加足 300–4000Hz 谐波、切掉 130Hz 以下、加回火和电动车电机/齿轮啸叫；看台人声复用上面的 CC0 录音做水族馆大厅低语）；第三版 12-26 夜：燃油车的主体换成上面三段真车录音（V8 / V12 / 直六），合成器降到约四成，只补回火、换挡断油、涡轮泄压和高转；电动车仍是合成（没找到能用的真电机录音）；第四版 12-27：V8 和六缸类换上自己的高转真录音（Corvette Z06、Shelby GT350、日产 R34、保时捷 911 GT3 RS），不再借 V12 录音，转速在录音层范围内时合成器只占小部分；第五版 12-27：实际比例写清楚——有录音层时，踩油门合成器只留约一成（点火颗粒），换挡断油、收油时回到约五成半（补断油、回火、涡轮泄压）；转速超出最高录音层约 2.1 倍变调范围时（主要是 V10/V12 约 7000 转以上）合成器补回来；合成器起音改圆滑、最后加 3.4–5kHz 低通，去掉咔哒和刺耳高频；电动车仍全是合成（没找到许可合格的真电机录音），加了胎噪、路噪和齿轮边带"
+ },
+ {
+  "part": "audio",
+  "title": "Chevrolet Corvette Stingray - engine and exhaust sound (YouTube TiObDdbrbOs)（V8 类真录音）",
+  "author": "Gripforce Clutches (YouTube)",
+  "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_Stingray_-_engine_and_exhaust_sound_(YouTube_TiObDdbrbOs).opus",
+  "license": "CC BY 3.0",
+  "modified": "引擎真录音层：按点火频率找出稳定的 1 秒段，用相位对齐把音高“拉平”、做成整周期无缝循环、响度对齐 -18dBFS、转 24kHz 单声道 AAC，文件里重复 2 遍；游戏里按转速变调、相邻层交叉淡化，再叠本游戏的合成器：截取 13.7s、43.5s、57.1s 三段（约 750/1060/1520 转）→ public/snd/eng-v8-0/1/2.m4a"
+ },
+ {
+  "part": "audio",
+  "title": "Ferrari 12Cilindri Spider with Novitec exhaust - engine and exhaust sound (YouTube- Vrgg4q2oJE)（V10/V12 类真录音）",
+  "author": "NOVITEC (YouTube)",
+  "url": "https://commons.wikimedia.org/wiki/File:Ferrari_12Cilindri_Spider_with_Novitec_exhaust_-_engine_and_exhaust_sound_(YouTube-_Vrgg4q2oJE).opus",
+  "license": "CC BY 3.0",
+  "modified": "引擎真录音层：按点火频率找出稳定的 1 秒段，用相位对齐把音高“拉平”、做成整周期无缝循环、响度对齐 -18dBFS、转 24kHz 单声道 AAC，文件里重复 2 遍；游戏里按转速变调、相邻层交叉淡化，再叠本游戏的合成器：截取 500.5s、445.0s、295.0s 三段（约 1000/1890/3290 转）→ public/snd/eng-v12-0/1/2.m4a"
+ },
+ {
+  "part": "audio",
+  "title": "BMW 335i - engine and exhaust sound (YouTube dsUE2KJEpqQ)（直六涡轮 / 平六类真录音）",
+  "author": "때먕TV (YouTube)",
+  "url": "https://commons.wikimedia.org/wiki/File:BMW_335i_-_engine_and_exhaust_sound_(YouTube_dsUE2KJEpqQ).opus",
+  "license": "CC BY 3.0",
+  "modified": "引擎真录音层：按点火频率找出稳定的 1 秒段，用相位对齐把音高“拉平”、做成整周期无缝循环、响度对齐 -18dBFS、转 24kHz 单声道 AAC，文件里重复 2 遍；游戏里按转速变调、相邻层交叉淡化，再叠本游戏的合成器：截取 37.2s、6.0s 两段（约 920/1430 转）→ public/snd/eng-i6-0/1.m4a"
+ },
+ {
+  "part": "audio",
+  "title": "Chevrolet Corvette Z06 - engine and exhaust sound (YouTube 8kg9FOz-zR8)（V8 类中高转真录音）",
+  "author": "Odonnell Chevy Buick (YouTube)",
+  "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_Z06_-_engine_and_exhaust_sound_(YouTube_8kg9FOz-zR8).opus",
+  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27）",
+  "modified": "引擎真录音层（第四版 12-27）：用自相关量点火频率换算转速，取约 1 秒稳定段，按实测音高曲线做时间重采样把音高“拉平”，剪成整周期、60ms 交叉淡化的无缝循环，响度对齐 -18dBFS、转 24kHz 单声道 AAC，文件里重复 2 遍；游戏里按转速变调、相邻层交叉淡化：截取 122.3s 处（实测点火 222.8Hz，约 3340 转）→ public/snd/eng-v8-3.m4a"
+ },
+ {
+  "part": "audio",
+  "title": "Shelby GT350 - engine and exhaust sound (YouTube tZyiN61fTHI)（平面曲轴 V8 类高转真录音；第五版起只给平面曲轴的车用，十字曲轴 V8 不用）",
+  "author": "Triple A Dogs (YouTube)",
+  "url": "https://commons.wikimedia.org/wiki/File:Shelby_GT350_-_engine_and_exhaust_sound_(YouTube_tZyiN61fTHI).opus",
+  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27）",
+  "modified": "引擎真录音层（第四版 12-27）：用自相关量点火频率换算转速，取约 1 秒稳定段，按实测音高曲线做时间重采样把音高“拉平”，剪成整周期、60ms 交叉淡化的无缝循环，响度对齐 -18dBFS、转 24kHz 单声道 AAC，文件里重复 2 遍；游戏里按转速变调、相邻层交叉淡化：截取 332.6s 处（实测点火 554.8Hz，约 8320 转）→ public/snd/eng-v8-4.m4a"
+ },
+ {
+  "part": "audio",
+  "title": "Nissan Skyline R34 - engine and exhaust sound (YouTube 2L4tuUZNQ_Q)（直六涡轮类中高转真录音）",
+  "author": "ApelSINKA (YouTube)",
+  "url": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_R34_-_engine_and_exhaust_sound_(YouTube_2L4tuUZNQ_Q).opus",
+  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27）",
+  "modified": "引擎真录音层（第四版 12-27）：用自相关量点火频率换算转速，取约 1 秒稳定段，按实测音高曲线做时间重采样把音高“拉平”，剪成整周期、60ms 交叉淡化的无缝循环，响度对齐 -18dBFS、转 24kHz 单声道 AAC，文件里重复 2 遍；游戏里按转速变调、相邻层交叉淡化：截取 197.3s、133.75s 两段（实测点火 151.2Hz / 345.3Hz，约 3020 / 6900 转）→ public/snd/eng-i6-2.m4a、eng-i6-4.m4a"
+ },
+ {
+  "part": "audio",
+  "title": "Porsche 911 GT3 RS (991) - engine and exhaust sound (YouTube otznJ2rBoks)（平六类高转真录音）",
+  "author": "Automotion Media (YouTube)",
+  "url": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_RS_(991)_-_engine_and_exhaust_sound_(YouTube_otznJ2rBoks).opus",
+  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27）",
+  "modified": "引擎真录音层（第四版 12-27）：用自相关量点火频率换算转速，取约 1 秒稳定段，按实测音高曲线做时间重采样把音高“拉平”，剪成整周期、60ms 交叉淡化的无缝循环，响度对齐 -18dBFS、转 24kHz 单声道 AAC，文件里重复 2 遍；游戏里按转速变调、相邻层交叉淡化：截取 139.35s 处（实测点火 239.4Hz，约 4790 转）→ public/snd/eng-i6-3.m4a"
  },
  {
   "part": "circuit",
@@ -120,6 +238,1293 @@
   "modified": "程序生成"
  },
  {
+  "part": "city/buildings 照片外墙、屋顶瓦",
+  "title": "住宅、商店、大楼立面和屋顶瓦照片图集（public/cityart/photo/house|shop|civic|roof_*.webp）",
+  "author": "Jayden 车队用图像生成工具制作（AI 生成，非真实地址）",
+  "url": "",
+  "license": "团队自有（AI 生成）",
+  "modified": "游戏运行时拼成一张大图；按墙宽缩放（±12%）、裁切、镜像平铺；按航拍屋顶颜色轻微染色；暗灰像素估玻璃反光遮罩。店名均为自编，不含真实品牌、门牌、车牌。"
+ },
+ {
+  "part": "city/buildings 临时图（public/cityart/bld/）",
+  "title": "house_tmp.webp、roof_tmp_*.webp：照片没到时的占位",
+  "author": "由团队样品图 .work/gen/test/house.png（AI 生成）裁切",
+  "url": "",
+  "license": "团队自有（AI 生成）",
+  "modified": "裁墙条、拼纯砖段、瓦坡拉回俯视比例并羽化成可平铺。正式照片到后不再使用。"
+ },
+ {
+  "part": "city-front",
+  "title": "临街前院图集：砖墙、木栅栏、彩钢板、铁艺、绿篱、灌木和小树、花坛、野草、信箱（public/cityart/photo/front.webp）",
+  "author": "团队素材组（AI 生成）",
+  "url": "cityart/photo/front.json",
+  "license": "团队自制，AI 生成",
+  "modified": "品红底抠图、去溢色、颜色外扩、亮度归一到真实反照率、装箱成一张 2048（脚本 .work/hs/pack.py）；其中几种灌木取自自家的 shrub.webp"
+ },
+ {
+  "part": "city-front",
+  "title": "住宅瓦屋顶 9 种（public/cityart/photo/roof_orange|roof_redbrown|roof_tan|roof_midgrey|roof_dark|roof_terracotta|roof_brown|roof_charcoal|roof_moss.webp）",
+  "author": "团队素材组（AI 生成；后 4 种原图见 city-buildings.json）",
+  "url": "cityart/photo/house.json",
+  "license": "团队自制，AI 生成",
+  "modified": "前 5 种新做，后 4 种是原有贴图；都加重一排排瓦的横缝、减弱竖垄、颜色归到陶瓦色（脚本 .work/hs/roofs.py，原图备份在 .work/snap/hs-roofs）；游戏里按比例挑选并把亮度归一"
+ },
+ {
+  "part": "city-front",
+  "title": "住宅外墙照片图集调色（public/cityart/photo/house.webp）",
+  "author": "团队素材组（AI 生成，见 city-buildings.json）",
+  "url": "cityart/photo/house.json",
+  "license": "团队自制，AI 生成",
+  "modified": "橙砖降饱和、偏暗的棕砖和深灰墙提亮（脚本 .work/hs/house.py，原图备份在 .work/snap/house.before-hs.webp）"
+ },
+ {
+  "part": "city-ground",
+  "title": "街道地面照片贴图：主干道旧柏油（4 米、8 米两种尺度）、带补丁和裂缝的柏油、浓绿杂草、修剪草坪、半枯草坪、水泥人行道",
+  "author": "本项目用 AI 图像生成工具制作（素材组 ground）",
+  "url": "",
+  "license": "自有（AI 生成，非实拍，无真实地点、品牌、车牌信息）",
+  "modified": "裁成可四边平铺的 1024 方图，从亮度估算法线图和 AO/粗糙度图，转 webp，放 public/cityart/photo/；游戏里按 ground.json 的真实米数贴，统一亮度标尺后压暗"
+ },
+ {
+  "part": "city-ground",
+  "title": "路缘+明沟长条、轮胎黑印、井盖和排水篦子贴花图集（decal.webp）",
+  "author": "本项目用 AI 图像生成工具制作（素材组 ground）",
+  "url": "",
+  "license": "自有（AI 生成）",
+  "modified": "抠成透明长条拼进一张 2048 图集；路缘长条沿路平铺，轮胎黑印按车道随机分段贴"
+ },
+ {
+  "part": "city-ground",
+  "title": "旧版 CC0 地面贴图（照片素材没到时的后备：柏油、草、泥地、碎石、路缘、人行道）",
+  "author": "见 credits/cityart.json",
+  "url": "",
+  "license": "CC0",
+  "modified": "同上，只在 public/cityart/photo 缺图时使用"
+ },
+ {
+  "part": "city-ground",
+  "title": "地面程序部分：8 米大尺度深浅变化、灌缝和细裂缝、油渍、路边脏沙和落叶、磨旧标线、不齐的草边、树荫和墙根接触暗影、远处树冠屋顶灰绿色、车道",
+  "author": "本项目自己用代码生成",
+  "url": "",
+  "license": "自有",
+  "modified": "全部在 src/env/city/ground.js 的着色器和几何里生成"
+ },
+ {
+  "part": "city/landmarks 地标材质图集",
+  "title": "16 张 AI 生成的材质底图，拼成一张 public/cityart/landmark.webp（2048×2048）+ landmark.json：清水混凝土、桥护板、深灰墙板、红砖菱形花墙、米黄砖带窗墙、奶油色带窗墙、竖百叶、波纹铝板、青绿玻璃幕墙、木条板、铺地砖、大学混凝土楼立面、店面、站厅玻璃隔断、车厢侧面、车头",
+  "author": "Jayden 车队 · AI 生成（用图像生成工具按文字描述画的底图）",
+  "url": "cityart/landmark.json",
+  "license": "自制（AI 生成）",
+  "modified": "脚本 .work/gen/landmark/atlas.py 裁成能平铺的小块，调到真实反照率，拼成一张 2048×2048；街景照片只拿来量尺寸和看颜色，没有把照片像素用进图里"
+ },
+ {
+  "part": "city/landmarks 招牌、海报、价格屏",
+  "title": "JAYDEN FUEL、Jayden Racing、THE JAYDEN DINER、JAYDEN PLAZA、JAYDEN CURRY HOUSE、JAYDEN HOT BREAD、JAYDEN PHONE REPAIRS、BARBER SHOP、FRUIT & VEG、MEDICAL CENTRE、EMERGENCY、Parking、UNIVERSITY、Clayton 站名牌、赛车海报 4 张",
+  "author": "Jayden 车队（脚本画的字和图形）",
+  "url": "cityart/landmark.json",
+  "license": "自制",
+  "modified": "店名全部自编；Clayton 是真实地名和站名；没有真实品牌、商标、电话和网址"
+ },
+ {
+  "part": "city/landmarks 建筑模型",
+  "title": "铁路高架桥两座、Clayton 高架站和 6 节电车、医院红砖围墙和大楼、诊所和翘角屋顶礼堂、加油站、大学楼、街角办公楼和餐馆、小店街（src/env/city/landmarks.js）",
+  "author": "Jayden 车队（代码生成）",
+  "url": "",
+  "license": "自制",
+  "modified": "位置和轮廓用公开地图的房屋轮廓（来源见 city.json），高矮、桥墩位置、屋顶形状照街景照片量"
+ },
+ {
+  "part": "city-nature",
+  "title": "整棵树和灌木图集（31 棵树、9 丛灌木；public/cityart/nature/trees.webp、trees_a.webp、trees3.json）",
+  "author": "团队素材组（AI 生成）",
+  "url": "cityart/nature/trees3.json",
+  "license": "团队自制，AI 生成",
+  "modified": "按文字描述生成，没有用任何真实照片当底图；脚本抠图、去溢色、量主干和枝条骨架、量叶团位置、固有色按树种校准（.work/gen/tr/pack.py、trace.py）"
+ },
+ {
+  "part": "city-nature",
+  "title": "皂荚叶簇（public/cityart/nature/leaves3.webp）",
+  "author": "团队素材组（AI 生成）",
+  "url": "cityart/nature/leaves3.webp",
+  "license": "团队自制，AI 生成",
+  "modified": "抠图、去溢色、缩小拼图"
+ },
+ {
+  "part": "city-nature",
+  "title": "树皮和叶子图（public/cityart/nature/bark3.webp）",
+  "author": "团队素材组（树皮：AI 工具，AI 生成；叶子图：脚本画的）",
+  "url": "cityart/nature/bark3.webp",
+  "license": "团队自制，AI 生成",
+  "modified": "树皮做成上下左右能接上的平铺图；叶子图是一片片叶子的高低图，近处用来镂空叶团"
+ },
+ {
+  "part": "city-nature",
+  "title": "远处林带（public/cityart/photo/band.webp）",
+  "author": "团队素材组（AI 生成）",
+  "url": "cityart/photo/band.json",
+  "license": "团队自制，AI 生成",
+  "modified": "横向平铺成两圈远景"
+ },
+ {
+  "part": "city-nature",
+  "title": "路边停车四面照片（public/cityart/photo/car.webp）",
+  "author": "团队素材组（AI 生成）",
+  "url": "cityart/photo/car.json",
+  "license": "团队自制，AI 生成，无真实品牌车标",
+  "modified": "按侧面照片轮廓做 10 段圆角车壳，两侧/顶/头尾贴照片；缩到 2048 宽；只停在离赛道 25 米外"
+ },
+ {
+  "part": "city/shops 商店街图集",
+  "title": "30 间小店门面、招牌条、吊牌、屋顶广告牌（public/cityart/photo/shop.webp）",
+  "author": "团队素材组（AI 生成门面底图；招牌文字用脚本画）",
+  "url": "cityart/photo/shop.json",
+  "license": "团队自制，AI 生成",
+  "modified": "逐格核对拼写和有没有真商标，读不清或撞名的招牌全部重画（脚本 .work/gen/sh/pack.py、signs.py、names9.py、names10.py）；读起来像真公司名的招牌全部换成通用词（中餐、越南粉、房产中介、卡车销售等）；电话用澳洲留给影视用的 5550 号段；街景照片只拿来量尺寸和看颜色，没有用进图里"
+ },
+ {
+  "part": "city/shops 厂房车行图集",
+  "title": "卷帘门、车行展厅、铁皮和砖墙、绿篱、立牌、钟塔字条（public/cityart/photo/works.webp）",
+  "author": "团队素材组（AI 生成底图；立牌文字用脚本画）",
+  "url": "cityart/photo/works.json",
+  "license": "团队自制，AI 生成",
+  "modified": "同上"
+ },
+ {
+  "part": "city/shops 办公楼图集",
+  "title": "玻璃和条窗办公楼立面、路边高立牌（public/cityart/photo/civic.webp）",
+  "author": "团队素材组（AI 生成；旧图集里留用的几格见 city-buildings.json）",
+  "url": "cityart/photo/civic.json",
+  "license": "团队自制，AI 生成",
+  "modified": "同上"
+ },
+ {
+  "part": "city-street",
+  "title": "路边东西图集：旧木电线杆、镀锌杆、混凝土杆、横担、变压器、红绿灯、路牌、信箱、垃圾桶、候车亭海报（public/cityart/street/street.webp）",
+  "author": "团队素材组（AI 生成的木纹和铁件照片 + 自己用代码画的牌面）",
+  "url": "cityart/street/street.json",
+  "license": "团队自制，AI 生成",
+  "modified": "抠底、做成竖向无缝、亮度归一、装箱成一张 2048（脚本 .work/st/atlas.py）；路名是 OpenStreetMap 上的真路名，海报、电话、店名都是自编的"
+ },
+ {
+  "part": "city-street",
+  "title": "停着的车 6 种（掀背、轿车、SUV、皮卡、厢式车、小货车；public/cityart/street/car.webp、car.bin）",
+  "author": "团队素材组（AI 生成的四面照片，见 city-nature.json）+ 自己写的程序按照片轮廓做成有厚度的车身",
+  "url": "cityart/street/car.json",
+  "license": "团队自制，AI 生成",
+  "modified": "漆面洗成灰度、进游戏再上色；玻璃和漆面分开；每种 3 档精细度（脚本 .work/st/cars.py、carmesh.mjs）；没有任何车标"
+ },
+ {
+  "part": "city-street",
+  "title": "电线杆、路灯、红绿灯、公交站的位置（src/env/city/street-data.js）",
+  "author": "OpenStreetMap 贡献者（路口、公交站、房子轮廓、支路名）；其余位置是看着街景估的",
+  "url": "https://www.openstreetmap.org/copyright",
+  "license": "ODbL",
+  "modified": "只取位置，按 1:1 里程排好（脚本 .work/st/place.mjs）"
+ },
+ {
+  "part": "city/c",
+  "title": "OpenStreetMap, Melbourne (BBBike extract 2026-12-19)",
+  "author": "© OpenStreetMap contributors",
+  "url": "https://www.openstreetmap.org/copyright",
+  "license": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+  "modified": "https://download.bbbike.org/osm/bbbike/Melbourne/ — 道路选线、圆角、重采样，建筑与土地利用分类、简化和量化，按当地间距补树和路灯。衍生地图数据库按 ODbL 1.0 提供。"
+ },
+ {
+  "part": "city/buildings",
+  "title": "Microsoft Global ML Building Footprints, Australia 311223130 (2026-02-03)",
+  "author": "Microsoft",
+  "url": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+  "license": "CDLA Permissive 2.0 https://cdla.dev/permissive-2-0/",
+  "modified": "按轮廓重叠匹配影像模型估高，仅补 OSM 缺失的高度和楼层。筛除与既有建筑、道路冲突的新增轮廓，简化和量化。"
+ },
+ {
+  "part": "city/terrain",
+  "title": "Copernicus DEM GLO-30 Public (AWS, 2026-12-26)",
+  "author": "European Union, ESA, Airbus Defence and Space GmbH",
+  "url": "https://registry.opendata.aws/copernicus-dem/",
+  "license": "Copernicus DEM GLO-30 Public Licence",
+  "modified": "Terrain and road profiles adapted by interpolation, filtering and quantisation. Contains modified Copernicus DEM data (2021), distributed by ESA. © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA. All rights reserved."
+ },
+ {
+  "part": "city/licence-check",
+  "title": "Vicmap Imagery（许可核查，未使用）",
+  "author": "State of Victoria, Department of Transport and Planning",
+  "url": "https://discover.data.vic.gov.au/dataset/vicmap-as-a-service-vaas",
+  "license": "VaaS CC BY 4.0 明确排除 Vicmap Imagery",
+  "modified": "未下载或分发航拍影像。高分辨率影像许可另见 https://www.land.vic.gov.au/maps-and-spatial/spatial-data/how-to-access-spatial-data 。屋顶颜色为本地常见色板。"
+ },
+ {
+  "part": "city/lots",
+  "title": "Vicmap Property REST API — Vicmap_Parcel",
+  "author": "© State of Victoria (Vicmap)",
+  "url": "https://discover.data.vic.gov.au/dataset/vicmap-property-rest-api",
+  "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "modified": "仅使用几何，投影、去重、量化，结合建筑与道路推算用途、围栏和车道。"
+ },
+ {
+  "part": "city/trees",
+  "title": "Vicmap Vegetation Tree Urban REST API",
+  "author": "© State of Victoria (Vicmap)",
+  "url": "https://discover.data.vic.gov.au/dataset/vicmap-vegetation-tree-urban-rest-api",
+  "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "modified": "提取树位、树高和冠半径，筛选、抽稀、量化。树种为视觉推断，主路另补桉树。"
+ },
+ {
+  "part": "asphalt_patch",
+  "title": "Asphalt 02",
+  "author": "Rob Tuytel / Poly Haven",
+  "url": "https://polyhaven.com/a/asphalt_02",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "asphalt",
+  "title": "Asphalt 04",
+  "author": "Jenelle van Heerden, Sergej Majboroda / Poly Haven",
+  "url": "https://polyhaven.com/a/asphalt_04",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "parking",
+  "title": "Asphalt 06",
+  "author": "Jan Martens / Poly Haven",
+  "url": "https://polyhaven.com/a/asphalt_06",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "asphalt_track, tyre_side, tyre_tread",
+  "title": "Asphalt Track",
+  "author": "Dimitrios Savva / Poly Haven",
+  "url": "https://polyhaven.com/a/asphalt_track",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "fence_steel",
+  "title": "Box Profile Metal Sheet",
+  "author": "Amal Kumar / Poly Haven",
+  "url": "https://polyhaven.com/a/box_profile_metal_sheet",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "brick_beige",
+  "title": "Brick Wall 003",
+  "author": "Rob Tuytel, Dimitrios Savva / Poly Haven",
+  "url": "https://polyhaven.com/a/brick_wall_003",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "brick_red",
+  "title": "Brick Wall 09",
+  "author": "Rob Tuytel, Matterfield / Poly Haven",
+  "url": "https://polyhaven.com/a/brick_wall_09",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "brick_brown",
+  "title": "Brick Wall 11",
+  "author": "Rob Tuytel / Poly Haven",
+  "url": "https://polyhaven.com/a/brick_wall_11",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "sidewalk",
+  "title": "Brushed Concrete 03",
+  "author": "Amal Kumar / Poly Haven",
+  "url": "https://polyhaven.com/a/brushed_concrete_03",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "roof_red",
+  "title": "Clay Roof Tiles 02",
+  "author": "Amal Kumar / Poly Haven",
+  "url": "https://polyhaven.com/a/clay_roof_tiles_02",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "roof_brown",
+  "title": "Clay Roof Tiles 03",
+  "author": "Amal Kumar / Poly Haven",
+  "url": "https://polyhaven.com/a/clay_roof_tiles_03",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "shop",
+  "title": "Comfy Café",
+  "author": "Sergej Majboroda / Poly Haven",
+  "url": "https://polyhaven.com/a/comfy_cafe",
+  "license": "CC0-1.0",
+  "modified": "Crop, composite, tint and resize"
+ },
+ {
+  "part": "kerb",
+  "title": "Concrete Floor 02",
+  "author": "Rob Tuytel / Poly Haven",
+  "url": "https://polyhaven.com/a/concrete_floor_02",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "barrier",
+  "title": "Concrete Wall 006",
+  "author": "Dario Barresi, Charlotte Baglioni / Poly Haven",
+  "url": "https://polyhaven.com/a/concrete_wall_006",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "roof_iron_light, mesh",
+  "title": "Corrugated Iron",
+  "author": "Jenelle van Heerden, Dimitrios Savva / Poly Haven",
+  "url": "https://polyhaven.com/a/corrugated_iron",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "roof_iron_dark, corrugated",
+  "title": "Corrugated Iron 02",
+  "author": "Jenelle van Heerden, Sergej Majboroda / Poly Haven",
+  "url": "https://polyhaven.com/a/corrugated_iron_02",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "shop",
+  "title": "Decor Shop",
+  "author": "Sergej Majboroda / Poly Haven",
+  "url": "https://polyhaven.com/a/decor_shop",
+  "license": "CC0-1.0",
+  "modified": "Crop, composite, tint and resize"
+ },
+ {
+  "part": "dirt",
+  "title": "Dirt",
+  "author": "Charlotte Baglioni / Poly Haven",
+  "url": "https://polyhaven.com/a/dirt",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "shop",
+  "title": "Gear Store",
+  "author": "Dimitrios Savva, Jarod Guest / Poly Haven",
+  "url": "https://polyhaven.com/a/gear_store",
+  "license": "CC0-1.0",
+  "modified": "Crop, composite, tint and resize"
+ },
+ {
+  "part": "grass",
+  "title": "Grass Ground",
+  "author": "Charlotte Baglioni / Poly Haven",
+  "url": "https://polyhaven.com/a/grass_ground",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "gravel",
+  "title": "Gravel Floor",
+  "author": "Jenelle van Heerden, Matterfield / Poly Haven",
+  "url": "https://polyhaven.com/a/gravel_floor",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "roof_grey",
+  "title": "Grey Roof 01",
+  "author": "Rob Tuytel / Poly Haven",
+  "url": "https://polyhaven.com/a/grey_roof_01",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "grass",
+  "title": "Leafy Grass",
+  "author": "Charlotte Baglioni / Poly Haven",
+  "url": "https://polyhaven.com/a/leafy_grass",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "win, shop",
+  "title": "Lythwood Room",
+  "author": "Greg Zaal / Poly Haven",
+  "url": "https://polyhaven.com/a/lythwood_room",
+  "license": "CC0-1.0",
+  "modified": "Crop, composite, tint and resize"
+ },
+ {
+  "part": "grandstand",
+  "title": "Metal Plate 02",
+  "author": "Rob Tuytel / Poly Haven",
+  "url": "https://polyhaven.com/a/metal_plate_02",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "win, shop",
+  "title": "Painted Metal Shutter",
+  "author": "Dario Barresi, Rico Cilliers, Charlotte Baglioni / Poly Haven",
+  "url": "https://polyhaven.com/a/painted_metal_shutter",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "shop",
+  "title": "Phone Shop",
+  "author": "Philip Modin / Poly Haven",
+  "url": "https://polyhaven.com/a/phone_shop",
+  "license": "CC0-1.0",
+  "modified": "Crop, composite, tint and resize"
+ },
+ {
+  "part": "tile_wall",
+  "title": "Rectangular Facade Tiles",
+  "author": "Charlotte Baglioni / Poly Haven",
+  "url": "https://polyhaven.com/a/rectangular_facade_tiles",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "win, shop",
+  "title": "Residential Garden",
+  "author": "Greg Zaal, Rico Cilliers / Poly Haven",
+  "url": "https://polyhaven.com/a/residential_garden",
+  "license": "CC0-1.0",
+  "modified": "Crop, composite, tint and resize"
+ },
+ {
+  "part": "rust",
+  "title": "Rusty Metal 03",
+  "author": "Amal Kumar / Poly Haven",
+  "url": "https://polyhaven.com/a/rusty_metal_03",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "win, shop",
+  "title": "Small Empty House",
+  "author": "Greg Zaal / Poly Haven",
+  "url": "https://polyhaven.com/a/small_empty_house",
+  "license": "CC0-1.0",
+  "modified": "Crop, composite, tint and resize"
+ },
+ {
+  "part": "win, shop",
+  "title": "Suburban Garden",
+  "author": "Dimitrios Savva, Jarod Guest / Poly Haven",
+  "url": "https://polyhaven.com/a/suburban_garden",
+  "license": "CC0-1.0",
+  "modified": "Crop, composite, tint and resize"
+ },
+ {
+  "part": "win, shop",
+  "title": "Suburban Parking Area",
+  "author": "Jacopo Voltolina / Poly Haven",
+  "url": "https://polyhaven.com/a/suburban_parking_area",
+  "license": "CC0-1.0",
+  "modified": "Crop, composite, tint and resize"
+ },
+ {
+  "part": "shop",
+  "title": "Warm Restaurant",
+  "author": "Greg Zaal, Jarod Guest / Poly Haven",
+  "url": "https://polyhaven.com/a/warm_restaurant",
+  "license": "CC0-1.0",
+  "modified": "Crop, composite, tint and resize"
+ },
+ {
+  "part": "fence_wood",
+  "title": "Weathered Brown Planks",
+  "author": "Dimitrios Savva, Rico Cilliers / Poly Haven",
+  "url": "https://polyhaven.com/a/weathered_brown_planks",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "weatherboard",
+  "title": "Weathered Plank Siding",
+  "author": "Dimitrios Savva / Poly Haven",
+  "url": "https://polyhaven.com/a/weathered_plank_siding",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "precast, plaster",
+  "title": "White Plaster 02",
+  "author": "Rob Tuytel / Poly Haven",
+  "url": "https://polyhaven.com/a/white_plaster_02",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "brick_white",
+  "title": "Whitewashed Brick",
+  "author": "Charlotte Baglioni / Poly Haven",
+  "url": "https://polyhaven.com/a/whitewashed_brick",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "grass_dry",
+  "title": "Withered Grass",
+  "author": "Charlotte Baglioni / Poly Haven",
+  "url": "https://polyhaven.com/a/withered_grass",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "mulch",
+  "title": "Wood Chips",
+  "author": "eye-candy.xyz / Poly Haven",
+  "url": "https://polyhaven.com/a/wood_chips",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "brick_cream",
+  "title": "Yellow Bricks",
+  "author": "Rob Tuytel / Poly Haven",
+  "url": "https://polyhaven.com/a/yellow_bricks",
+  "license": "CC0-1.0",
+  "modified": "Colour grading, resampling, relief and ORM packing"
+ },
+ {
+  "part": "cityart",
+  "title": "Original drawn elements, typography layouts and procedural relief",
+  "author": "Jayden 车队",
+  "url": "city-src/tex/",
+  "license": "CC0-1.0",
+  "modified": "Original artwork"
+ },
+ {
+  "part": "cockpit-jade",
+  "title": "小冠军专属驾驶舱（墨绿金饰仪表台与平底方向盘）",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "以现有超级跑车驾驶舱为构图参考生成，品红抠图、去溢色、校正方向盘中心并导出透明 WebP，测量屏幕、镜面、玻璃和安装坐标。"
+ },
+ {
+  "part": "cockpit-jdm",
+  "title": "日系改装街车右舵驾驶室与方向盘",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去除边缘溢色、校正方向盘圆心与尺寸，导出透明 WebP，测量驾驶室各部件坐标。"
+ },
+ {
+  "part": "cockpit-jet",
+  "title": "战机风超跑右舵驾驶舱与方向盘（jet）",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "统一品红底、抠图去溢色，校准盘心和尺寸，导出透明 WebP 并测量各显示区及安装坐标。"
+ },
+ {
+  "part": "cockpit-lux",
+  "title": "胡桃木豪华跑车右舵驾驶舱与方向盘（lux）",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "统一品红底、抠图去溢色，校准盘心和尺寸，导出透明 WebP 并测量各显示区及安装坐标。"
+ },
+ {
+  "part": "cockpit-muscle",
+  "title": "美式肌肉车右舵驾驶室与方向盘",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去除边缘溢色、校正方向盘圆心与尺寸，导出透明 WebP，测量驾驶室各部件坐标。"
+ },
+ {
+  "part": "cockpit-nova",
+  "title": "Nova 电动超跑驾驶舱与半幅方向盘",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、边缘去溢色、方向盘中心及尺寸校正，导出透明 WebP，测量屏幕、仪表、后视镜及挡风玻璃坐标。"
+ },
+ {
+  "part": "cockpit-photo",
+  "title": "右舵驾驶舱照片层（超级跑车、经典跑车、电动跑车的仪表台与方向盘，以及无骨雨刮）",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "统一品红底色，抠图并去除边缘溢色，校正方向盘圆心和尺寸，导出透明 WebP，测量仪表、屏幕、后视镜、挡风玻璃和安装位置。"
+ },
+ {
+  "part": "cockpit-race",
+  "title": "GT 赛车舱（裸碳纤维仪表台与开口赛车方向盘）",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "以现有超级跑车驾驶舱为构图参考生成，品红抠图、去溢色、校正方向盘中心并导出透明 WebP，测量屏幕、镜面、玻璃和安装坐标。"
+ },
+ {
+  "part": "cockpit-sub",
+  "title": "Sub 深海潜艇跑车驾驶舱与黄铜皮革方向盘",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、边缘去溢色、方向盘中心及尺寸校正，导出透明 WebP，测量屏幕、仪表、后视镜及挡风玻璃坐标。"
+ },
+ {
+  "part": "cockpit",
+  "title": "驾驶舱（方向盘、手套和手臂、仪表台、仪表、A柱、后视镜、雨刮）",
+  "author": "Jayden 车队自己用代码建模（src/cockpit.js）",
+  "url": "",
+  "license": "自制，无第三方素材",
+  "modified": "皮革、碳纤维、翻毛皮、拉丝金属、木纹都是着色器现算；仪表和小地图是运行时现画的图，不下载任何文件；12-27：关掉代码捏的手和手臂，方向盘最多转 66 度，阳光只从挡风玻璃和侧窗照进来（按太阳方向现算），外面暗时仪表背光变亮；奖杯换成真金属材质、底座圆角"
+ },
+ {
+  "part": "cockpit",
+  "title": "驾驶座实拍质感车内图（三种车型的仪表台、方向盘、雨刮）",
+  "author": "AI 工具生成（public/cockpit/photo/），src/pitphoto.js 贴在镜头前，AI 生成",
+  "url": "",
+  "license": "自制，无第三方素材（AI 生成）",
+  "modified": "12-27：照片层替代代码建模驾驶舱（旧的留作照片没下载好时的备用）；仪表、中控小地图、后视镜实时画面、方向盘转动、雨刮和玻璃水珠、阳光光斑、亮度跟窗外都是运行时现算"
+ },
+ {
+  "part": "code",
+  "title": "游戏程序（app.js、index.html 里本项目自己写的部分）",
+  "author": "Jayden 车队",
+  "url": "",
+  "license": "自制",
+  "file": "public/app.js, public/index.html, public/credits/index.json",
+  "modified": "自己写的代码"
+ },
+ {
+  "part": "code",
+  "title": "three.js 0.188.0（3D 引擎，打包进 app.js）",
+  "author": "three.js authors",
+  "url": "https://github.com/mrdoob/three.js",
+  "license": "MIT",
+  "file": "public/app.js",
+  "modified": "未改，只打包压缩"
+ },
+ {
+  "part": "code",
+  "title": "fflate（three.js 附带的解压库，打包进 app.js）",
+  "author": "Arjun Barrett（101arrowz）",
+  "url": "https://github.com/101arrowz/fflate",
+  "license": "MIT",
+  "file": "public/app.js",
+  "modified": "未改"
+ },
+ {
+  "part": "code",
+  "title": "meshoptimizer 解码器（three.js 附带，打包进 app.js）",
+  "author": "Arseny Kapoulkine",
+  "url": "https://github.com/zeux/meshoptimizer",
+  "license": "MIT",
+  "file": "public/app.js",
+  "modified": "未改"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Yellowtail, Brazil.JPG",
+  "author": "Fernando Mistrorigo de Almeida",
+  "url": "https://commons.wikimedia.org/wiki/File:Yellowtail,_Brazil.JPG",
+  "license": "CC BY 3.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "yellowtail-kingfish"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Banc de thons albacores (Thunnus albacares) (Ifremer 00568-68027 - 25175).jpg",
+  "author": "Marc Taquet",
+  "url": "https://commons.wikimedia.org/wiki/File:Banc_de_thons_albacores_(Thunnus_albacares)_(Ifremer_00568-68027_-_25175).jpg",
+  "license": "CC BY 4.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "yellowfin-tuna"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Carangue vorace (Caranx sexfasciatus) sous DCP dérivant (Ifremer 00543-65521).jpg",
+  "author": "Marc Taquet",
+  "url": "https://commons.wikimedia.org/wiki/File:Carangue_vorace_(Caranx_sexfasciatus)_sous_DCP_d%C3%A9rivant_(Ifremer_00543-65521).jpg",
+  "license": "CC BY 4.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "bigeye-trevally"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Carangue têtue (Caranx ignobilis) (Ifremer 00755-86700).jpg",
+  "author": "Hugues Evano (IFREMER, Délégation océan Indien (DOI), Département Ressources Bio",
+  "url": "https://commons.wikimedia.org/wiki/File:Carangue_t%C3%AAtue_(Caranx_ignobilis)_(Ifremer_00755-86700).jpg",
+  "license": "CC BY 4.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "giant-trevally"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Blue-banded Sea Perch, colour. Lutjanus kasmira (Forskal). Marshall's \"Tropical Fishes of the Great Barrier Reef\" (1966) colour plate 19 No 197.jpg",
+  "author": "Queensland State Archives",
+  "url": "https://commons.wikimedia.org/wiki/File:Blue-banded_Sea_Perch,_colour._Lutjanus_kasmira_(Forskal)._Marshall%27s_%22Tropical_Fishes_of_the_Great_Barrier_Reef%22_(1966)_colour_plate_19_No_197.jpg",
+  "license": "Public domain",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "bluestripe-snapper"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Lutjanus sebae 2.jpg",
+  "author": "Brian Gratwicke",
+  "url": "https://commons.wikimedia.org/wiki/File:Lutjanus_sebae_2.jpg",
+  "license": "CC BY 2.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "red-emperor"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Pagrus auratus (FDA 280).jpg",
+  "author": "The U.S. Food and Drug Administration",
+  "url": "https://commons.wikimedia.org/wiki/File:Pagrus_auratus_(FDA_280).jpg",
+  "license": "Public domain",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "pink-snapper"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Epinephelus lanceolatus 439861024.jpg",
+  "author": "James H",
+  "url": "https://commons.wikimedia.org/wiki/File:Epinephelus_lanceolatus_439861024.jpg",
+  "license": "CC BY 4.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "giant-grouper"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Emperor angelfish (Pomacanthus imperator),.jpg",
+  "author": "brian.gratwicke",
+  "url": "https://commons.wikimedia.org/wiki/File:Emperor_angelfish_(Pomacanthus_imperator),.jpg",
+  "license": "CC BY 2.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "emperor-angelfish"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Fähnchen-Falterfisch (Chaetodon auriga).jpg",
+  "author": "Holger Krisp",
+  "url": "https://commons.wikimedia.org/wiki/File:F%C3%A4hnchen-Falterfisch_(Chaetodon_auriga).jpg",
+  "license": "CC BY 3.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "threadfin-butterfly"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Moorish Idol at Aliwal Shoal, KwaZulu-Natal, South Africa (5950818609).jpg",
+  "author": "Derek Keats from Johannesburg, South Africa",
+  "url": "https://commons.wikimedia.org/wiki/File:Moorish_Idol_at_Aliwal_Shoal,_KwaZulu-Natal,_South_Africa_(5950818609).jpg",
+  "license": "CC BY 2.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "moorish-idol"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "2011-08-14 San Francisco 015 Pier 39, Aquarium of the Bay (6091622923).jpg",
+  "author": "Allie_Caulfield from Germany",
+  "url": "https://commons.wikimedia.org/wiki/File:2011-08-14_San_Francisco_015_Pier_39,_Aquarium_of_the_Bay_(6091622923).jpg",
+  "license": "CC BY 2.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "palette-tang"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Fish 2008.jpg",
+  "author": "Elizabeth Roberts",
+  "url": "https://commons.wikimedia.org/wiki/File:Fish_2008.jpg",
+  "license": "CC BY 2.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "yellow-tang-p"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Bolbometopon muricatum 104288619.jpg",
+  "author": "Kevin Judge",
+  "url": "https://commons.wikimedia.org/wiki/File:Bolbometopon_muricatum_104288619.jpg",
+  "license": "CC BY 4.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "bumphead-parrot"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Moon wrasse (Thalassoma lunare) (46387007274).jpg",
+  "author": "Rickard Zerpe",
+  "url": "https://commons.wikimedia.org/wiki/File:Moon_wrasse_(Thalassoma_lunare)_(46387007274).jpg",
+  "license": "CC BY 2.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "moon-wrasse"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "2011-11-23 11-26 Las Vegas 281 Mandalay Bay, Aquarium.jpg",
+  "author": "Allie_Caulfield",
+  "url": "https://commons.wikimedia.org/wiki/File:2011-11-23_11-26_Las_Vegas_281_Mandalay_Bay,_Aquarium.jpg",
+  "license": "CC BY 2.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "humphead-wrasse"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Lisbon, Oceanarium, Zebra shark.JPG",
+  "author": "Dguendel",
+  "url": "https://commons.wikimedia.org/wiki/File:Lisbon,_Oceanarium,_Zebra_shark.JPG",
+  "license": "CC BY 4.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "zebra-shark"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Phyllopteryx taeniolatus - Lawrence Hylton - 594181003.jpeg",
+  "author": "Lawrence Hylton",
+  "url": "https://commons.wikimedia.org/wiki/File:Phyllopteryx_taeniolatus_-_Lawrence_Hylton_-_594181003.jpeg",
+  "license": "CC BY 4.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "weedy-seadragon"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Blue-green Chromis, Kiribati imported from iNaturalist photo 345755248.jpg",
+  "author": "(c) Debra Baker, some rights reserved (CC BY)",
+  "url": "https://commons.wikimedia.org/wiki/File:Blue-green_Chromis,_Kiribati_imported_from_iNaturalist_photo_345755248.jpg",
+  "license": "CC BY 4.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "blue-green-chromis"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Blue-green puller.jpg",
+  "author": "DaraKero_F",
+  "url": "https://commons.wikimedia.org/wiki/File:Blue-green_puller.jpg",
+  "license": "CC BY 2.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "anthias"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "FMIB 45518 Heterodontus philippi.jpeg",
+  "author": "Edgar Ravenswood Waite",
+  "url": "https://commons.wikimedia.org/wiki/File:FMIB_45518_Heterodontus_philippi.jpeg",
+  "license": "Public domain",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "port-jackson-shark"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Eastern Blue Groper, Cabbage Tree Bay, Australia imported from iNaturalist photo 403974412.jpg",
+  "author": "(c) Bruce Deagle, some rights reserved (CC BY)",
+  "url": "https://commons.wikimedia.org/wiki/File:Eastern_Blue_Groper,_Cabbage_Tree_Bay,_Australia_imported_from_iNaturalist_photo_403974412.jpg",
+  "license": "CC BY 4.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "blue-groper"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Sardinops neopilchardus by Frank Edward Clarke.jpg",
+  "author": "Frank Edward Clarke",
+  "url": "https://commons.wikimedia.org/wiki/File:Sardinops_neopilchardus_by_Frank_Edward_Clarke.jpg",
+  "license": "Public domain",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "pilchard"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Histoire naturelle des poissons (Pl. 13) (7949902076).jpg",
+  "author": "Buffon, Georges Louis Leclerc; Cuvier, Georges; Valenciennes",
+  "url": "https://commons.wikimedia.org/wiki/File:Histoire_naturelle_des_poissons_(Pl._13)_(7949902076).jpg",
+  "license": "Public domain",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "barramundi"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Batfish - 36891401103.jpg",
+  "author": "lwolfartist",
+  "url": "https://commons.wikimedia.org/wiki/File:Batfish_-_36891401103.jpg",
+  "license": "CC BY 2.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "batfish"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Atypichthys strigatus 589709147.jpg",
+  "author": "Lawrence Hylton",
+  "url": "https://commons.wikimedia.org/wiki/File:Atypichthys_strigatus_589709147.jpg",
+  "license": "CC BY 4.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "mado"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "A lemon shark rests on the bottom as a remora gives him a teeth cleaning.jpg",
+  "author": "GregAmptman",
+  "url": "https://commons.wikimedia.org/wiki/File:A_lemon_shark_rests_on_the_bottom_as_a_remora_gives_him_a_teeth_cleaning.jpg",
+  "license": "CC BY 4.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "lemon-shark-p"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Coral trout at Dangerous Reef, St John's reefs, Red Sea, Egypt -SCUBA (6328925335).jpg",
+  "author": "Derek Keats from Johannesburg, South Africa",
+  "url": "https://commons.wikimedia.org/wiki/File:Coral_trout_at_Dangerous_Reef,_St_John%27s_reefs,_Red_Sea,_Egypt_-SCUBA_(6328925335).jpg",
+  "license": "CC BY 2.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "coral-trout"
+ },
+ {
+  "part": "fish、sea2-fish",
+  "title": "Amphirion Ocellaris (58618428).jpeg",
+  "author": "Christophe Thibault",
+  "url": "https://commons.wikimedia.org/wiki/File:Amphirion_Ocellaris_(58618428).jpeg",
+  "license": "CC BY 3.0",
+  "modified": "抠图、摆正，游戏里按轮廓充气成有厚度的鱼身（sea2/fish.js）",
+  "use": "clownfish-p"
+ },
+ {
+  "part": "fish",
+  "title": "海洋动物侧面图集 public/sea2/photo/animal.webp（护士鲨、锯鳐、沙虎鲨、柠檬鲨、斑马鲨、双髻鲨、蓝鳍金枪鱼、牛港鰺、叶海龙、草海龙、狮子鱼、黄尾梅鲷、牛鼻鲼、魟鱼、海鳗、银鲳群、石斑鱼、拿破仑鱼、浣熊蝴蝶鱼、尖嘴蝴蝶鱼、丝蝴蝶鱼、皇帝神仙鱼、皇家神仙鱼、小丑鱼、蓝吊、鹦嘴鱼）",
+  "author": "团队用图像生成工具自制（见 .work/cx/g6.txt）",
+  "url": "",
+  "license": "自制（AI 生成）",
+  "modified": "游戏里按轮廓充气成有厚度的鱼身；鳐鱼和“银鲳群”整群照片不用",
+  "use": "animal.webp"
+ },
+ {
+  "part": "fish",
+  "title": "Great White Shark",
+  "author": "Mateus Schwaab",
+  "url": "https://sketchfab.com/3d-models/great-white-shark-e4f107a6d87b424fb165aba9a53d0665",
+  "license": "CC BY 4.0",
+  "modified": "用 sea/*.glb（原模型已由 seakit 处理），游戏里重新着色并加顶点游动",
+  "use": "great-white"
+ },
+ {
+  "part": "fish",
+  "title": "Model 73A - Great Hammerhead Shark",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-73a-great-hammerhead-shark-77d52f2b0e084fe7bcefbc86b920f080",
+  "license": "CC BY-NC 4.0",
+  "modified": "用 sea/*.glb（原模型已由 seakit 处理），游戏里重新着色并加顶点游动",
+  "use": "hammerhead"
+ },
+ {
+  "part": "fish",
+  "title": "Model 54A - Caribbean Reef Shark",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-54a-caribbean-reef-shark-210302e0e0e74c36834fb00aaa14c7c2",
+  "license": "CC BY-NC 4.0",
+  "modified": "用 sea/*.glb（原模型已由 seakit 处理），游戏里重新着色并加顶点游动",
+  "use": "reef-shark"
+ },
+ {
+  "part": "fish",
+  "title": "Model 53A - Flatback Sea Turtle",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-53a-flatback-sea-turtle-442372b7f02b4730882d41d959726156",
+  "license": "CC BY-NC 4.0",
+  "modified": "用 sea/*.glb（原模型已由 seakit 处理），游戏里重新着色并加顶点游动",
+  "use": "flatback-turtle"
+ },
+ {
+  "part": "fish",
+  "title": "Red Barracuda, Sphyraena pinguis",
+  "author": "ffish.asia / floraZia.com",
+  "url": "https://sketchfab.com/3d-models/red-barracuda-sphyraena-pinguis-8771a3aa9d1a40a19e31a45da2b4e2ef",
+  "license": "CC BY 4.0",
+  "modified": "用 sea/*.glb（原模型已由 seakit 处理），游戏里重新着色并加顶点游动",
+  "use": "barracuda"
+ },
+ {
+  "part": "fish",
+  "title": "Simple Moon Jellyfish (Baked Animation)",
+  "author": "n-",
+  "url": "https://sketchfab.com/3d-models/simple-moon-jellyfish-baked-animation-3d911c511f2744ec9bfb99d46d2d6e14",
+  "license": "CC BY 4.0",
+  "modified": "用 sea/*.glb（原模型已由 seakit 处理），游戏里重新着色并加顶点游动",
+  "use": "moon-jelly"
+ },
+ {
+  "part": "fish",
+  "title": "Whale Shark 3D Model",
+  "author": "CanYuTsai",
+  "url": "https://sketchfab.com/3d-models/whale-shark-3d-modelzip-f9a2d0397d79403b82c57a2df59732d5",
+  "license": "CC BY 4.0",
+  "modified": "用 sea/*.glb（原模型已由 seakit 处理），游戏里重新着色并加顶点游动",
+  "use": "whale-shark"
+ },
+ {
+  "part": "fish",
+  "title": "Tiger Shark",
+  "author": "cebraVFX",
+  "url": "https://sketchfab.com/3d-models/tiger-shark-8a19770317984b4a9628934acd587a67",
+  "license": "CC BY 4.0",
+  "modified": "用 sea/*.glb（原模型已由 seakit 处理），游戏里重新着色并加顶点游动",
+  "use": "tiger-shark"
+ },
+ {
+  "part": "fish",
+  "title": "Model 9A - Blacktip Shark",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-9a-blacktip-shark-3bdfcf9c47134d4b9dc9888963622be9",
+  "license": "CC BY-NC 4.0",
+  "modified": "用 sea/*.glb（原模型已由 seakit 处理），游戏里重新着色并加顶点游动",
+  "use": "blacktip-shark"
+ },
+ {
+  "part": "fish",
+  "title": "Model 84A - Manta Ray Feeding",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-84a-manta-ray-feeding-7dfe925693d24f7395ea8166c3de042c",
+  "license": "CC BY-NC 4.0",
+  "modified": "用 sea/*.glb（原模型已由 seakit 处理），游戏里重新着色并加顶点游动",
+  "use": "manta"
+ },
+ {
+  "part": "fish",
+  "title": "Common Stingray",
+  "author": "Ian Christopher",
+  "url": "https://sketchfab.com/3d-models/common-stingray-87fc0c78eafa4a9f95b5739d9b9a23c0",
+  "license": "CC BY 4.0",
+  "modified": "用 sea/*.glb（原模型已由 seakit 处理），游戏里重新着色并加顶点游动",
+  "use": "stingray"
+ },
+ {
+  "part": "fish",
+  "title": "Model 46A - Green sea turtle with shark bite",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-46a-subadult-green-sea-turtle-79d10dc4aa45412ca40f7cf6f099230c",
+  "license": "CC BY-NC 4.0",
+  "modified": "用 sea/*.glb（原模型已由 seakit 处理），游戏里重新着色并加顶点游动",
+  "use": "green-turtle"
+ },
+ {
+  "part": "fish",
+  "title": "Model 72A - Juvenile Leatherback Sea Turtle",
+  "author": "DigitalLife3D",
+  "url": "https://sketchfab.com/3d-models/model-74a-juvenile-leatherback-sea-turtle-820022879ce84a8fab0b95994fd2e6c7",
+  "license": "CC BY-NC 4.0",
+  "modified": "用 sea/*.glb（原模型已由 seakit 处理），游戏里重新着色并加顶点游动",
+  "use": "leatherback"
+ },
+ {
+  "part": "fish",
+  "title": "Sunfish / Poisson Lune",
+  "author": "Batton",
+  "url": "https://sketchfab.com/3d-models/sunfish-poisson-lune-73fa95c5743845e58a2686da7a1f247e",
+  "license": "CC BY 4.0",
+  "modified": "用 sea/*.glb（原模型已由 seakit 处理），游戏里重新着色并加顶点游动",
+  "use": "sunfish"
+ },
+ {
+  "part": "fish",
+  "title": "Jellyfish_001",
+  "author": "n-",
+  "url": "https://sketchfab.com/3d-models/jellyfish-001-d89af687535340609df38ef3325b285a",
+  "license": "CC BY 4.0",
+  "modified": "用 sea/*.glb（原模型已由 seakit 处理），游戏里重新着色并加顶点游动",
+  "use": "jellyfish"
+ },
+ {
+  "part": "fx",
+  "title": "车特效图集（烟团 8 种、火舌 2 种、水珠、水雾、落叶、地面光斑）",
+  "author": "本项目 fx 模块，开机时用程序现画（值噪声+扭曲）",
+  "url": "src/fx.js",
+  "license": "CC0（自制，无第三方素材）",
+  "modified": "2026-12-26 程序生成，不下载任何文件"
+ },
+ {
+  "part": "intro-driver",
+  "title": "开场宣传片 · 小赛车手（出库、手套、面罩、维修墙、方向盘）",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "扩景、裁切、品红抠图与配准检查，导出 WebP。",
+  "note": "画面中的小赛车手为虚构人物。"
+ },
+ {
+  "part": "intro-driver",
+  "title": "开场宣传片 · 最后一圈与夺冠（并排竞速、冲线、欢呼、车门庆祝、肩扛、举杯、领奖台、大屏）",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "参考原车手图生成，编辑干净背景，人物抠图、配准、裁切及大屏透明处理，导出 WebP。",
+  "note": "人物、车队与赛车均为虚构。"
+ },
+ {
+  "part": "intro-driver",
+  "title": "开场宣传片 · 赛前与起步（航拍、入场看台、维修房、排气、发车格、起步）",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "参考既有开场画面使用内置 imagegen 生成，导出 WebP。",
+  "note": "赛道取景灵感来自墨尔本东南郊区，赛事、人物与赛车均为虚构。"
+ },
+ {
+  "part": "intro-driver",
+  "title": "开场宣传片 · 开场加长（晨练、换胎、戴盔、通道、街道航拍、维修房相框）",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "参考既有开场剧照使用内置 imagegen 生成，校准相框透明区域并导出 WebP。",
+  "note": "人物、车队与赛车均为虚构。"
+ },
+ {
+  "part": "intro-driver",
+  "title": "完赛片尾 · 小赛车手与车队（冲线、开门、击掌、同行、奖牌、相框、夕阳）",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "参考开场剧照使用内置 imagegen 生成，校准相框透明区域，导出 WebP。",
+  "note": "人物、车队与赛车均为虚构。"
+ },
+ {
+  "part": "intro-driver",
+  "title": "开场宣传片 · 雨天大片（暴雨、面罩、雨车、轮胎水花、并排、湿弯、大屏、夺冠）",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "参考原片生成，调整构图、轻微降噪、大屏透明区域配准，导出 WebP。",
+  "note": "画面中的小赛车手为虚构人物。"
+ },
+ {
+  "part": "intro-driver",
+  "title": "夺冠片尾 · 夺冠之夜与海岸日出（绕场、烟花、奔向车队、金雨、亲吻奖杯、城市大屏、荣誉柜、驶向日出）",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "参考原车与车手剧照生成，校正屏幕和相框、制作透明照片区，柔化烟花细节并导出 WebP。",
+  "note": "画面中的小赛车手为虚构人物。"
+ },
+ {
+  "part": "intro-driver",
+  "title": "开场宣传片 · 海底大片（隧道入口、鲸鲨、面罩倒影、沙丁鱼群、鲨鱼、海龟、水族馆大屏、冲出隧道）",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "参考既有开场剧照使用内置 imagegen 生成，处理大屏透明区域，导出 WebP。",
+  "note": "场景、车手与赛车均为虚构。"
+ },
+ {
+  "part": "intro-driver",
+  "title": "领奖台 · 黄昏街道赛、烟花夜场、暴雨、水族馆与双杯合影",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "参考开场和片尾剧照，使用内置 imagegen 生成场景和补图，校正大屏透视、制作透明屏幕，分离奖杯、石台和近景手臂，导出双层 WebP。",
+  "note": "场景均为虚构。对应 poddusk、podnight、podrain、podsea、podtwo。"
+ },
+ {
+  "part": "intro-driver",
+  "title": "双人领奖台 · 暴雨夜与海底水族馆",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "使用内置 imagegen 参考原领奖台剧照生成等高双杯，校正大屏并抠出透明区域，沿用同场地空台底图补齐遮挡，分离奖杯、石台和近景手臂，导出双层 WebP。",
+  "note": "场景均为虚构。对应 podrain2、podsea2。"
+ },
+ {
+  "part": "intro-driver",
+  "title": "领奖台 · 晴天白天（单人、双人）",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "以 poddusk、podtwo 为底稿用内置 imagegen 改成白天，大屏透明洞沿用原图，前景调色去橙",
+  "note": "场景均为虚构。对应 podday、podday2。"
+ },
+ {
+  "part": "intro",
+  "title": "开场短片完整版的场地（街道赛道、维修房、看台、照片观众、大屏、五灯龙门架）",
+  "author": "见 credits/race.json、credits/people.json、credits/city*.json",
+  "url": "src/env/city/race.js",
+  "license": "见各模块 credits",
+  "modified": "开场不复制、不改这些文件，只在真实街道世界里摆机位，并通过 lights:n / lights:out 事件点亮龙门架红灯"
+ },
+ {
+  "part": "intro",
+  "title": "开场轻量版场景（街道素材没下完时用：维修房、看台、龙门架、横幅、柏油、铁丝网）",
+  "author": "本项目（代码现场生成，没有下载素材）",
+  "url": "src/intro.js",
+  "license": "CC0",
+  "modified": "全部程序生成"
+ },
+ {
+  "part": "intro",
+  "title": "排气火焰、尾气烟、字幕条、标题卡",
+  "author": "本项目（代码现场画）",
+  "url": "src/intro.js",
+  "license": "CC0",
+  "modified": "全部程序生成；尾气烟的风向风力读 wx.js 的 WX.wind"
+ },
+ {
+  "part": "intro",
+  "title": "照片海报版式（黑金、绿金、报纸头条、选手介绍卡、Jayden 车队设计海报）",
+  "author": "本项目（代码现场画）",
+  "url": "src/photos.js",
+  "license": "CC0",
+  "modified": "全部程序生成；家长选的照片只存 iPad 的 IndexedDB，不进任何文件"
+ },
+ {
+  "part": "intro",
+  "title": "观众图集 crowd.webp（借用 people 负责人的素材，许可见 public/people/README.md）",
+  "author": "Microsoft Rocketbox",
+  "url": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "license": "MIT",
+  "modified": "people 负责人烘焙；开场里只引用，不改文件"
+ },
+ {
+  "part": "intro",
+  "title": "开场曲 intro.m4a（借用 music 负责人的曲子，许可见 credits/music.json）",
+  "author": "见 credits/music.json",
+  "url": "public/music/intro.m4a",
+  "license": "见 credits/music.json",
+  "modified": "开场里只通过 emit('music','intro') 播放"
+ },
+ {
+  "part": "livery",
+  "title": "拉花图案 20 种（金色闪电、斜切色块、火焰、6 号赛车、双条纹、鲨鱼嘴、箭羽、星空、拉力弧线、碳纤维、龙鳞、速度线、极光、碎片迷彩、复古圆环、格子旗、虎纹、蜂巢、撕裂纹、极简细线）和自编赞助商小标",
+  "author": "本项目自己用代码画（src/livery.js、src/carmat.js），没有用外部素材",
+  "url": "",
+  "license": "自制",
+  "modified": "无"
+ },
+ {
+  "part": "look",
+  "title": "天空 HDRI：Kloofendal 48d Partly Cloudy (Pure Sky)（蓝天积云）",
+  "author": "Greg Zaal（原图）、Jarod Guest（天空修补）/ Poly Haven",
+  "url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+  "license": "CC0",
+  "file": "public/tex/sky.hdr, public/tex/sky-lo.hdr, public/tex/sky-hi.webp",
+  "modified": "2K 原图（2048×1024）：方位和仰角转到墨尔本上午 10 点的太阳（东北偏东、42 度）；晴空渐变按 Clayton 街景量出的颜色重算，云的形状保留原图、亮度重新压缩；地平线以下换成暗地面色（sky-lo 为 1024×512）。脚本 .work/day/sky.py；sky-hi.webp：用同一张图的 8K 原图按同一套算法重算，再除以 2K 图得到的高清细节倍率图（8192×1024，仰角 −3°～42°），脚本 .work/sky8/day8.py、day8b.py"
+ },
+ {
+  "part": "look",
+  "title": "暴雨天空 HDRI：Overcast Soil (Pure Sky)（翻滚乌云，地平线亮缝）",
+  "author": "Sergej Majboroda（原图）、Jarod Guest（天空修补）/ Poly Haven",
+  "url": "https://polyhaven.com/a/overcast_soil_puresky",
+  "license": "CC0",
+  "file": "public/wx/storm.hdr",
+  "modified": "r4 storm：2K 原图（2048×1024）去饱和 45%、偏冷、整体 ×0.2 对齐旧暴雨天空亮度；地平线以下换成一片暗灰；量化压到 1.67MB。脚本 .work/r4-storm/py/mk.py"
+ },
+ {
+  "part": "look",
+  "title": "天空 HDRI：The Sky Is On Fire（傍晚晚霞）",
+  "author": "Greg Zaal / Poly Haven",
+  "url": "https://polyhaven.com/a/the_sky_is_on_fire",
+  "license": "CC0",
+  "modified": "去掉地面房屋和电线杆、降低饱和度、转动太阳方位、缩到 2K，导出 public/wx/dusk.hdr；dusk-hi.webp：用同一张图的 8K 原图按同样几何重算的高清细节倍率图，脚本 .work/sky8/dusk8.py",
+  "file": "public/wx/dusk.hdr, public/wx/dusk-hi.webp"
+ },
+ {
   "part": "mountain",
   "title": "岩壁 3（隧道爆破岩面、洞口岩脸）",
   "author": "Dario Barresi（拍摄）、Rico Cilliers（处理），Poly Haven",
@@ -130,7 +1535,7 @@
  {
   "part": "mountain",
   "title": "蕨类 2（洞口植物）",
-  "author": "Poly Haven",
+  "author": "Rob Tuytel（扫描）、Rico Cilliers（建模）/ Poly Haven（2026-12-27 用 api.polyhaven.com/info/fern_02 核对）",
   "url": "https://polyhaven.com/a/fern_02",
   "license": "CC0",
   "modified": "颜色图和透明图合成一张带透明的 webp：fern_c"
@@ -142,6 +1547,659 @@
   "url": "",
   "license": "本项目",
   "modified": "无外部素材"
+ },
+ {
+  "part": "music",
+  "use": "intro",
+  "title": "Furious Freak",
+  "author": "Kevin MacLeod (incompetech.com)",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Furious%20Freak.mp3",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Furious Freak\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+  "modified": "从原曲 31 秒（起势）剪到 71.9 秒，原曲 59.40–71.85 秒（8 小节）做成循环段；响度统一到 -16 LUFS（实测 -16.7），转 AAC 112kbps 立体声（public/music/intro.m4a）"
+ },
+ {
+  "part": "music",
+  "use": "menu",
+  "title": "Flying Kerfuffle",
+  "author": "Kevin MacLeod (incompetech.com)",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Flying%20Kerfuffle.mp3",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Flying Kerfuffle\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+  "modified": "截取原曲 9.97–36.63 秒（16 小节）做成无缝循环，循环段尾部 0.417 秒与起点前的音乐等功率交叉淡化；响度统一到 -16 LUFS（实测 -16.1），转 AAC 112kbps 立体声（public/music/menu.m4a）"
+ },
+ {
+  "part": "music",
+  "use": "race",
+  "title": "Exhilarate",
+  "author": "Kevin MacLeod (incompetech.com)",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Exhilarate.mp3",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Exhilarate\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+  "modified": "截取原曲 31.44–65.32 秒（24 小节）做成无缝循环，循环段尾部 0.352 秒与起点前的音乐等功率交叉淡化；响度统一到 -16 LUFS（实测 -16.1），转 AAC 112kbps 立体声（public/music/race.m4a）"
+ },
+ {
+  "part": "music",
+  "use": "race2",
+  "title": "Upbeat Forever",
+  "author": "Kevin MacLeod (incompetech.com)",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Upbeat%20Forever.mp3",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Upbeat Forever\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+  "modified": "截取原曲 7.61–54.44 秒（32 小节）做成无缝循环，循环段尾部 0.366 秒与起点前的音乐等功率交叉淡化；响度统一到 -16 LUFS（实测 -16.1），转 AAC 112kbps 立体声（public/music/race2.m4a）"
+ },
+ {
+  "part": "music",
+  "use": "storm",
+  "title": "Blown Away",
+  "author": "Kevin MacLeod (incompetech.com)",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Blown%20Away.mp3",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Blown Away\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+  "modified": "截取原曲 100.12–133.98 秒（24 小节）做成无缝循环，循环段尾部 0.352 秒与起点前的音乐等功率交叉淡化；响度统一到 -16 LUFS（实测 -16.0），转 AAC 112kbps 立体声（public/music/storm.m4a）"
+ },
+ {
+  "part": "music",
+  "use": "sea",
+  "title": "Airship Serenity",
+  "author": "Kevin MacLeod (incompetech.com)",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Airship%20Serenity.mp3",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Airship Serenity\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+  "modified": "截取原曲 48.89–126.84 秒（24 小节）做成无缝循环，循环段尾部 0.5 秒与起点前的音乐等功率交叉淡化；响度统一到 -16 LUFS（实测 -16.0），转 AAC 112kbps 立体声（public/music/sea.m4a）"
+ },
+ {
+  "part": "music",
+  "use": "win",
+  "title": "NewsSting",
+  "author": "Kevin MacLeod (incompetech.com)",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/NewsSting.mp3",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"NewsSting\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+  "modified": "截取开头 8.6 秒，结尾 1.2 秒淡出；响度统一到 -16 LUFS（实测 -16.0），转 AAC 112kbps 立体声（public/music/win.m4a）"
+ },
+ {
+  "part": "people",
+  "title": "Microsoft Rocketbox Avatar Library（成人、孩子虚拟人 Female_Adult_01/02/04/05/08、Male_Adult_01/02/03/05/09、Female_Child_01/02、Male_Child_01/02）",
+  "author": "Microsoft",
+  "url": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "license": "MIT",
+  "modified": "离线渲染成看台贴片图集 public/people/crowd.webp；加了帽子和小旗"
+ },
+ {
+  "part": "people",
+  "title": "Microsoft Rocketbox Animations（cheer、claphands、wave、take_picture、walk_neutral、crouch_idle、idle_neutral）",
+  "author": "Microsoft",
+  "url": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "license": "MIT",
+  "modified": "截取片段、套到孩子骨架（只用转动）、降到 15 帧"
+ },
+ {
+  "part": "race",
+  "title": "赛场观众、裁判、技师照片图集 public/people/real.webp",
+  "author": "本项目素材师（图像生成，虚构人物）",
+  "url": "",
+  "license": "本项目自有（AI 生成）",
+  "modified": "裁成横排卡片，按镜头转向、受太阳光照、脚下加接触影子"
+ },
+ {
+  "part": "race",
+  "title": "维修房正面照片 public/cityart/photo/race_garage.webp",
+  "author": "本项目素材师（图像生成）",
+  "url": "",
+  "license": "本项目自有（AI 生成）",
+  "modified": "贴在维修房正面，6.5 米一间"
+ },
+ {
+  "part": "race",
+  "title": "铁丝网、彩旗、直升机、看台钢结构",
+  "author": "race 模块程序生成",
+  "url": "",
+  "license": "本项目自有",
+  "modified": ""
+ },
+ {
+  "part": "race",
+  "title": "赛事广告横幅 public/cityart/photo/ad.webp（自编赞助商和 Jayden 车队）",
+  "author": "本项目素材师（图像生成，虚构品牌）",
+  "url": "",
+  "license": "本项目自有（AI 生成）",
+  "modified": "只裁横幅进广告图集；护墙按顺序轮换，Jayden 车队只放起点区"
+ },
+ {
+  "part": "race",
+  "title": "预制混凝土护墙照片 public/cityart/photo/race_wall1.webp",
+  "author": "本项目素材师（图像生成）",
+  "url": "",
+  "license": "本项目自有（AI 生成）",
+  "modified": "每块 4 米随机左右翻转，加底部脏水和轮胎黑印"
+ },
+ {
+  "part": "race",
+  "title": "起跑彩纸",
+  "author": "race 模块程序生成",
+  "url": "",
+  "license": "本项目自有",
+  "modified": "下雨不撒"
+ },
+ {
+  "part": "race",
+  "title": "赛场物件照片 public/cityart/photo/raceprop.webp（裁判岗亭、摄像台、帐篷、食品车、救护车、消防车、发电机、灭火器、LED 屏桁架、领奖台、轮胎）",
+  "author": "本项目素材师（图像生成）",
+  "url": "",
+  "license": "本项目自有（AI 生成）",
+  "modified": "缩到 2048 宽，抠透明边做照片立牌；LED 屏桁架裁出立柱和横梁拼成五灯龙门架"
+ },
+ {
+  "part": "race",
+  "title": "预制混凝土护墙照片 public/cityart/photo/race_wall2.webp、race_wall3.webp",
+  "author": "本项目素材师（图像生成）",
+  "url": "",
+  "license": "本项目自有（AI 生成）",
+  "modified": "和 wall1 按块轮换（带轮胎擦痕的块）"
+ },
+ {
+  "part": "sea-hall-photo",
+  "title": "海底赛道 · 大厅展示缸墙面",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "调整边缘、缩放、半幅平移检查拼接，导出 hall_wall.webp"
+ },
+ {
+  "part": "sea-hall-photo",
+  "title": "海底赛道 · 大厅格栅吊顶",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "调整边缘、缩放、半幅平移检查拼接，导出 hall_ceil.webp"
+ },
+ {
+  "part": "sea-hall-photo",
+  "title": "海底赛道 · 大厅水磨石地面",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "调整边缘、缩放、半幅平移检查拼接，导出 hall_floor.webp"
+ },
+ {
+  "part": "sea-hall-photo",
+  "title": "海底赛道 · 隧道短绒步道",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "调整边缘、缩放、半幅平移检查拼接，导出 tunnel_carpet.webp"
+ },
+ {
+  "part": "sea-hall-photo",
+  "title": "海底赛道 · 隧道护墙",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "调整边缘、缩放、半幅平移检查拼接，导出 tunnel_wall.webp"
+ },
+ {
+  "part": "sea-hall-photo",
+  "title": "海底赛道 · 游客图集",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、分排对齐，标注游客范围与估计身高，导出 visitors.webp"
+ },
+ {
+  "part": "sea-photo",
+  "title": "海底赛道 · 巨型水族窗",
+  "author": "Jayden 车队 · 自家 AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "调整左右亮度、缩放，导出 halltank.webp"
+ },
+ {
+  "part": "sea-photo",
+  "title": "海底赛道 · 蓝色护墙与格栅灯",
+  "author": "Jayden 车队 · 自家 AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "对齐格栅、衔接左右边缘，导出 tunnel_wall.webp"
+ },
+ {
+  "part": "sea-photo",
+  "title": "海底赛道 · 盾形鱼类说明牌",
+  "author": "Jayden 车队 · 自家 AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "清理透明边缘、分格居中，导出 tunnel_sign.webp"
+ },
+ {
+  "part": "sea-photo",
+  "title": "海底赛道 · 密集礁鱼与斜游鲹群",
+  "author": "Jayden 车队 · 自家 AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "洋红抠图、去溢色、横向无缝拼接，导出 fishwall.webp"
+ },
+ {
+  "part": "sea-school-photo",
+  "title": "海底隧道 · sardine_wall",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 school.webp"
+ },
+ {
+  "part": "sea-school-photo",
+  "title": "海底隧道 · sardine_arc",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 school.webp"
+ },
+ {
+  "part": "sea-school-photo",
+  "title": "海底隧道 · jack_wall",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 school.webp"
+ },
+ {
+  "part": "sea-school-photo",
+  "title": "海底隧道 · jack_vortex",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 school.webp"
+ },
+ {
+  "part": "sea-school-photo",
+  "title": "海底隧道 · snapper",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 school.webp"
+ },
+ {
+  "part": "sea-school-photo",
+  "title": "海底隧道 · fusilier",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 school.webp"
+ },
+ {
+  "part": "sea-school-photo",
+  "title": "海底隧道 · barracuda",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 school.webp"
+ },
+ {
+  "part": "sea-school-photo",
+  "title": "海底隧道 · convict",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 school.webp"
+ },
+ {
+  "part": "sea-water-photo",
+  "title": "海底隧道 · reef",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "调色、缩放、轻微抖动，合入 water.webp"
+ },
+ {
+  "part": "sea-water-photo",
+  "title": "海底隧道 · kelp",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "调色、缩放、轻微抖动，合入 water.webp"
+ },
+ {
+  "part": "sea-water-photo",
+  "title": "海底隧道 · ocean",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "调色、缩放、轻微抖动，合入 water.webp"
+ },
+ {
+  "part": "sea-water-photo",
+  "title": "海底隧道 · whale",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "调色、缩放、轻微抖动，合入 water.webp"
+ },
+ {
+  "part": "sea-water-photo",
+  "title": "海底隧道 · jelly",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "调色、缩放、轻微抖动，合入 water.webp"
+ },
+ {
+  "part": "sea-water-photo",
+  "title": "海底隧道 · exit",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "调色、缩放、轻微抖动，合入 water.webp"
+ },
+ {
+  "part": "sea-water-photo",
+  "title": "海底隧道 · reef1",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 wing.webp"
+ },
+ {
+  "part": "sea-water-photo",
+  "title": "海底隧道 · reef2",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 wing.webp"
+ },
+ {
+  "part": "sea-water-photo",
+  "title": "海底隧道 · reef3",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 wing.webp"
+ },
+ {
+  "part": "sea-water-photo",
+  "title": "海底隧道 · kelp1",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 wing.webp"
+ },
+ {
+  "part": "sea-water-photo",
+  "title": "海底隧道 · kelp2",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 wing.webp"
+ },
+ {
+  "part": "sea-water-photo",
+  "title": "海底隧道 · big1",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 wing.webp"
+ },
+ {
+  "part": "sea-water-photo",
+  "title": "海底隧道 · big2",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 wing.webp"
+ },
+ {
+  "part": "sea-water-photo",
+  "title": "海底隧道 · dark1",
+  "author": "Jayden 车队 · AI 生成",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "品红抠图、去溢色、缩放，合入 wing.webp"
+ },
+ {
+  "part": "sea2-env",
+  "title": "水族馆海底隧道（亚克力拱、不锈钢肋、深色路面和地灯、水色和能见度、光柱、海床、假山后墙、礁石、程序珊瑚、海带）",
+  "author": "本项目自己用代码生成（由旧 aqua.js 改写）",
+  "url": "",
+  "license": "CC0",
+  "modified": "src/env/sea2/tunnel.js"
+ },
+ {
+  "part": "sea2-env",
+  "title": "水族馆大厅（石材地面、30 米观景窗和窗后水缸、参观人群剪影、起跑龙门架、大屏、海报、指示牌）",
+  "author": "本项目自己用代码生成",
+  "url": "",
+  "license": "CC0",
+  "modified": "src/env/sea2/hall.js"
+ },
+ {
+  "part": "sea2-env",
+  "title": "岩壁 3（隧道礁石、假山后墙、大厅水缸岩壁）",
+  "author": "Dario Barresi（拍摄）、Rico Cilliers（处理），Poly Haven",
+  "url": "https://polyhaven.com/a/rock_face_03",
+  "license": "CC0",
+  "modified": "沿用 public/tex/rockface_*.webp（mountain 已转换），只改颜色"
+ },
+ {
+  "part": "sea2-env",
+  "title": "沙地、柏油、混凝土贴图",
+  "author": "沿用 public/tex 里已登记的贴图（见 credits/circuit.json、credits/mountain.json）",
+  "url": "",
+  "license": "CC0",
+  "modified": "只改颜色和铺贴尺寸"
+ },
+ {
+  "part": "sea2",
+  "title": "海底隧道照片素材：岩面 rock_limestone/rock_cave/rock_reef、地面 floor、沙 sand、水面 surface、玻璃水渍 glass",
+  "author": "项目自制（用图像生成工具生成并抠图压缩）",
+  "url": "public/sea2/photo/",
+  "license": "CC0（自有）（AI 生成）",
+  "modified": "游戏里按世界坐标三面投影、加水吸收和光斑"
+ },
+ {
+  "part": "sea2",
+  "title": "海底造景照片 deco.webp（珊瑚、海绵、海藻、整株海带、礁石、沉船残骸）",
+  "author": "项目自制（AI 工具生成），AI 生成",
+  "url": "public/sea2/photo/deco.webp",
+  "license": "CC0（自有）（AI 生成）",
+  "modified": "载入时缩到 2048 宽；做成随水流摆动的照片片"
+ },
+ {
+  "part": "sea2",
+  "title": "远景造景墙 reefwall_a/b/c、大厅观景窗远景 hallwin",
+  "author": "项目自制（AI 工具生成，任务 .work/cx/sea-1.txt），AI 生成",
+  "url": "public/sea2/photo/",
+  "license": "CC0（自有）（AI 生成）",
+  "modified": "隧道两边 27–30 米外的远景层，叠加水的吸收"
+ },
+ {
+  "part": "sea2",
+  "title": "背对镜头的参观者照片 people/real.webp（back 类）",
+  "author": "项目自制（观众组），AI 生成",
+  "url": "public/people/real.webp",
+  "license": "CC0（自有）（AI 生成）",
+  "modified": "只裁出 back 行、缩到 2048 宽，逆光压暗"
+ },
+ {
+  "part": "sea2",
+  "title": "水底光斑（焦散）图 caustic.webp",
+  "author": "本项目程序算出来的（模拟阳光穿过水面折射）",
+  "url": "",
+  "license": "自制",
+  "file": "public/sea2/photo/caustic.webp",
+  "modified": "脚本 .work/me/se/caustic.py，512×512 灰度、四边无缝"
+ },
+ {
+  "part": "tex",
+  "title": "地面贴图：Asphalt Track",
+  "author": "Dimitrios Savva / Poly Haven",
+  "url": "https://polyhaven.com/a/asphalt_track",
+  "license": "CC0",
+  "file": "public/tex/asphalt_c.webp, public/tex/asphalt_n.webp, public/tex/asphalt_r.webp",
+  "modified": "1K 颜色、法线、AO/粗糙度图缩小转 webp（脚本 tools/fetch-tex.py、tools/tex.mjs）"
+ },
+ {
+  "part": "tex",
+  "title": "地面贴图：Asphalt 02",
+  "author": "Rob Tuytel / Poly Haven",
+  "url": "https://polyhaven.com/a/asphalt_02",
+  "license": "CC0",
+  "file": "public/tex/asphalt2_c.webp, public/tex/asphalt2_n.webp, public/tex/asphalt2_r.webp",
+  "modified": "1K 颜色、法线、AO/粗糙度图缩小转 webp（脚本 tools/fetch-tex.py、tools/tex.mjs）"
+ },
+ {
+  "part": "tex",
+  "title": "地面贴图：Rock Wall 08",
+  "author": "Amal Kumar / Poly Haven",
+  "url": "https://polyhaven.com/a/rock_wall_08",
+  "license": "CC0",
+  "file": "public/tex/rock_c.webp, public/tex/rock_n.webp, public/tex/rock_r.webp",
+  "modified": "1K 颜色、法线、AO/粗糙度图缩小转 webp（脚本 tools/fetch-tex.py、tools/tex.mjs）"
+ },
+ {
+  "part": "tex",
+  "title": "地面贴图：Rock Wall 10",
+  "author": "Amal Kumar / Poly Haven",
+  "url": "https://polyhaven.com/a/rock_wall_10",
+  "license": "CC0",
+  "file": "public/tex/rock2_c.webp, public/tex/rock2_n.webp, public/tex/rock2_r.webp",
+  "modified": "1K 颜色、法线、AO/粗糙度图缩小转 webp（脚本 tools/fetch-tex.py、tools/tex.mjs）"
+ },
+ {
+  "part": "tex",
+  "title": "地面贴图：Aerial Grass Rock",
+  "author": "Rob Tuytel / Poly Haven",
+  "url": "https://polyhaven.com/a/aerial_grass_rock",
+  "license": "CC0",
+  "file": "public/tex/grassrock_c.webp, public/tex/grassrock_n.webp, public/tex/grassrock_r.webp",
+  "modified": "1K 颜色、法线、AO/粗糙度图缩小转 webp（脚本 tools/fetch-tex.py、tools/tex.mjs）"
+ },
+ {
+  "part": "tex",
+  "title": "地面贴图：Sand 01",
+  "author": "Rob Tuytel / Poly Haven",
+  "url": "https://polyhaven.com/a/sand_01",
+  "license": "CC0",
+  "file": "public/tex/sand_c.webp, public/tex/sand_n.webp, public/tex/sand_r.webp",
+  "modified": "1K 颜色、法线、AO/粗糙度图缩小转 webp（脚本 tools/fetch-tex.py、tools/tex.mjs）"
+ },
+ {
+  "part": "tex",
+  "title": "地面贴图：Coast Sand 01",
+  "author": "Rob Tuytel / Poly Haven",
+  "url": "https://polyhaven.com/a/coast_sand_01",
+  "license": "CC0",
+  "file": "public/tex/sand2_c.webp, public/tex/sand2_n.webp, public/tex/sand2_r.webp",
+  "modified": "1K 颜色、法线、AO/粗糙度图缩小转 webp（脚本 tools/fetch-tex.py、tools/tex.mjs）"
+ },
+ {
+  "part": "tex",
+  "title": "地面贴图：Concrete Wall 008",
+  "author": "Charlotte Baglioni（拍摄）、Dario Barresi（处理） / Poly Haven",
+  "url": "https://polyhaven.com/a/concrete_wall_008",
+  "license": "CC0",
+  "file": "public/tex/concrete_c.webp, public/tex/concrete_n.webp, public/tex/concrete_r.webp",
+  "modified": "1K 颜色、法线、AO/粗糙度图缩小转 webp（脚本 tools/fetch-tex.py、tools/tex.mjs）"
+ },
+ {
+  "part": "tex",
+  "title": "地面贴图：Grass Path 2",
+  "author": "Rob Tuytel / Poly Haven",
+  "url": "https://polyhaven.com/a/grass_path_2",
+  "license": "CC0",
+  "file": "public/tex/grass_c.webp, public/tex/grass_n.webp, public/tex/grass_r.webp",
+  "modified": "1K 颜色、法线、AO/粗糙度图缩小转 webp（脚本 tools/fetch-tex.py、tools/tex.mjs）"
+ },
+ {
+  "part": "tex",
+  "title": "地面贴图：Rocky Terrain 02",
+  "author": "Amal Kumar / Poly Haven",
+  "url": "https://polyhaven.com/a/rocky_terrain_02",
+  "license": "CC0",
+  "file": "public/tex/terrain_c.webp, public/tex/terrain_n.webp, public/tex/terrain_r.webp",
+  "modified": "1K 颜色、法线、AO/粗糙度图缩小转 webp（脚本 tools/fetch-tex.py、tools/tex.mjs）"
+ },
+ {
+  "part": "ui",
+  "title": "地图卡片图 map-city / map-storm / map-sea（public/ui/）",
+  "author": "Jayden 车队（游戏内实时画面截图）",
+  "url": "",
+  "license": "自制",
+  "modified": "从本游戏画面截取后裁切、压缩为 webp"
+ },
+ {
+  "part": "ui",
+  "title": "界面图标、Jayden 车队标志、转速表",
+  "author": "Jayden 车队（手绘 SVG）",
+  "url": "",
+  "license": "自制",
+  "modified": ""
+ },
+ {
+  "part": "ui",
+  "title": "赛场海报版式：车手大头照、赞助商广告、直播框、领奖海报、车手资料卡、报纸头条、横幅、竖旗，及没有照片时的头盔设计海报",
+  "author": "Jayden 车队（程序在 iPad 上实时画，src/photos.js）",
+  "url": "",
+  "license": "自制",
+  "modified": "不用任何外部图片和字体，只用 iPad 自带字体；海报里的照片由家长在 iPad 上自己选，只存在 iPad 本机，不属于游戏文件"
+ },
+ {
+  "part": "ui",
+  "title": "驾驶室选择小图 cab-*.webp",
+  "author": "Jayden 车队（驾驶舱照片是 AI 生成，见各 cockpit 条；仪表和窗外街景是游戏画面）",
+  "url": "",
+  "license": "自制（AI 生成）",
+  "file": "public/ui/cab-*.webp",
+  "modified": "把驾驶舱照片、仪表、方向盘和窗外街景拼成小图（脚本 .work/ui/cabthumb.cjs）"
+ },
+ {
+  "part": "ui",
+  "title": "驾驶室窗外街景 out-city.webp",
+  "author": "Jayden 车队（游戏内实时画面截图）",
+  "url": "",
+  "license": "自制",
+  "file": "public/ui/out-city.webp",
+  "modified": "从本游戏街道画面截取、压缩为 webp；画面里的素材见各条署名"
+ },
+ {
+  "part": "voice",
+  "title": "Qwen3-TTS-12Hz-1.7B-CustomVoice（语音合成模型，mlx 8bit 转换版），预设音色 Vivian（女声，全部提示、夸奖、动物介绍）和 Dylan（男声，赛车解说：开场、起跑、终点、冠军）",
+  "author": "Qwen Team, Alibaba Cloud；mlx 转换 mlx-community",
+  "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice ；https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+  "license": "Apache-2.0（模型权重和代码；生成的语音可商用、可公开发布，需保留许可声明）",
+  "modified": "本机离线合成，只用模型自带的预设音色和文字语气要求，没有克隆任何真人声音；每句合成 2–4 遍，用语音识别挑读得最准的一遍；去头尾静音、响度统一到 -16 LUFS、峰值 ≤-1.5 dBFS，AAC 单声道 24kHz 48kbps。工具 tools/voice2.py"
+ },
+ {
+  "part": "voice",
+  "title": "mlx-audio（在 Mac 上跑语音模型的程序库，只用于生成，不进游戏）",
+  "author": "Prince Canuma 等",
+  "url": "https://github.com/Blaizzy/mlx-audio",
+  "license": "MIT",
+  "modified": "未改"
+ },
+ {
+  "part": "voice",
+  "title": "Paraformer-zh-small 语音识别（sherpa-onnx 版，只用于核对读音，不进游戏）",
+  "author": "FunASR / k2-fsa",
+  "url": "https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models",
+  "license": "Apache-2.0",
+  "modified": "未改"
+ },
+ {
+  "part": "wx",
+  "title": "天气和车身特效（雨丝、雨幕、地面水花和薄雾、湿路面和水坑倒影、雨点涟漪、两段式闪电、阵风、云影、车灯光晕、挡风玻璃水珠、车漆清漆层和金属细闪、海底车身环境色、轮胎烟、排气热气、回火火花、积水水幕）",
+  "author": "本项目自己写的程序（src/wx.js），没有用外部素材",
+  "url": "",
+  "license": "项目自有",
+  "file": "src/wx.js, src/fx.js, src/carmat.js",
+  "modified": "全部程序生成"
+ },
+ {
+  "part": "wx",
+  "title": "阴天天空 Farm Field (Pure Sky)（public/wx/cloudy.hdr）",
+  "author": "Dimitrios Savva（拍摄）、Jarod Guest（处理），Poly Haven",
+  "url": "https://polyhaven.com/a/farm_field_puresky",
+  "license": "CC0",
+  "file": "public/wx/cloudy.hdr",
+  "modified": "1K；最亮处压到 12，整体亮度略调"
  },
  {
   "part": "cars",

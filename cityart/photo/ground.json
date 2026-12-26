@@ -1,0 +1,109 @@
+{
+  "size": 1024,
+  "mapSize": 512,
+  "normal": "OpenGL",
+  "channels": {
+    "r": "AO",
+    "g": "roughness"
+  },
+  "items": {
+    "arterial4": {
+      "wm": 4,
+      "hm": 4,
+      "c": "arterial4_c.webp",
+      "n": "arterial4_n.webp",
+      "r": "arterial4_r.webp"
+    },
+    "arterial8": {
+      "wm": 8,
+      "hm": 8,
+      "c": "arterial8_c.webp",
+      "n": "arterial8_n.webp",
+      "r": "arterial8_r.webp"
+    },
+    "patch": {
+      "wm": 4,
+      "hm": 4,
+      "c": "patch_c.webp",
+      "n": "patch_n.webp",
+      "r": "patch_r.webp"
+    },
+    "weeds": {
+      "wm": 2,
+      "hm": 2,
+      "c": "weeds_c.webp",
+      "n": "weeds_n.webp",
+      "r": "weeds_r.webp"
+    },
+    "dry": {
+      "wm": 2,
+      "hm": 2,
+      "c": "dry_c.webp",
+      "n": "dry_n.webp",
+      "r": "dry_r.webp"
+    },
+    "lawn": {
+      "wm": 2,
+      "hm": 2,
+      "c": "lawn_c.webp",
+      "n": "lawn_n.webp",
+      "r": "lawn_r.webp"
+    },
+    "footpath": {
+      "wm": 1.5,
+      "hm": 1.5,
+      "c": "footpath_c.webp",
+      "n": "footpath_n.webp",
+      "r": "footpath_r.webp"
+    },
+    "race": {
+      "wm": 6,
+      "hm": 6,
+      "c": "race_c.webp",
+      "n": "race_n.webp",
+      "r": "race_r.webp"
+    },
+    "parking": {
+      "wm": 4,
+      "hm": 4,
+      "c": "parking_c.webp",
+      "n": "parking_n.webp",
+      "r": "parking_r.webp"
+    },
+    "mulch": {
+      "wm": 2,
+      "hm": 2,
+      "c": "mulch_c.webp",
+      "n": "mulch_n.webp",
+      "r": "mulch_r.webp"
+    },
+    "litter": {
+      "wm": 2,
+      "hm": 2,
+      "c": "litter_c.webp",
+      "n": "litter_n.webp",
+      "r": "litter_r.webp"
+    },
+    "aggregate": {
+      "wm": 2,
+      "hm": 2,
+      "c": "aggregate_c.webp",
+      "n": "aggregate_n.webp",
+      "r": "aggregate_r.webp"
+    },
+    "brick": {
+      "wm": 2,
+      "hm": 2,
+      "c": "brick_c.webp",
+      "n": "brick_n.webp",
+      "r": "brick_r.webp"
+    },
+    "gravel": {
+      "wm": 2,
+      "hm": 2,
+      "c": "gravel_c.webp",
+      "n": "gravel_n.webp",
+      "r": "gravel_r.webp"
+    }
+  }
+}

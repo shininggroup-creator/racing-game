@@ -1,1282 +1,2825 @@
 {
-"v": "k11-4",
-"speaker": 45,
-"speed": 1.0,
+"v": "q3-1",
+"voices": {
+"vivian": "Qwen3-TTS CustomVoice 预设女声 Vivian",
+"dylan": "Qwen3-TTS CustomVoice 预设男声 Dylan"
+},
 "ids": {
 "al_barracuda": {
-"f": "640d3f46826d.m4a",
-"t": "梭子鱼在你的左边",
-"d": 2.11
+"f": "36b8ad35a231.m4a",
+"t": "梭子鱼在你左边！",
+"d": 1.39,
+"who": "vivian"
 },
 "al_blue-whale": {
-"f": "a42d64f23a92.m4a",
-"t": "蓝鲸在你的左边",
-"d": 2.02
+"f": "346545f5d574.m4a",
+"t": "蓝鲸在你左边！",
+"d": 1.3,
+"who": "vivian"
 },
 "al_dolphin": {
-"f": "03f396c4a947.m4a",
-"t": "海豚在你的左边",
-"d": 1.98
+"f": "79d8d8aaf19a.m4a",
+"t": "海豚在你左边！",
+"d": 1.3,
+"who": "vivian"
 },
 "al_flatback-turtle": {
-"f": "425ff7bba56c.m4a",
-"t": "海龟在你的左边",
-"d": 2.06
+"f": "d8821bb85c0e.m4a",
+"t": "海龟在你左边！",
+"d": 0.98,
+"who": "vivian"
 },
 "al_great-white": {
-"f": "567b5cc0e6e7.m4a",
-"t": "鲨鱼在你的左边",
-"d": 1.93
+"f": "b1edfa6569e5.m4a",
+"t": "鲨鱼在你左边！",
+"d": 1.48,
+"who": "vivian"
 },
 "al_hammerhead": {
-"f": "567b5cc0e6e7.m4a",
-"t": "鲨鱼在你的左边",
-"d": 1.93
+"f": "b1edfa6569e5.m4a",
+"t": "鲨鱼在你左边！",
+"d": 1.48,
+"who": "vivian"
 },
 "al_lionfish": {
-"f": "2082fae66d8a.m4a",
-"t": "狮子鱼在你的左边",
-"d": 2.12
+"f": "fcf9f39e030e.m4a",
+"t": "狮子鱼在你左边！",
+"d": 1.78,
+"who": "vivian"
 },
 "al_moon-jelly": {
-"f": "6b96b4351025.m4a",
-"t": "水母在你的左边",
-"d": 2.0
+"f": "9b99f744ed5f.m4a",
+"t": "水母在你左边！",
+"d": 1.3,
+"who": "vivian"
 },
 "al_orca": {
-"f": "ff4b1629442e.m4a",
-"t": "虎鲸在你的左边",
-"d": 2.01
+"f": "90987582a8c2.m4a",
+"t": "虎鲸在你左边！",
+"d": 0.97,
+"who": "vivian"
 },
 "al_parrotfish": {
-"f": "2db9916523b4.m4a",
-"t": "鹦嘴鱼在你的左边",
-"d": 2.02
+"f": "0c513db74919.m4a",
+"t": "鹦嘴鱼在你左边！",
+"d": 1.57,
+"who": "vivian"
 },
 "al_reef-shark": {
-"f": "567b5cc0e6e7.m4a",
-"t": "鲨鱼在你的左边",
-"d": 1.93
+"f": "b1edfa6569e5.m4a",
+"t": "鲨鱼在你左边！",
+"d": 1.48,
+"who": "vivian"
 },
 "ar_barracuda": {
-"f": "e3d809759801.m4a",
-"t": "梭子鱼在你的右边",
-"d": 2.11
+"f": "2e2379db352e.m4a",
+"t": "梭子鱼在你右边！",
+"d": 1.61,
+"who": "vivian"
 },
 "ar_blue-whale": {
-"f": "63f67c02fec3.m4a",
-"t": "蓝鲸在你的右边",
-"d": 1.87
+"f": "ec9c1d0b5a9f.m4a",
+"t": "蓝鲸在你右边！",
+"d": 1.22,
+"who": "vivian"
 },
 "ar_dolphin": {
-"f": "7ca807d84062.m4a",
-"t": "海豚在你的右边",
-"d": 1.95
+"f": "4915c6eb9e39.m4a",
+"t": "海豚在你右边！",
+"d": 1.15,
+"who": "vivian"
 },
 "ar_flatback-turtle": {
-"f": "147cab973e9f.m4a",
-"t": "海龟在你的右边",
-"d": 1.88
+"f": "e96c6845322b.m4a",
+"t": "海龟在你右边！",
+"d": 1.14,
+"who": "vivian"
 },
 "ar_great-white": {
-"f": "c304b07176c6.m4a",
-"t": "鲨鱼在你的右边",
-"d": 1.88
+"f": "0a905c90e834.m4a",
+"t": "鲨鱼在你右边！",
+"d": 1.39,
+"who": "vivian"
 },
 "ar_hammerhead": {
-"f": "c304b07176c6.m4a",
-"t": "鲨鱼在你的右边",
-"d": 1.88
+"f": "0a905c90e834.m4a",
+"t": "鲨鱼在你右边！",
+"d": 1.39,
+"who": "vivian"
 },
 "ar_lionfish": {
-"f": "119239958b7f.m4a",
-"t": "狮子鱼在你的右边",
-"d": 2.04
+"f": "b69c11c8e652.m4a",
+"t": "狮子鱼在你右边！",
+"d": 1.23,
+"who": "vivian"
 },
 "ar_moon-jelly": {
-"f": "1033cba10445.m4a",
-"t": "水母在你的右边",
-"d": 1.85
+"f": "d82d7c87b53d.m4a",
+"t": "水母在你右边！",
+"d": 1.48,
+"who": "vivian"
 },
 "ar_orca": {
-"f": "ef7835d29ebb.m4a",
-"t": "虎鲸在你的右边",
-"d": 1.88
+"f": "e965895c5817.m4a",
+"t": "虎鲸在你右边！",
+"d": 1.43,
+"who": "vivian"
 },
 "ar_parrotfish": {
-"f": "e2c79cc54647.m4a",
-"t": "鹦嘴鱼在你的右边",
-"d": 2.04
+"f": "b2a2ac106d74.m4a",
+"t": "鹦嘴鱼在你右边！",
+"d": 1.4,
+"who": "vivian"
 },
 "ar_reef-shark": {
-"f": "c304b07176c6.m4a",
-"t": "鲨鱼在你的右边",
-"d": 1.88
+"f": "0a905c90e834.m4a",
+"t": "鲨鱼在你右边！",
+"d": 1.39,
+"who": "vivian"
+},
+"cab_auto": {
+"f": "24646468626f.m4a",
+"t": "跟着你的车来配！",
+"d": 1.29,
+"who": "vivian",
+"asr": 1.0
+},
+"cab_classic": {
+"f": "8f7afa20438c.m4a",
+"t": "木头方向盘老爷车！",
+"d": 1.93,
+"who": "vivian",
+"asr": 1.0
+},
+"cab_ev": {
+"f": "beb1bb0601d8.m4a",
+"t": "安静的电动车！",
+"d": 1.13,
+"who": "vivian",
+"asr": 1.0
+},
+"cab_jade": {
+"f": "aec5c45b6bfc.m4a",
+"t": "冠军专属驾驶室！",
+"d": 1.46,
+"who": "vivian",
+"asr": 1.0
+},
+"cab_jdm": {
+"f": "f6d99a8be68a.m4a",
+"t": "街头改装赛车！",
+"d": 1.46,
+"who": "vivian",
+"asr": 1.0
+},
+"cab_jet": {
+"f": "a698305fc913.m4a",
+"t": "像战斗机一样！",
+"d": 1.31,
+"who": "vivian",
+"asr": 1.0
+},
+"cab_lux": {
+"f": "dfa9c2257888.m4a",
+"t": "豪华的真皮座椅！",
+"d": 2.33,
+"who": "vivian",
+"asr": 1.0
+},
+"cab_muscle": {
+"f": "4041358f4d44.m4a",
+"t": "红色的肌肉车！",
+"d": 2.02,
+"who": "vivian",
+"asr": 1.0
+},
+"cab_nova": {
+"f": "fae15b87b370.m4a",
+"t": "未来的飞船！",
+"d": 1.3,
+"who": "vivian",
+"asr": 1.0
+},
+"cab_race": {
+"f": "5678ad9d72f4.m4a",
+"t": "真正的赛车驾驶室！",
+"d": 1.62,
+"who": "vivian",
+"asr": 1.0
+},
+"cab_sub": {
+"f": "abb35150eb65.m4a",
+"t": "深海潜水艇！",
+"d": 1.62,
+"who": "vivian",
+"asr": 1.0
+},
+"cab_super": {
+"f": "3282d2f88825.m4a",
+"t": "碳纤维超级跑车！",
+"d": 1.85,
+"who": "vivian",
+"asr": 1.0
 },
 "car_agera": {
-"f": "2f5549e0a2d1.m4a",
+"f": "bef91611448f.m4a",
 "t": "瑞典超级跑车",
-"d": 1.76
+"d": 1.48,
+"who": "vivian"
 },
 "car_alfa8c": {
-"f": "a3130c16c242.m4a",
+"f": "4321fa666da1.m4a",
 "t": "意大利优雅跑车",
-"d": 2.19
+"d": 1.3,
+"who": "vivian"
 },
 "car_amggt": {
-"f": "f3b85f89175f.m4a",
+"f": "5e061d82ba6c.m4a",
 "t": "德国流线型跑车",
-"d": 2.05
+"d": 1.53,
+"who": "vivian"
 },
 "car_c7": {
-"f": "f8a3f8e19f4b.m4a",
+"f": "bc3095331563.m4a",
 "t": "美国长车头跑车",
-"d": 2.15
+"d": 1.77,
+"who": "vivian"
 },
 "car_camaro": {
-"f": "693b7020bd19.m4a",
+"f": "b799062b11e0.m4a",
 "t": "美国肌肉跑车",
-"d": 1.88
+"d": 1.7,
+"who": "vivian"
 },
 "car_cgt": {
-"f": "091fa5a2e5a6.m4a",
+"f": "553dac3d3318.m4a",
 "t": "德国低趴超级跑车",
-"d": 2.25
+"d": 1.86,
+"who": "vivian"
 },
 "car_chall70": {
-"f": "f35414b2bd81.m4a",
+"f": "731ca077d691.m4a",
 "t": "美国老式肌肉车",
-"d": 2.06
+"d": 1.48,
+"who": "vivian"
 },
 "car_countach": {
-"f": "bbdf0deb8bc7.m4a",
+"f": "06f0c959af00.m4a",
 "t": "意大利楔形跑车",
-"d": 1.95
+"d": 2.5,
+"who": "vivian"
 },
 "car_diablo": {
-"f": "5cf50a0cb352.m4a",
+"f": "2be4ec9eb779.m4a",
 "t": "意大利宽体跑车",
-"d": 2.03
+"d": 1.56,
+"who": "vivian"
 },
 "car_e30": {
-"f": "2140c0776bfd.m4a",
+"f": "6565e135a380.m4a",
 "t": "德国方盒子小车",
-"d": 2.14
+"d": 1.86,
+"who": "vivian"
 },
 "car_f458": {
-"f": "1f1537bb68cd.m4a",
+"f": "13b57c3cc313.m4a",
 "t": "意大利敞篷跑车",
-"d": 1.88
+"d": 1.3,
+"who": "vivian"
 },
 "car_gallardo": {
-"f": "acc3834ea9bf.m4a",
+"f": "8b0c05aa2fb0.m4a",
 "t": "意大利尖头跑车",
-"d": 2.13
+"d": 1.99,
+"who": "vivian"
 },
 "car_gt3r": {
-"f": "d15358ec814e.m4a",
+"f": "b42357d1056b.m4a",
 "t": "德国专业比赛赛车",
-"d": 2.33
+"d": 1.6,
+"who": "vivian"
 },
 "car_gtr": {
-"f": "00e833ec5e36.m4a",
+"f": "1c4348ad95a4.m4a",
 "t": "日本超级跑车",
-"d": 1.81
+"d": 1.62,
+"who": "vivian"
 },
 "car_m3": {
-"f": "235be4738462.m4a",
+"f": "cae89117b78d.m4a",
 "t": "安静的电动轿车",
-"d": 2.16
+"d": 2.2,
+"who": "vivian"
 },
 "car_mcl570": {
-"f": "8c4e931158a4.m4a",
+"f": "c88839e63e5d.m4a",
 "t": "英国蝴蝶门跑车",
-"d": 2.16
+"d": 1.7,
+"who": "vivian"
 },
 "car_mcs": {
-"f": "d96a126208db.m4a",
+"f": "cd1d24b15ad2.m4a",
 "t": "意大利大嘴巴跑车",
-"d": 2.22
+"d": 1.7,
+"who": "vivian"
 },
 "car_nsx": {
-"f": "def3baec8bb2.m4a",
+"f": "8199e7b6917b.m4a",
 "t": "日本弹出大灯跑车",
-"d": 2.21
+"d": 1.86,
+"who": "vivian"
 },
 "car_one": {
-"f": "c7f8bfcfd732.m4a",
+"f": "9cd53bd62977.m4a",
 "t": "德国赛车引擎跑车",
-"d": 2.39
+"d": 1.86,
+"who": "vivian"
 },
 "car_p4": {
-"f": "7c3f6f87ce15.m4a",
+"f": "de68b398044b.m4a",
 "t": "意大利老式赛车",
-"d": 2.06
+"d": 1.39,
+"who": "vivian"
 },
 "car_p930": {
-"f": "66033cfb9395.m4a",
+"f": "4059dcd66408.m4a",
 "t": "德国大尾翼跑车",
-"d": 1.94
+"d": 1.78,
+"who": "vivian"
 },
 "car_r32": {
-"f": "71a159a407be.m4a",
+"f": "3febea4d8774.m4a",
 "t": "日本方头四驱车",
-"d": 2.01
+"d": 1.78,
+"who": "vivian"
 },
 "car_r34": {
-"f": "4b2a9169d53b.m4a",
+"f": "f3964a5de4e2.m4a",
 "t": "日本街头赛车",
-"d": 1.84
+"d": 1.48,
+"who": "vivian"
 },
 "car_r8": {
-"f": "01152f4b8e24.m4a",
+"f": "b060d973adf4.m4a",
 "t": "德国中置四驱跑车",
-"d": 2.23
+"d": 1.77,
+"who": "vivian"
 },
 "car_roadster": {
-"f": "0e87fd3c7f00.m4a",
+"f": "65c03e7e499b.m4a",
 "t": "美国电动敞篷车",
-"d": 2.02
+"d": 1.62,
+"who": "vivian"
 },
 "car_rx7": {
-"f": "49e5c136ee6e.m4a",
+"f": "e3cf2a2d1815.m4a",
 "t": "日本弯道小跑车",
-"d": 2.11
+"d": 1.45,
+"who": "vivian"
 },
 "car_sl300": {
-"f": "ffc724488ef3.m4a",
+"f": "3497f6cd2cd2.m4a",
 "t": "德国鸥翼门老爷车",
-"d": 2.35
+"d": 2.81,
+"who": "vivian"
 },
 "car_testarossa": {
-"f": "92ffa38efa6b.m4a",
+"f": "5cb02e6639c3.m4a",
 "t": "意大利侧鳃跑车",
-"d": 2.12
+"d": 1.57,
+"who": "vivian"
 },
 "car_veyron": {
-"f": "48ab34660acb.m4a",
+"f": "5415f6d03fb4.m4a",
 "t": "法国超快跑车",
-"d": 1.95
+"d": 1.4,
+"who": "vivian"
 },
 "car_viper": {
-"f": "a1073b5818f6.m4a",
+"f": "9d32a45401ff.m4a",
 "t": "美国大马力跑车",
-"d": 2.12
+"d": 1.86,
+"who": "vivian"
 },
 "car_xj220": {
-"f": "1f4a33e5bc18.m4a",
+"f": "7baa6edc9fdb.m4a",
 "t": "英国低矮超级跑车",
-"d": 2.3
+"d": 2.5,
+"who": "vivian"
 },
 "car_z240": {
-"f": "036e89db9da9.m4a",
+"f": "0b7cfd07cae8.m4a",
 "t": "日本老式小跑车",
-"d": 1.98
+"d": 1.69,
+"who": "vivian"
 },
 "car_zonda": {
-"f": "58a2097c629b.m4a",
+"f": "9d135c87385b.m4a",
 "t": "意大利四排气跑车",
-"d": 2.29
+"d": 2.29,
+"who": "vivian"
+},
+"crowd_go": {
+"f": "076363288543.m4a",
+"t": "观众们，欢呼吧！",
+"d": 1.77,
+"who": "dylan"
 },
 "cue_l": {
-"f": "b8bf5730c3b4.m4a",
-"t": "左边",
-"d": 1.12
+"f": "2c76b0e4720a.m4a",
+"t": "左边！",
+"d": 0.55,
+"who": "vivian"
 },
 "cue_r": {
-"f": "cd4467b961e8.m4a",
-"t": "右边",
-"d": 1.17
+"f": "18ea8b2fb10f.m4a",
+"t": "右边！",
+"d": 0.58,
+"who": "vivian"
 },
 "dad_l": {
-"f": "07ea2fe79f2e.m4a",
-"t": "爸爸，左边",
-"d": 1.5
+"f": "df8862923ad1.m4a",
+"t": "爸爸，左边！",
+"d": 1.39,
+"who": "vivian"
 },
 "dad_near": {
-"f": "c92576f21ec0.m4a",
+"f": "8c422438c9d3.m4a",
 "t": "爸爸追上来了！",
-"d": 1.84
+"d": 1.22,
+"who": "vivian"
 },
 "dad_r": {
-"f": "aa57e8e2f9b4.m4a",
-"t": "爸爸，右边",
-"d": 1.51
+"f": "027868893325.m4a",
+"t": "爸爸，右边！",
+"d": 1.31,
+"who": "vivian"
 },
 "dad_tt_l": {
-"f": "795f74f0eee9.m4a",
-"t": "爸爸，海龟在左边",
-"d": 2.04
+"f": "e219e8f579e6.m4a",
+"t": "爸爸，海龟在左边！",
+"d": 1.7,
+"who": "vivian"
 },
 "dad_tt_r": {
-"f": "9e3931d2e739.m4a",
-"t": "爸爸，海龟在右边",
-"d": 1.96
+"f": "10b26e91bc28.m4a",
+"t": "爸爸，海龟在右边！",
+"d": 1.78,
+"who": "vivian"
+},
+"edge_l1": {
+"f": "13421ce7fa85.m4a",
+"t": "压到草地啦，往左一点点",
+"d": 2.66,
+"who": "vivian",
+"asr": 0.9
+},
+"edge_l2": {
+"f": "c9108be51abb.m4a",
+"t": "往左一点点，回到路上",
+"d": 3.22,
+"who": "vivian",
+"asr": 1.0
+},
+"edge_l3": {
+"f": "325afa1147ed.m4a",
+"t": "草地软软的，往左开一点",
+"d": 2.83,
+"who": "vivian",
+"asr": 1.0
+},
+"edge_r1": {
+"f": "339db99b435d.m4a",
+"t": "压到草地啦，往右一点点",
+"d": 2.34,
+"who": "vivian",
+"asr": 0.9
+},
+"edge_r2": {
+"f": "8ed35ff2ebea.m4a",
+"t": "往右一点点，回到路上",
+"d": 2.5,
+"who": "vivian",
+"asr": 1.0
+},
+"edge_r3": {
+"f": "38ba2819538f.m4a",
+"t": "草地软软的，往右开一点",
+"d": 2.82,
+"who": "vivian",
+"asr": 1.0
+},
+"face_auto": {
+"f": "2f2a022abf4a.m4a",
+"t": "仪表盘，自动来配！",
+"d": 2.18,
+"who": "vivian",
+"asr": 1.0
+},
+"face_brass": {
+"f": "160f64a23c70.m4a",
+"t": "大轮船上的铜表！",
+"d": 1.78,
+"who": "vivian",
+"asr": 1.0
+},
+"face_classic": {
+"f": "940168c5d7ea.m4a",
+"t": "经典的圆表！",
+"d": 1.22,
+"who": "vivian",
+"asr": 1.0
+},
+"face_clean": {
+"f": "3db1ae498b12.m4a",
+"t": "大大的数字！",
+"d": 1.7,
+"who": "vivian",
+"asr": 1.0
+},
+"face_fire": {
+"f": "1a41aed80d89.m4a",
+"t": "火焰一样的橙色！",
+"d": 1.53,
+"who": "vivian",
+"asr": 1.0
+},
+"face_gold": {
+"f": "0bf5f169007c.m4a",
+"t": "金色冠军仪表盘！",
+"d": 1.61,
+"who": "vivian",
+"asr": 1.0
+},
+"face_gt": {
+"f": "a8f051fa5f29.m4a",
+"t": "比赛专用仪表盘！",
+"d": 1.46,
+"who": "vivian",
+"asr": 1.0
+},
+"face_ice": {
+"f": "bdaa25c66129.m4a",
+"t": "冰蓝色的光圈！",
+"d": 1.54,
+"who": "vivian",
+"asr": 1.0
+},
+"face_jet": {
+"f": "026afad07c1b.m4a",
+"t": "战斗机的屏幕！",
+"d": 1.21,
+"who": "vivian",
+"asr": 1.0
+},
+"face_pearl": {
+"f": "41570c8fbfec.m4a",
+"t": "珍珠白的指针！",
+"d": 1.28,
+"who": "vivian",
+"asr": 1.0
+},
+"face_race": {
+"f": "1f9b09a5b22d.m4a",
+"t": "灯越亮，车越快！",
+"d": 2.02,
+"who": "vivian",
+"asr": 1.0
+},
+"face_rainbow": {
+"f": "2aff891dbf03.m4a",
+"t": "彩虹仪表盘！",
+"d": 1.31,
+"who": "vivian",
+"asr": 1.0
+},
+"face_retro": {
+"f": "8a26c0b7f448.m4a",
+"t": "老式的大圆表！",
+"d": 1.62,
+"who": "vivian",
+"asr": 1.0
 },
 "fact_african-penguin": {
-"f": "5a2392ffd2ed.m4a",
+"f": "cd15cf762e53.m4a",
 "t": "非洲企鹅叫起来像驴子",
-"d": 2.77
+"d": 1.79,
+"who": "vivian"
 },
 "fact_barracuda": {
-"f": "acd75d86695d.m4a",
+"f": "7502dd3a24c4.m4a",
 "t": "梭子鱼嘴里长满尖牙",
-"d": 2.46
+"d": 1.95,
+"who": "vivian"
 },
 "fact_birdsnest-coral": {
-"f": "ce177b7ec7a2.m4a",
+"f": "0be1b448b85e.m4a",
 "t": "长得像一个鸟窝",
-"d": 2.03
+"d": 1.62,
+"who": "vivian"
 },
 "fact_blacktip-shark": {
-"f": "a09fddd5fc38.m4a",
+"f": "51f4dd42eaae.m4a",
 "t": "它的鳍尖是黑色的",
-"d": 2.2
+"d": 3.54,
+"who": "vivian"
 },
 "fact_blue-tang": {
-"f": "ab69ec90aa8b.m4a",
+"f": "8ad5a1123b74.m4a",
 "t": "尾巴旁边藏着像小刀的刺",
-"d": 2.62
+"d": 2.42,
+"who": "vivian"
 },
 "fact_blue-whale": {
-"f": "488acc8394cf.m4a",
+"f": "389e1b4c797d.m4a",
 "t": "蓝鲸是地球上最大的动物",
-"d": 2.61
+"d": 2.76,
+"who": "vivian"
 },
 "fact_brain-coral": {
-"f": "3c4f913cd861.m4a",
+"f": "11a1a7bc22d0.m4a",
 "t": "脑珊瑚能活几百年",
-"d": 2.5
+"d": 2.58,
+"who": "vivian"
 },
 "fact_cauliflower-coral": {
-"f": "fe90615a3b68.m4a",
+"f": "b6f062199857.m4a",
 "t": "一块珊瑚由许多小珊瑚虫组成",
-"d": 2.88
+"d": 3.49,
+"who": "vivian"
 },
 "fact_clownfish": {
-"f": "06d734fd68d0.m4a",
+"f": "810c7b707f98.m4a",
 "t": "小丑鱼住在海葵里不怕被蜇",
-"d": 2.94
+"d": 3.57,
+"who": "vivian"
 },
 "fact_conch": {
-"f": "08302f0fef8b.m4a",
+"f": "a028e23d7ddf.m4a",
 "t": "海螺的壳是自己长出来的",
-"d": 2.8
+"d": 3.14,
+"who": "vivian"
 },
 "fact_copperband": {
-"f": "e93902ac1922.m4a",
+"f": "50ad2ae92f1f.m4a",
 "t": "背鳍上有假眼睛骗敌人",
-"d": 2.56
+"d": 3.31,
+"who": "vivian"
 },
 "fact_coral-garden": {
-"f": "2653fc8976ce.m4a",
+"f": "3b6558279df8.m4a",
 "t": "珊瑚礁是很多鱼的家",
-"d": 2.37
+"d": 4.03,
+"who": "vivian"
 },
 "fact_crystal-jelly": {
-"f": "105abed7411e.m4a",
+"f": "e77f816ad943.m4a",
 "t": "水晶水母会发出绿光",
-"d": 2.31
+"d": 2.34,
+"who": "vivian"
 },
 "fact_dolphin": {
-"f": "e0134a580805.m4a",
+"f": "1a62fd2ee0f5.m4a",
 "t": "海豚会用口哨声喊名字",
-"d": 2.8
+"d": 2.59,
+"who": "vivian"
 },
 "fact_dolphin-2": {
-"f": "db7d63103037.m4a",
+"f": "b4f56666b219.m4a",
 "t": "海豚睡觉时只睡一半脑",
-"d": 2.51
+"d": 2.85,
+"who": "vivian"
 },
 "fact_eel": {
-"f": "02e9bbc43869.m4a",
+"f": "35865ed8bc58.m4a",
 "t": "鳗鱼游到大海深处生宝宝",
-"d": 2.72
+"d": 3.15,
+"who": "vivian"
 },
 "fact_fiddler-crab": {
-"f": "31a3f7a1b241.m4a",
+"f": "6471307973d5.m4a",
 "t": "雄蟹有一只超大的钳子",
-"d": 2.69
+"d": 3.49,
+"who": "vivian"
 },
 "fact_flatback-turtle": {
-"f": "213e3df8ff06.m4a",
+"f": "8fe611281612.m4a",
 "t": "只在澳大利亚海滩下蛋",
-"d": 2.61
+"d": 2.84,
+"who": "vivian"
 },
 "fact_great-white": {
-"f": "408edfe6329e.m4a",
+"f": "2f19371b6805.m4a",
 "t": "鲨鱼的牙掉了还会再长",
-"d": 2.41
+"d": 2.26,
+"who": "vivian"
 },
 "fact_green-turtle": {
-"f": "87f433d0028c.m4a",
+"f": "43d50ca9ead2.m4a",
 "t": "绿海龟长大后主要吃海草",
-"d": 3.02
+"d": 3.54,
+"who": "vivian"
 },
 "fact_grouper": {
-"f": "b562d8694f52.m4a",
+"f": "01b65cf572f4.m4a",
 "t": "石斑鱼能从妈妈变成爸爸",
-"d": 2.63
+"d": 4.42,
+"who": "vivian"
 },
 "fact_hammerhead": {
-"f": "21d56eca4882.m4a",
+"f": "b9dcdda94266.m4a",
 "t": "眼睛长在锤子头两边",
-"d": 2.4
+"d": 2.09,
+"who": "vivian"
 },
 "fact_jellyfish": {
-"f": "a466aedca163.m4a",
+"f": "c4418db4987f.m4a",
 "t": "水母没有脑子也没有骨头",
-"d": 2.43
+"d": 3.05,
+"who": "vivian"
 },
 "fact_lace-coral": {
-"f": "f3bd787ebaa0.m4a",
+"f": "a534af4452e2.m4a",
 "t": "珊瑚和水母是亲戚",
-"d": 2.44
+"d": 2.03,
+"who": "vivian"
 },
 "fact_leatherback": {
-"f": "2b83d48672fb.m4a",
+"f": "388e05bcef86.m4a",
 "t": "棱皮龟是最大的海龟",
-"d": 2.15
+"d": 1.77,
+"who": "vivian"
 },
 "fact_lionfish": {
-"f": "bfbb126de932.m4a",
+"f": "5e537c446535.m4a",
 "t": "背上的长刺有毒，别摸",
-"d": 3.44
+"d": 2.85,
+"who": "vivian"
 },
 "fact_little-penguin": {
-"f": "28556e9891b2.m4a",
+"f": "145e6ae22739.m4a",
 "t": "小蓝企鹅是最小的企鹅",
-"d": 2.5
+"d": 3.4,
+"who": "vivian"
 },
 "fact_mackerel": {
-"f": "bb290b56ebb7.m4a",
+"f": "4ccb71c8f9ab.m4a",
 "t": "背上有一条条波浪黑纹",
-"d": 2.54
+"d": 2.03,
+"who": "vivian"
 },
 "fact_mako-shark": {
-"f": "4b3522299db6.m4a",
+"f": "99b82159b414.m4a",
 "t": "灰鲭鲨是游得最快的鲨鱼",
-"d": 2.79
+"d": 2.41,
+"who": "vivian"
 },
 "fact_manta": {
-"f": "4ed80200a066.m4a",
+"f": "780b6aca1002.m4a",
 "t": "大蝠鲼张开快有8米宽",
-"d": 2.58
+"d": 2.34,
+"who": "vivian"
 },
 "fact_moon-jelly": {
-"f": "1e224be19271.m4a",
+"f": "b42d5b821583.m4a",
 "t": "身上能看到四个马蹄圈",
-"d": 2.62
+"d": 2.21,
+"who": "vivian"
 },
 "fact_nautilus": {
-"f": "d9ac4e62e300.m4a",
+"f": "df8e496b2330.m4a",
 "t": "壳里有很多小房间",
-"d": 2.22
+"d": 2.38,
+"who": "vivian"
 },
 "fact_nudibranch": {
-"f": "0ee7c2ac4bcb.m4a",
+"f": "18c2d49ee345.m4a",
 "t": "身上鲜艳是在警告敌人",
-"d": 2.62
+"d": 2.67,
+"who": "vivian"
 },
 "fact_octopus": {
-"f": "30cb79da93d0.m4a",
+"f": "8f9a5ec08738.m4a",
 "t": "章鱼有三颗心脏",
-"d": 1.98
+"d": 2.34,
+"who": "vivian"
 },
 "fact_orca": {
-"f": "09d730e4acf7.m4a",
+"f": "2570d0267b69.m4a",
 "t": "虎鲸其实是最大的海豚",
-"d": 2.54
+"d": 2.37,
+"who": "vivian"
 },
 "fact_parrotfish": {
-"f": "753cdf3cc411.m4a",
+"f": "00094c2d5dba.m4a",
 "t": "会啃珊瑚，拉出白沙子",
-"d": 2.35
+"d": 2.93,
+"who": "vivian"
 },
 "fact_pavona-coral": {
-"f": "68b417b2b8fb.m4a",
+"f": "c0d41a4c6b89.m4a",
 "t": "珊瑚不是植物是动物",
-"d": 2.51
+"d": 3.27,
+"who": "vivian"
 },
 "fact_reef-shark": {
-"f": "495611100799.m4a",
+"f": "4dac9baccd61.m4a",
 "t": "礁鲨会躺在海底洞里休息",
-"d": 2.77
+"d": 2.73,
+"who": "vivian"
 },
 "fact_regal-angelfish": {
-"f": "ca18dbe0bf0c.m4a",
+"f": "5834104c8e72.m4a",
 "t": "身上有一条条蓝白色花纹",
-"d": 2.67
+"d": 3.78,
+"who": "vivian"
 },
 "fact_right-whale": {
-"f": "6b64fbb6a238.m4a",
+"f": "a6f7f6a39cc9.m4a",
 "t": "头上有白色的硬皮块",
-"d": 2.52
+"d": 2.04,
+"who": "vivian"
 },
 "fact_sardine": {
-"f": "688eefb938fc.m4a",
+"f": "6d9b6ae2af71.m4a",
 "t": "沙丁鱼成千上万一起游",
-"d": 2.73
+"d": 3.71,
+"who": "vivian"
 },
 "fact_sea-urchin": {
-"f": "694016e111a8.m4a",
+"f": "3ea5374d9db9.m4a",
 "t": "海胆用很多小管脚走路",
-"d": 2.47
+"d": 2.42,
+"who": "vivian"
 },
 "fact_seahorse": {
-"f": "c2e2e4073ca9.m4a",
+"f": "aa8c7c318875.m4a",
 "t": "海马宝宝是爸爸生的",
-"d": 2.54
+"d": 1.94,
+"who": "vivian"
 },
 "fact_seal": {
-"f": "ae643e5fab7e.m4a",
+"f": "e04aaf6f60f4.m4a",
 "t": "海豹宝宝生下来就会游泳",
-"d": 2.64
+"d": 2.04,
+"who": "vivian"
 },
 "fact_seaweed": {
-"f": "e044d492e9b2.m4a",
+"f": "51c0623b827e.m4a",
 "t": "海藻靠阳光长大",
-"d": 2.06
+"d": 2.12,
+"who": "vivian"
 },
 "fact_seaweed-2": {
-"f": "25d5b13d429a.m4a",
+"f": "f0af89301a34.m4a",
 "t": "海藻晒太阳会做出氧气",
-"d": 2.99
+"d": 1.92,
+"who": "vivian"
 },
 "fact_shipwreck": {
-"f": "47262be21575.m4a",
+"f": "30b302958864.m4a",
 "t": "沉船会变成鱼儿的新家",
-"d": 2.83
+"d": 2.2,
+"who": "vivian"
 },
 "fact_starfish": {
-"f": "5cd8ef1ad1ba.m4a",
+"f": "090b207c0635.m4a",
 "t": "断了一条腿还能再长",
-"d": 2.23
+"d": 2.2,
+"who": "vivian"
 },
 "fact_stingray": {
-"f": "d0480a263530.m4a",
+"f": "8a589c655a13.m4a",
 "t": "尾巴上有带毒的尖刺",
-"d": 2.32
+"d": 1.94,
+"who": "vivian"
 },
 "fact_sunfish": {
-"f": "9f67f8ebf046.m4a",
+"f": "50534f0d7047.m4a",
 "t": "翻车鱼爱在海面晒太阳",
-"d": 3.24
+"d": 3.61,
+"who": "vivian"
 },
 "fact_tiger-shark": {
-"f": "c25be0763d9e.m4a",
+"f": "915afb7b349a.m4a",
 "t": "小虎鲨的虎纹长大会变淡",
-"d": 2.65
+"d": 3.78,
+"who": "vivian"
 },
 "fact_tuna": {
-"f": "f6fbc5335e34.m4a",
+"f": "33f721eccdd4.m4a",
 "t": "金枪鱼要一直游才能呼吸",
-"d": 3.02
+"d": 2.9,
+"who": "vivian"
 },
 "fact_whale-shark": {
-"f": "c5fbe57db722.m4a",
+"f": "05706c325ffb.m4a",
 "t": "鲸鲨是世界上最大的鱼",
-"d": 2.53
+"d": 2.21,
+"who": "vivian"
 },
 "fact_yellow-tang": {
-"f": "5be378987e39.m4a",
+"f": "1e40e22c792b.m4a",
 "t": "黄倒吊爱啃礁石上的海藻",
-"d": 2.82
+"d": 2.58,
+"who": "vivian"
+},
+"film_menu": {
+"f": "af38a7001cf3.m4a",
+"t": "Jayden 电影院，想看哪一部？",
+"d": 2.19,
+"who": "vivian",
+"asr": 1.0
+},
+"final_corner": {
+"f": "a5a074a712bb.m4a",
+"t": "最后一个弯！冲啊！",
+"d": 2.08,
+"who": "dylan"
 },
 "finish": {
-"f": "207957d56442.m4a",
+"f": "5672abde1960.m4a",
 "t": "到终点啦！",
-"d": 1.47
+"d": 0.93,
+"who": "dylan"
 },
 "finish_1": {
-"f": "ff9ddcbbd713.m4a",
+"f": "bdde4e49a851.m4a",
 "t": "第一名！太棒了！",
-"d": 1.87
+"d": 1.7,
+"who": "dylan"
 },
 "finish_lap": {
-"f": "67b3cfe02b08.m4a",
-"t": "跑完一整圈，真棒！",
-"d": 2.92
+"f": "b250043f01e4.m4a",
+"t": "一整圈跑完啦！",
+"d": 1.39,
+"who": "dylan"
 },
 "finish_two": {
-"f": "0a7ec3fadbcc.m4a",
+"f": "e52e66b1fec8.m4a",
 "t": "两个人都到终点啦！",
-"d": 2.08
+"d": 1.62,
+"who": "dylan"
 },
 "free_go": {
-"f": "c37ba6f5bee8.m4a",
-"t": "慢慢开，到处看看。",
-"d": 2.29
+"f": "92ad0a83ffba.m4a",
+"t": "慢慢开，到处看看",
+"d": 2.12,
+"who": "vivian"
 },
 "go": {
-"f": "6fe0052f78af.m4a",
+"f": "a987e8088568.m4a",
 "t": "出发！",
-"d": 1.22
+"d": 0.51,
+"who": "dylan"
 },
 "go_dad": {
-"f": "dc8692fd8ecd.m4a",
-"t": "豆豆和爸爸，出发！",
-"d": 2.99
+"f": "24cac6dc67fd.m4a",
+"t": "Jayden 和爸爸，出发！",
+"d": 1.53,
+"who": "dylan",
+"asr": 1.0
+},
+"hp_auto": {
+"f": "dc8b311df828.m4a",
+"t": "车会自己跑，你管转弯",
+"d": 2.11,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_b_back": {
+"f": "f935ed7d7990.m4a",
+"t": "点小房子，回到车库",
+"d": 1.7,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_b_tap": {
+"f": "fb7572681bc5.m4a",
+"t": "点一条鱼，听它的名字",
+"d": 2.1,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_cam": {
+"f": "a5a64868b2e1.m4a",
+"t": "点小相机，换个地方看",
+"d": 2.34,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_f_again": {
+"f": "d12c26106bb6.m4a",
+"t": "还想玩，点大按钮",
+"d": 2.43,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_f_home": {
+"f": "1db3d1d26e3e.m4a",
+"t": "点小房子，换一辆车",
+"d": 2.34,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_far": {
+"f": "f637d60c8084.m4a",
+"t": "眼睛看远一点",
+"d": 1.39,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_far2": {
+"f": "872d6a2fa337.m4a",
+"t": "弯过去就松手",
+"d": 1.7,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_flash": {
+"f": "10ce09f627d2.m4a",
+"t": "先看到光，再听到雷",
+"d": 4.49,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_g_arrow": {
+"f": "f55bfdf0cac0.m4a",
+"t": "点箭头，换一辆车",
+"d": 1.78,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_g_go": {
+"f": "974750a7fe9f.m4a",
+"t": "选好了，点大按钮",
+"d": 2.17,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_g_paint": {
+"f": "bb5313b5804c.m4a",
+"t": "点圆点，换个颜色",
+"d": 1.69,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_gl": {
+"f": "0aea2bfcde61.m4a",
+"t": "往左边开一点",
+"d": 1.06,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_go_on": {
+"f": "bd67a83b2079.m4a",
+"t": "继续开，后面更好玩",
+"d": 1.7,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_gr": {
+"f": "48303943d3c5.m4a",
+"t": "往右边开一点",
+"d": 1.46,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_half": {
+"f": "008331bf83e7.m4a",
+"t": "已经跑了一半啦！",
+"d": 1.7,
+"who": "vivian",
+"asr": 0.857
+},
+"hp_hold": {
+"f": "077d19c3945c.m4a",
+"t": "手指按住，车就会转",
+"d": 3.78,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_hold_k": {
+"f": "3e9c62f032b2.m4a",
+"t": "按住箭头，车就会转",
+"d": 1.94,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_keys": {
+"f": "7280116daf6a.m4a",
+"t": "左箭头往左，右箭头往右",
+"d": 2.69,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_look": {
+"f": "f2e730b31ddd.m4a",
+"t": "看看玻璃外面的鱼",
+"d": 1.71,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_m_go": {
+"f": "40d3fe6e7542.m4a",
+"t": "点出发，马上比赛",
+"d": 1.78,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_m_pick": {
+"f": "dfec84e10215.m4a",
+"t": "点一张图，去那里比赛",
+"d": 2.74,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_near": {
+"f": "395940691e0d.m4a",
+"t": "快到终点啦，加油！",
+"d": 1.86,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_nitro": {
+"f": "2cb40633078f.m4a",
+"t": "加速满啦，按圆按钮！",
+"d": 1.7,
+"who": "vivian",
+"asr": 0.95
+},
+"hp_nitro_k": {
+"f": "b2291a6ddefc.m4a",
+"t": "加速满啦，按长条键！",
+"d": 2.18,
+"who": "vivian",
+"asr": 0.875
+},
+"hp_off": {
+"f": "0d85c20823d2.m4a",
+"t": "好，我先不说话啦",
+"d": 4.35,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_ok1": {
+"f": "b75cf4788a36.m4a",
+"t": "这个弯转得真稳！",
+"d": 1.78,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_ok2": {
+"f": "16c7b3dc200e.m4a",
+"t": "方向按得刚刚好！",
+"d": 1.93,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_ok3": {
+"f": "e0625c14d234.m4a",
+"t": "一次都没碰墙，厉害！",
+"d": 2.35,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_ok4": {
+"f": "a59af33080ac.m4a",
+"t": "你自己转过去的！",
+"d": 1.3,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_on": {
+"f": "781b18dcdbb5.m4a",
+"t": "我回来帮你啦！",
+"d": 0.9,
+"who": "vivian",
+"asr": 0.833
+},
+"hp_p_go": {
+"f": "eb597051e95f.m4a",
+"t": "点大三角，接着开",
+"d": 1.94,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_pl": {
+"f": "4df77200fe2a.m4a",
+"t": "从左边超过去！",
+"d": 1.15,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_pr": {
+"f": "dc7dcc5f3e3d.m4a",
+"t": "从右边超过去！",
+"d": 1.22,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_puddle": {
+"f": "b9b288afad03.m4a",
+"t": "压过水坑，水花真大！",
+"d": 2.74,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_safe": {
+"f": "82b7cba8d7db.m4a",
+"t": "别怕，车里很安全",
+"d": 1.78,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_shade": {
+"f": "0821021f101e.m4a",
+"t": "树下有影子，凉快吧",
+"d": 3.39,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_tl": {
+"f": "aa4093deac88.m4a",
+"t": "前面往左拐",
+"d": 1.3,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_tl2": {
+"f": "85cbb7869f08.m4a",
+"t": "左边大弯，多按一会儿",
+"d": 1.94,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_touch": {
+"f": "cf504ffd852b.m4a",
+"t": "按左边往左，按右边往右",
+"d": 2.18,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_tr": {
+"f": "1e3601b67b61.m4a",
+"t": "前面往右拐",
+"d": 1.14,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_tr2": {
+"f": "94f96b7c9393.m4a",
+"t": "右边大弯，多按一会儿",
+"d": 2.11,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_wall": {
+"f": "0c1617d33875.m4a",
+"t": "碰一下没关系，接着开",
+"d": 2.57,
+"who": "vivian",
+"asr": 1.0
+},
+"hp_wind": {
+"f": "f89a13fe3c45.m4a",
+"t": "起风啦，看树在摇",
+"d": 3.71,
+"who": "vivian",
+"asr": 0.857
+},
+"intro_1": {
+"f": "f70e4044dcf4.m4a",
+"t": "欢迎来到克莱顿大奖赛！",
+"d": 2.08,
+"who": "dylan"
+},
+"intro_2": {
+"f": "6d40da061e37.m4a",
+"t": "看台上已经坐满啦！",
+"d": 1.78,
+"who": "dylan"
+},
+"intro_3": {
+"f": "87a25d56d643.m4a",
+"t": "Jayden 车队，出场！",
+"d": 1.78,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_4": {
+"f": "a8af6f17131b.m4a",
+"t": "车手 Jayden，向大家挥手！",
+"d": 2.03,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_5": {
+"f": "970b2e9827d2.m4a",
+"t": "金色闪电赛车，就位！",
+"d": 2.21,
+"who": "dylan"
+},
+"intro_6": {
+"f": "533935bdcd55.m4a",
+"t": "比赛马上开始！",
+"d": 1.39,
+"who": "dylan"
+},
+"intro_7": {
+"f": "735f7a5f2c46.m4a",
+"t": "最后一个弯，Jayden 领先！",
+"d": 2.1,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_8": {
+"f": "eb24e601211e.m4a",
+"t": "冲线啦！Jayden 第一名！",
+"d": 2.1,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_9": {
+"f": "67997fc241e2.m4a",
+"t": "冠军，就是 Jayden！",
+"d": 1.38,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_d1": {
+"f": "863baf231a6a.m4a",
+"t": "冲过终点，就是英雄！",
+"d": 2.1,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_d2": {
+"f": "b2ee9f57ee25.m4a",
+"t": "Jayden，开得真漂亮！",
+"d": 1.54,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_d3": {
+"f": "74e21ba77c84.m4a",
+"t": "下一次，我们更快！",
+"d": 1.46,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_p1": {
+"f": "09aa51b3e202.m4a",
+"t": "每个冠军，都从第一圈开始。",
+"d": 2.66,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_p2": {
+"f": "edd3142f9375.m4a",
+"t": "他，就是 Jayden！",
+"d": 1.38,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_p3": {
+"f": "569dd095adb7.m4a",
+"t": "今天，轮到他上场！",
+"d": 2.1,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_r1": {
+"f": "8c035fd3d5be.m4a",
+"t": "乌云来了，大雨来了！",
+"d": 2.18,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_r2": {
+"f": "472d7fc7f346.m4a",
+"t": "越是下雨，手越要稳！",
+"d": 2.01,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_r3": {
+"f": "50aaf89fb077.m4a",
+"t": "Jayden，准备好了吗？",
+"d": 1.63,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_s1": {
+"f": "fcc0656cdd1c.m4a",
+"t": "前面，就是大海下面！",
+"d": 2.11,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_s2": {
+"f": "cfe0b9effb95.m4a",
+"t": "好多好多鱼，都在等他！",
+"d": 2.63,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_s3": {
+"f": "4f3f1224146b.m4a",
+"t": "Jayden，向海底出发！",
+"d": 1.7,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_w1": {
+"f": "beb2642dc6b2.m4a",
+"t": "今晚，全城都在喊他的名字！",
+"d": 2.67,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_w2": {
+"f": "645862a2febc.m4a",
+"t": "冠军！Jayden！",
+"d": 1.46,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_w3": {
+"f": "50ca5b5920d4.m4a",
+"t": "这座奖杯，属于你！",
+"d": 1.94,
+"who": "dylan",
+"asr": 1.0
+},
+"intro_w4": {
+"f": "6d4920e6e362.m4a",
+"t": "下一场比赛，再见！",
+"d": 1.69,
+"who": "dylan",
+"asr": 1.0
 },
 "kb_d": {
-"f": "e2e6202e93c5.m4a",
-"t": "找到D，嘀嘀按喇叭",
-"d": 2.09
+"f": "a0585eb0eb1c.m4a",
+"t": "找到字母D，按喇叭",
+"d": 2.59,
+"who": "vivian"
 },
 "kb_left": {
-"f": "7a71d85573a7.m4a",
-"t": "往左，按这个",
-"d": 1.67
+"f": "4bf4c6866c5b.m4a",
+"t": "往左，按这个键",
+"d": 2.03,
+"who": "vivian"
 },
 "kb_ok_d": {
-"f": "1c3e2e1e028b.m4a",
-"t": "嘀嘀！这个就是字母D",
-"d": 2.42
+"f": "33c27db00e6f.m4a",
+"t": "嘀嘀！这就是字母D",
+"d": 2.03,
+"who": "vivian"
 },
 "kb_ok_space": {
-"f": "3d97910ebda4.m4a",
-"t": "对，这就是空格键",
-"d": 2.01
+"f": "51760795f668.m4a",
+"t": "对！这个叫空格键",
+"d": 2.33,
+"who": "vivian"
 },
 "kb_right": {
-"f": "29db3ab5dad6.m4a",
-"t": "往右，按这个",
-"d": 1.81
+"f": "b587d1189b2b.m4a",
+"t": "往右，按这个键",
+"d": 1.56,
+"who": "vivian"
 },
 "kb_space": {
-"f": "a898627e9a9e.m4a",
-"t": "按最长的空格键，加速",
-"d": 3.35
+"f": "a67efcb38bd4.m4a",
+"t": "按最长的那个键，加速！",
+"d": 2.16,
+"who": "vivian"
 },
 "kb_type": {
-"f": "5665aefcced8.m4a",
-"t": "跟着亮光，一个一个按",
-"d": 2.08
+"f": "65653846191a.m4a",
+"t": "亮哪个，就按哪个",
+"d": 2.29,
+"who": "vivian"
 },
 "kb_typed": {
-"f": "dd347e2b3e3a.m4a",
-"t": "豆豆的名字，打好啦",
-"d": 3.2
+"f": "ed7333fc6f95.m4a",
+"t": "Jayden 的名字打好啦！",
+"d": 1.38,
+"who": "vivian",
+"asr": 1.0
+},
+"key_A": {
+"f": "a158c3d9cfd9.m4a",
+"t": "字母A",
+"d": 0.82,
+"who": "vivian",
+"asr": 1.0
 },
 "key_D": {
-"f": "0a9383ef3e1c.m4a",
+"f": "c2eb1458db0a.m4a",
 "t": "字母D",
-"d": 1.4
+"d": 0.75,
+"who": "vivian"
 },
-"key_O": {
-"f": "fb902763b4c0.m4a",
-"t": "字母O",
-"d": 1.36
+"key_E": {
+"f": "b722dc5bc2be.m4a",
+"t": "字母E",
+"d": 0.98,
+"who": "vivian",
+"asr": 1.0
 },
-"key_U": {
-"f": "8d2f4cf7ae7c.m4a",
-"t": "字母U",
-"d": 1.35
+"key_J": {
+"f": "222a60786741.m4a",
+"t": "字母J",
+"d": 1.06,
+"who": "vivian",
+"asr": 1.0
+},
+"key_N": {
+"f": "9ccaece16c95.m4a",
+"t": "字母N",
+"d": 0.65,
+"who": "vivian",
+"asr": 1.0
+},
+"key_Y": {
+"f": "f41ee835670f.m4a",
+"t": "字母Y",
+"d": 1.78,
+"who": "vivian",
+"asr": 1.0
+},
+"liv_aurora": {
+"f": "d0e780895b80.m4a",
+"t": "极光",
+"d": 0.75,
+"who": "vivian"
+},
+"liv_bolt": {
+"f": "e4e974581597.m4a",
+"t": "金色闪电",
+"d": 1.39,
+"who": "vivian"
+},
+"liv_camo": {
+"f": "a80bc6cf8a37.m4a",
+"t": "碎片迷彩",
+"d": 1.23,
+"who": "vivian",
+"asr": 1.0
+},
+"liv_carbon": {
+"f": "952a7cbe9f80.m4a",
+"t": "碳纤维",
+"d": 1.22,
+"who": "vivian"
+},
+"liv_checker": {
+"f": "b13157e43c8f.m4a",
+"t": "格子旗",
+"d": 0.81,
+"who": "vivian"
+},
+"liv_chevron": {
+"f": "39cb2a8026df.m4a",
+"t": "飞箭羽毛",
+"d": 1.4,
+"who": "vivian",
+"asr": 1.0
+},
+"liv_dragon": {
+"f": "94ad94d0a546.m4a",
+"t": "威武龙鳞",
+"d": 1.14,
+"who": "vivian",
+"asr": 1.0
+},
+"liv_flames": {
+"f": "381f13d31fe9.m4a",
+"t": "火焰",
+"d": 0.59,
+"who": "vivian"
+},
+"liv_galaxy": {
+"f": "d9aff2fe1e0c.m4a",
+"t": "满天星空",
+"d": 1.71,
+"who": "vivian",
+"asr": 1.0
+},
+"liv_hex": {
+"f": "79b0fdf49384.m4a",
+"t": "蜂巢格子",
+"d": 0.9,
+"who": "vivian",
+"asr": 1.0
+},
+"liv_number": {
+"f": "c4ebff14f855.m4a",
+"t": "六号赛车",
+"d": 1.01,
+"who": "vivian"
+},
+"liv_plain": {
+"f": "3cb5782fdea3.m4a",
+"t": "极简细线",
+"d": 1.22,
+"who": "vivian",
+"asr": 1.0
+},
+"liv_rally": {
+"f": "3bb5e2d92b0b.m4a",
+"t": "拉力弧线",
+"d": 0.98,
+"who": "vivian",
+"asr": 1.0
+},
+"liv_retro": {
+"f": "3fb51a4ca5d0.m4a",
+"t": "复古圆环",
+"d": 1.36,
+"who": "vivian",
+"asr": 1.0
+},
+"liv_shards": {
+"f": "ec0b5c61adba.m4a",
+"t": "撕裂纹",
+"d": 1.14,
+"who": "vivian"
+},
+"liv_shark": {
+"f": "898506f23c4f.m4a",
+"t": "大鲨鱼嘴",
+"d": 0.98,
+"who": "vivian",
+"asr": 1.0
+},
+"liv_slash": {
+"f": "c291f76a6312.m4a",
+"t": "斜切色块",
+"d": 1.53,
+"who": "vivian",
+"asr": 1.0
+},
+"liv_speed": {
+"f": "09b5ad1a0b99.m4a",
+"t": "飞快速度线",
+"d": 1.87,
+"who": "vivian",
+"asr": 1.0
+},
+"liv_stripes": {
+"f": "0790a5bda650.m4a",
+"t": "双条纹",
+"d": 0.98,
+"who": "vivian"
+},
+"liv_tiger": {
+"f": "65f84278467c.m4a",
+"t": "老虎花纹",
+"d": 1.78,
+"who": "vivian"
+},
+"livc_auto": {
+"f": "eafa9621f834.m4a",
+"t": "自动配颜色",
+"d": 1.31,
+"who": "vivian",
+"asr": 1.0
+},
+"livc_black": {
+"f": "afa9a9004774.m4a",
+"t": "黑色拉花",
+"d": 1.86,
+"who": "vivian",
+"asr": 1.0
+},
+"livc_blue": {
+"f": "adcdf7e441eb.m4a",
+"t": "蓝色拉花",
+"d": 1.7,
+"who": "vivian",
+"asr": 1.0
+},
+"livc_gold": {
+"f": "0bd187a3dcd6.m4a",
+"t": "金色拉花",
+"d": 1.15,
+"who": "vivian",
+"asr": 1.0
+},
+"livc_green": {
+"f": "7aac00ff95cb.m4a",
+"t": "绿色拉花",
+"d": 1.06,
+"who": "vivian",
+"asr": 1.0
+},
+"livc_orange": {
+"f": "eeeba0ec006a.m4a",
+"t": "橙色拉花",
+"d": 1.31,
+"who": "vivian",
+"asr": 1.0
+},
+"livc_purple": {
+"f": "bd22344a91c7.m4a",
+"t": "紫色拉花",
+"d": 1.7,
+"who": "vivian",
+"asr": 1.0
+},
+"livc_red": {
+"f": "e1df21b0d6a3.m4a",
+"t": "红色拉花",
+"d": 1.31,
+"who": "vivian",
+"asr": 1.0
+},
+"livc_silver": {
+"f": "f43c590d81d1.m4a",
+"t": "银色拉花",
+"d": 1.13,
+"who": "vivian",
+"asr": 1.0
+},
+"livc_teal": {
+"f": "ae0335c3744b.m4a",
+"t": "青色拉花",
+"d": 0.99,
+"who": "vivian",
+"asr": 1.0
+},
+"livc_white": {
+"f": "ee368ab049e6.m4a",
+"t": "白色拉花",
+"d": 1.14,
+"who": "vivian",
+"asr": 1.0
+},
+"livery_bolt": {
+"f": "24a6981bfb5a.m4a",
+"t": "金色闪电！",
+"d": 0.84,
+"who": "vivian"
+},
+"map_city": {
+"f": "953dac0fd62a.m4a",
+"t": "去克莱顿街上比赛！",
+"d": 1.48,
+"who": "vivian"
+},
+"map_sea": {
+"f": "64097edb8ad4.m4a",
+"t": "开进海底隧道比赛！",
+"d": 1.62,
+"who": "vivian"
+},
+"map_storm": {
+"f": "94dd7a191459.m4a",
+"t": "克莱顿下大雨啦！",
+"d": 1.31,
+"who": "vivian",
+"asr": 1.0
 },
 "mode_free": {
-"f": "b035bafb14f4.m4a",
+"f": "57c5dbaebe63.m4a",
 "t": "随便开开",
-"d": 1.52
+"d": 1.14,
+"who": "vivian"
 },
 "mode_solo": {
-"f": "898a593d3f8c.m4a",
+"f": "eae7d23e92eb.m4a",
 "t": "一个人开",
-"d": 1.41
+"d": 0.97,
+"who": "vivian"
 },
 "mode_turtle": {
-"f": "b6e0be607b8d.m4a",
+"f": "60e7a7262aca.m4a",
 "t": "一起找海龟",
-"d": 1.71
+"d": 1.14,
+"who": "vivian"
 },
 "mode_vs": {
-"f": "cd5e71694802.m4a",
+"f": "d6c6cd6bca05.m4a",
 "t": "和爸爸比赛",
-"d": 1.64
+"d": 1.31,
+"who": "vivian"
 },
 "ms_click": {
-"f": "b1e2868009ea.m4a",
+"f": "38d67376696d.m4a",
 "t": "点一下你喜欢的车",
-"d": 2.22
+"d": 1.3,
+"who": "vivian"
 },
 "ms_drag": {
-"f": "275fff2fceb5.m4a",
-"t": "按住拖一拖，车会转",
-"d": 3.21
+"f": "254336750eee.m4a",
+"t": "按住拖一拖，车就转",
+"d": 2.12,
+"who": "vivian"
 },
 "ms_ok_click": {
-"f": "c371689fd0af.m4a",
-"t": "对，点一下就行",
-"d": 1.84
+"f": "ce88fc28e44e.m4a",
+"t": "对，轻轻点一下就行",
+"d": 2.09,
+"who": "vivian"
 },
 "ms_ok_drag": {
-"f": "ffe42fa48977.m4a",
-"t": "车转起来啦",
-"d": 1.41
+"f": "39552ca8fd09.m4a",
+"t": "车转起来啦！",
+"d": 1.1,
+"who": "vivian"
 },
 "n_tap": {
-"f": "25e0e012961d.m4a",
-"t": "按亮着的圆按钮，加速",
-"d": 3.31
+"f": "160db312dcfb.m4a",
+"t": "按亮着的圆按钮，加速！",
+"d": 2.2,
+"who": "vivian"
 },
 "ok_l1": {
-"f": "3ed76dedf48d.m4a",
-"t": "对，这就是左边",
-"d": 1.77
+"f": "fd3d2e910b10.m4a",
+"t": "对！这就是左边",
+"d": 1.94,
+"who": "vivian"
 },
 "ok_l2": {
-"f": "efd5f7b8511e.m4a",
-"t": "左边，开得真准",
-"d": 1.83
+"f": "fbcf90f0a191.m4a",
+"t": "左边，开得真准！",
+"d": 2.12,
+"who": "vivian"
 },
 "ok_l3": {
-"f": "9a0b5db002b0.m4a",
-"t": "左边的光门，穿过啦",
-"d": 3.06
+"f": "7e120fb20617.m4a",
+"t": "穿过左边的光门啦！",
+"d": 1.78,
+"who": "vivian"
 },
 "ok_lb": {
-"f": "9d4cb65f314b.m4a",
-"t": "左边的泡泡圈，穿过啦",
-"d": 3.43
+"f": "85c653ecab89.m4a",
+"t": "钻过左边的泡泡圈啦！",
+"d": 1.69,
+"who": "vivian"
 },
 "ok_r1": {
-"f": "e464fcd02263.m4a",
-"t": "对，这就是右边",
-"d": 1.86
+"f": "af47235f9b5f.m4a",
+"t": "对！这就是右边",
+"d": 1.48,
+"who": "vivian"
 },
 "ok_r2": {
-"f": "38e7ac48d0dd.m4a",
-"t": "右边，开得真准",
-"d": 1.82
+"f": "fe17973c64fe.m4a",
+"t": "右边，开得真准！",
+"d": 1.94,
+"who": "vivian"
 },
 "ok_r3": {
-"f": "a1d8fbaeb3c4.m4a",
-"t": "右边的光门，穿过啦",
-"d": 3.13
+"f": "1a00e98d052e.m4a",
+"t": "穿过右边的光门啦！",
+"d": 1.77,
+"who": "vivian"
 },
 "ok_rb": {
-"f": "0471e8c61db5.m4a",
-"t": "右边的泡泡圈，穿过啦",
-"d": 3.43
+"f": "18e00ad16297.m4a",
+"t": "钻过右边的泡泡圈啦！",
+"d": 2.17,
+"who": "vivian"
 },
 "paint_black": {
-"f": "d2a8f3959c5b.m4a",
+"f": "1013259fe2b8.m4a",
 "t": "黑色",
-"d": 1.21
+"d": 0.82,
+"who": "vivian",
+"asr": 1.0
 },
 "paint_blue": {
-"f": "0857eb7c7cbb.m4a",
+"f": "a5c1acdd741f.m4a",
 "t": "蓝色",
-"d": 1.01
+"d": 0.59,
+"who": "vivian",
+"asr": 1.0
 },
 "paint_gold": {
-"f": "5e78ec1aae51.m4a",
+"f": "ca0bac3eeab7.m4a",
 "t": "金色",
-"d": 0.89
+"d": 0.91,
+"who": "vivian",
+"asr": 1.0
 },
 "paint_green": {
-"f": "91620993bf79.m4a",
+"f": "2b49f7b11399.m4a",
 "t": "绿色",
-"d": 1.08
+"d": 0.66,
+"who": "vivian",
+"asr": 1.0
 },
 "paint_orange": {
-"f": "7726dfeda05a.m4a",
+"f": "00e3d595689a.m4a",
 "t": "橙色",
-"d": 1.14
+"d": 0.91,
+"who": "vivian",
+"asr": 1.0
 },
 "paint_pink": {
-"f": "676c08f7114a.m4a",
+"f": "515de328cbec.m4a",
 "t": "粉色",
-"d": 1.19
+"d": 1.55,
+"who": "vivian",
+"asr": 1.0
 },
 "paint_purple": {
-"f": "ce19f2e3c616.m4a",
+"f": "b10f59655260.m4a",
 "t": "紫色",
-"d": 1.09
+"d": 0.83,
+"who": "vivian",
+"asr": 1.0
 },
 "paint_red": {
-"f": "bedf28415ad4.m4a",
+"f": "b81c465d3ba2.m4a",
 "t": "红色",
-"d": 0.92
+"d": 0.81,
+"who": "vivian",
+"asr": 1.0
 },
 "paint_silver": {
-"f": "3843854254ac.m4a",
+"f": "a8f9b0c2f50a.m4a",
 "t": "银色",
-"d": 1.13
+"d": 0.9,
+"who": "vivian",
+"asr": 1.0
 },
 "paint_teal": {
-"f": "9031b189d1c5.m4a",
+"f": "25ed476e8482.m4a",
 "t": "青色",
-"d": 1.09
+"d": 0.75,
+"who": "vivian",
+"asr": 1.0
 },
 "paint_white": {
-"f": "ffb8c0b1a49a.m4a",
+"f": "1d8a832b433a.m4a",
 "t": "白色",
-"d": 1.28
+"d": 0.82,
+"who": "vivian",
+"asr": 1.0
 },
 "paint_yellow": {
-"f": "22cd3f35dca7.m4a",
+"f": "2484d9ccbe0d.m4a",
 "t": "黄色",
-"d": 1.14
+"d": 0.83,
+"who": "vivian",
+"asr": 1.0
+},
+"photo_ok": {
+"f": "195357f74f17.m4a",
+"t": "照片贴上大屏幕啦！",
+"d": 2.02,
+"who": "vivian",
+"asr": 0.875
+},
+"rain_grip": {
+"f": "357966f4c16c.m4a",
+"t": "下雨路滑，慢慢转",
+"d": 1.79,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_african-penguin": {
-"f": "755c6aa13c56.m4a",
+"f": "dc761de3318b.m4a",
 "t": "看，非洲企鹅！",
-"d": 1.79
+"d": 1.58,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_barracuda": {
-"f": "4d75daa3707b.m4a",
+"f": "0e452a5607b7.m4a",
 "t": "看，梭子鱼！",
-"d": 1.47
+"d": 1.46,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_birdsnest-coral": {
-"f": "f569f85bec89.m4a",
+"f": "c275239cc94a.m4a",
 "t": "看，鸟巢珊瑚！",
-"d": 1.81
+"d": 2.58,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_blacktip-shark": {
-"f": "51d3c6443d6a.m4a",
+"f": "ce4edef63a91.m4a",
 "t": "看，黑鳍鲨！",
-"d": 1.58
+"d": 2.58,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_blue-tang": {
-"f": "89717c7ac986.m4a",
+"f": "03ab3a321408.m4a",
 "t": "看，粉蓝倒吊！",
-"d": 1.69
+"d": 1.78,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_blue-whale": {
-"f": "5558f0dc3c61.m4a",
+"f": "d0d555b8ae2c.m4a",
 "t": "看，蓝鲸！",
-"d": 1.57
+"d": 1.38,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_brain-coral": {
-"f": "effaba5916b3.m4a",
+"f": "1952df1457b8.m4a",
 "t": "看，脑珊瑚！",
-"d": 1.72
+"d": 1.62,
+"who": "vivian",
+"asr": 0.9
 },
 "sea_cauliflower-coral": {
-"f": "efb568e1b7a5.m4a",
+"f": "778aab262bb6.m4a",
 "t": "看，杯形珊瑚！",
-"d": 1.91
+"d": 1.95,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_clownfish": {
-"f": "f1f2be8c7c40.m4a",
+"f": "1a9880aa1a7c.m4a",
 "t": "看，小丑鱼！",
-"d": 1.65
+"d": 1.54,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_conch": {
-"f": "d4d259170cdd.m4a",
+"f": "ff573debba36.m4a",
 "t": "看，海螺！",
-"d": 1.43
+"d": 1.79,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_copperband": {
-"f": "b20cf32fe55c.m4a",
+"f": "9972aa98a316.m4a",
 "t": "看，钻嘴鱼！",
-"d": 1.58
+"d": 1.62,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_coral-garden": {
-"f": "a0504411814a.m4a",
+"f": "5ebe3dac047d.m4a",
 "t": "看，海绵和珊瑚！",
-"d": 2.17
+"d": 2.32,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_crystal-jelly": {
-"f": "7e8feb092054.m4a",
+"f": "ff43374354c7.m4a",
 "t": "看，水晶水母！",
-"d": 1.88
+"d": 3.14,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_dolphin": {
-"f": "6ccba06ab9fd.m4a",
+"f": "4aeea3190a8f.m4a",
 "t": "看，宽吻海豚！",
-"d": 1.8
+"d": 2.1,
+"who": "vivian",
+"asr": 0.92
 },
 "sea_dolphin-2": {
-"f": "6ccba06ab9fd.m4a",
+"f": "4aeea3190a8f.m4a",
 "t": "看，宽吻海豚！",
-"d": 1.8
+"d": 2.12,
+"who": "vivian"
 },
 "sea_eel": {
-"f": "3ee9edbda918.m4a",
+"f": "e48beb828157.m4a",
 "t": "看，美洲鳗鲡！",
-"d": 1.71
+"d": 2.18,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_fiddler-crab": {
-"f": "af0b414c5391.m4a",
-"t": "这是招潮蟹。",
-"d": 1.65
+"f": "d18a3cf096dd.m4a",
+"t": "看，招潮蟹！",
+"d": 1.7,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_flatback-turtle": {
-"f": "a4ff056ec200.m4a",
+"f": "97e16bab9bf2.m4a",
 "t": "看，平背海龟！",
-"d": 1.86
+"d": 1.7,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_great-white": {
-"f": "d8dcd866730b.m4a",
+"f": "73b4d9405d42.m4a",
 "t": "看，大白鲨！",
-"d": 1.61
+"d": 1.78,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_green-turtle": {
-"f": "08aba99ded45.m4a",
+"f": "29c49e6c5586.m4a",
 "t": "看，绿海龟！",
-"d": 1.62
+"d": 1.54,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_grouper": {
-"f": "a6110eb69797.m4a",
+"f": "feb465b96f31.m4a",
 "t": "看，石斑鱼！",
-"d": 1.71
+"d": 1.46,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_hammerhead": {
-"f": "7b0396004512.m4a",
+"f": "2960d01cb123.m4a",
 "t": "看，双髻鲨！",
-"d": 1.49
+"d": 2.57,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_jellyfish": {
-"f": "811789b7a1d0.m4a",
+"f": "d91e0f0d4d37.m4a",
 "t": "看，水母！",
-"d": 1.5
+"d": 1.38,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_lace-coral": {
-"f": "de535bb0f766.m4a",
+"f": "d11327f9df15.m4a",
 "t": "看，花边珊瑚！",
-"d": 1.97
+"d": 2.1,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_leatherback": {
-"f": "61638efc0599.m4a",
+"f": "c03e24f1ca73.m4a",
 "t": "看，棱皮龟！",
-"d": 1.66
+"d": 1.86,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_lionfish": {
-"f": "6e943f87079e.m4a",
+"f": "b03b9ce1cb47.m4a",
 "t": "看，狮子鱼！",
-"d": 1.57
+"d": 1.61,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_little-penguin": {
-"f": "5ceda7086d5b.m4a",
+"f": "2e73cdb43200.m4a",
 "t": "看，小蓝企鹅！",
-"d": 1.82
+"d": 1.38,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_mackerel": {
-"f": "27aa6b5b6986.m4a",
+"f": "1ec2cc98382c.m4a",
 "t": "看，鲭鱼！",
-"d": 1.52
+"d": 1.62,
+"who": "vivian",
+"asr": 0.667
 },
 "sea_mako-shark": {
-"f": "586ef3e05436.m4a",
+"f": "85834e7116a8.m4a",
 "t": "看，灰鲭鲨！",
-"d": 1.59
+"d": 1.37,
+"who": "vivian",
+"asr": 0.75
 },
 "sea_manta": {
-"f": "1c1334495c71.m4a",
+"f": "c6bf25f3c204.m4a",
 "t": "看，蝠鲼！",
-"d": 1.39
+"d": 1.46,
+"who": "vivian",
+"asr": 0.867
 },
 "sea_moon-jelly": {
-"f": "9af6b8c2e62b.m4a",
+"f": "351f59244c7e.m4a",
 "t": "看，海月水母！",
-"d": 1.78
+"d": 2.18,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_nautilus": {
-"f": "369dd68409c2.m4a",
+"f": "961e3a7432eb.m4a",
 "t": "看，鹦鹉螺！",
-"d": 1.59
+"d": 1.94,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_nudibranch": {
-"f": "4e9740de9619.m4a",
+"f": "b4f02b135934.m4a",
 "t": "看，海蛞蝓！",
-"d": 1.57
+"d": 1.61,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_octopus": {
-"f": "b6437e5cb565.m4a",
+"f": "a96d9f14b9d5.m4a",
 "t": "看，章鱼！",
-"d": 1.36
+"d": 1.22,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_orca": {
-"f": "6f1cd6119d69.m4a",
+"f": "1f4ab6201ccb.m4a",
 "t": "看，虎鲸！",
-"d": 1.37
+"d": 1.06,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_parrotfish": {
-"f": "42a110b37aa1.m4a",
+"f": "648cc2f1d777.m4a",
 "t": "看，鹦嘴鱼！",
-"d": 1.61
+"d": 1.55,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_pavona-coral": {
-"f": "1a690e134f8a.m4a",
+"f": "1c0f638b5c30.m4a",
 "t": "看，叶状珊瑚！",
-"d": 1.89
+"d": 1.7,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_reef-shark": {
-"f": "1806ba92d4e1.m4a",
+"f": "bd875e3e3109.m4a",
 "t": "看，礁鲨！",
-"d": 1.37
+"d": 2.11,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_regal-angelfish": {
-"f": "2ed57b7cf6d0.m4a",
+"f": "c1b33bf95de1.m4a",
 "t": "看，帝王神仙鱼！",
-"d": 1.89
+"d": 2.5,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_right-whale": {
-"f": "6280a78794a7.m4a",
+"f": "4528fb520b39.m4a",
 "t": "看，南露脊鲸！",
-"d": 1.79
+"d": 1.94,
+"who": "vivian",
+"asr": 0.92
 },
 "sea_sardine": {
-"f": "c8ca8cc0ec40.m4a",
+"f": "d4e4ca58757d.m4a",
 "t": "看，沙丁鱼！",
-"d": 1.63
+"d": 1.46,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_sea-urchin": {
-"f": "7112d1d575e1.m4a",
+"f": "e07a7833321b.m4a",
 "t": "看，海胆！",
-"d": 1.47
+"d": 1.78,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_seahorse": {
-"f": "44d46715d5fb.m4a",
+"f": "0290ff1046c5.m4a",
 "t": "看，海马！",
-"d": 1.47
+"d": 2.01,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_seal": {
-"f": "874ee7b61234.m4a",
+"f": "c12d00669fef.m4a",
 "t": "看，斑海豹！",
-"d": 1.72
+"d": 2.1,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_seaweed": {
-"f": "625096c6016d.m4a",
+"f": "c2ebd366a610.m4a",
 "t": "看，海藻！",
-"d": 1.46
+"d": 1.62,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_seaweed-2": {
-"f": "8df39a17c3ee.m4a",
+"f": "cbfe340528a7.m4a",
 "t": "看，卷叶海藻！",
-"d": 1.74
+"d": 3.15,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_shipwreck": {
-"f": "5f76d72db02c.m4a",
+"f": "bfbbe3cd954d.m4a",
 "t": "看，沉船！",
-"d": 1.4
+"d": 1.23,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_starfish": {
-"f": "9d0ad6a4ea2f.m4a",
+"f": "4653d7d89c0a.m4a",
 "t": "看，海星！",
-"d": 1.39
+"d": 1.7,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_stingray": {
-"f": "74a8d2c78457.m4a",
+"f": "75dac7df0916.m4a",
 "t": "看，魟鱼！",
-"d": 1.33
+"d": 1.79,
+"who": "vivian",
+"asr": 0.867
 },
 "sea_sunfish": {
-"f": "53f4e30a9c34.m4a",
+"f": "6b14e18a5b5f.m4a",
 "t": "看，翻车鱼！",
-"d": 1.65
+"d": 2.02,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_tiger-shark": {
-"f": "99c4587c4832.m4a",
+"f": "5720423ad8c7.m4a",
 "t": "看，虎鲨！",
-"d": 1.42
+"d": 1.22,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_tuna": {
-"f": "88f6cd710e90.m4a",
+"f": "7d37d28c04ec.m4a",
 "t": "看，金枪鱼！",
-"d": 1.64
+"d": 2.98,
+"who": "vivian",
+"asr": 1.0
 },
 "sea_whale-shark": {
-"f": "cc82b36ee60a.m4a",
-"t": "看，是鲸鲨！",
-"d": 1.7
+"f": "3567363ca34d.m4a",
+"t": "看，鲸鲨！",
+"d": 1.38,
+"who": "vivian",
+"asr": 0.667
 },
 "sea_yellow-tang": {
-"f": "07dc993c55d1.m4a",
+"f": "4f006a68452e.m4a",
 "t": "看，黄倒吊！",
-"d": 1.69
+"d": 1.62,
+"who": "vivian",
+"asr": 1.0
 },
 "sec_aqua": {
-"f": "3c33c54f5b0f.m4a",
+"f": "6d0efe8a0d39.m4a",
 "t": "海底隧道到啦！",
-"d": 1.72
+"d": 1.46,
+"who": "vivian",
+"asr": 1.0
 },
 "side_by_side": {
-"f": "6127117ea4cf.m4a",
+"f": "13242e181c71.m4a",
 "t": "你们俩并排啦！",
-"d": 1.76
+"d": 1.22,
+"who": "vivian",
+"asr": 0.833
+},
+"st_bridge": {
+"f": "077517528549.m4a",
+"t": "从火车桥下面穿过去！",
+"d": 2.11,
+"who": "vivian",
+"asr": 1.0
+},
+"st_bridge2": {
+"f": "9c5c0b8e8d1d.m4a",
+"t": "前面还有一座火车桥！",
+"d": 1.62,
+"who": "vivian",
+"asr": 1.0
+},
+"st_centre": {
+"f": "414d910b9c81.m4a",
+"t": "这条路叫 Centre Road",
+"d": 1.7,
+"who": "vivian",
+"asr": 1.0
+},
+"st_hospital": {
+"f": "42b2096e8cbb.m4a",
+"t": "看，前面是医院",
+"d": 1.85,
+"who": "vivian",
+"asr": 1.0
+},
+"st_lap": {
+"f": "1b2cb7003e31.m4a",
+"t": "马上回到起点啦！",
+"d": 1.46,
+"who": "vivian",
+"asr": 1.0
+},
+"st_shops": {
+"f": "e5a152279c0f.m4a",
+"t": "这里是商店街",
+"d": 1.06,
+"who": "vivian",
+"asr": 1.0
+},
+"st_trees": {
+"f": "7a8756111b4b.m4a",
+"t": "好高的树啊！",
+"d": 1.54,
+"who": "vivian",
+"asr": 1.0
+},
+"start_engine": {
+"f": "00f6ba6c4eb8.m4a",
+"t": "发动引擎！",
+"d": 0.98,
+"who": "dylan",
+"asr": 1.0
 },
 "tn_1": {
-"f": "2e957feb1155.m4a",
+"f": "72b45b292e2e.m4a",
 "t": "一只海龟！",
-"d": 1.48
+"d": 1.62,
+"who": "vivian",
+"asr": 1.0
 },
 "tn_2": {
-"f": "b314ef433f2f.m4a",
+"f": "5ab76da36e45.m4a",
 "t": "两只啦！",
-"d": 1.42
+"d": 0.98,
+"who": "vivian",
+"asr": 0.8
 },
 "tn_3": {
-"f": "ede292e8e474.m4a",
+"f": "be943eb00e66.m4a",
 "t": "三只啦！",
-"d": 1.4
+"d": 1.14,
+"who": "vivian",
+"asr": 0.667
 },
 "tn_4": {
-"f": "ad267bd16916.m4a",
+"f": "15df9b6b1559.m4a",
 "t": "找到四只啦！",
-"d": 1.47
+"d": 1.3,
+"who": "vivian",
+"asr": 0.92
 },
 "tn_5": {
-"f": "ea107d30b437.m4a",
+"f": "74d61aa0bd9b.m4a",
 "t": "五只！全找到啦！",
-"d": 1.94
+"d": 2.02,
+"who": "vivian",
+"asr": 0.833
 },
 "tt_l": {
-"f": "6a5a9438b100.m4a",
-"t": "海龟在左边",
-"d": 1.63
+"f": "3e8c56622892.m4a",
+"t": "海龟在左边！",
+"d": 1.14,
+"who": "vivian",
+"asr": 1.0
 },
 "tt_r": {
-"f": "88c4eb86fed2.m4a",
-"t": "海龟在右边",
-"d": 1.69
+"f": "70ef6632199c.m4a",
+"t": "海龟在右边！",
+"d": 1.04,
+"who": "vivian",
+"asr": 1.0
 },
 "turtle_go": {
-"f": "615b1744b021.m4a",
-"t": "我们一起找海龟！",
-"d": 1.94
+"f": "04d893e4488e.m4a",
+"t": "一起去找海龟吧！",
+"d": 1.3,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_again": {
-"f": "893a5f845330.m4a",
+"f": "5326c6343ba9.m4a",
 "t": "再来一次！",
-"d": 1.66
+"d": 0.58,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_book": {
-"f": "3957975ddc09.m4a",
+"f": "7fe2287dedfb.m4a",
 "t": "海洋图鉴",
-"d": 1.48
+"d": 1.13,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_book_empty": {
-"f": "c00b43142d31.m4a",
+"f": "7c8c232a5626.m4a",
 "t": "去海底找找它们吧",
-"d": 1.96
+"d": 1.7,
+"who": "vivian",
+"asr": 1.0
+},
+"ui_cabin": {
+"f": "615df6d675e0.m4a",
+"t": "选一个你喜欢的驾驶室！",
+"d": 1.78,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_cars": {
-"f": "5d9cc6189b26.m4a",
-"t": "所有的车，点一台",
-"d": 2.1
+"f": "8b5167fe49ca.m4a",
+"t": "挑一台你喜欢的车",
+"d": 2.21,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_director": {
-"f": "0f1aa8b406c3.m4a",
-"t": "导演：豆豆",
-"d": 1.5
+"f": "db64b1e46f99.m4a",
+"t": "导演是 Jayden！",
+"d": 1.06,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_enter": {
-"f": "fdaf6f6290fe.m4a",
+"f": "4eff7d3f4055.m4a",
 "t": "按这个大大的回车键",
-"d": 2.19
+"d": 2.18,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_finish": {
-"f": "0680dd3cfa81.m4a",
-"t": "豆豆到终点啦！",
-"d": 1.85
+"f": "ac34701e5cec.m4a",
+"t": "Jayden 到终点啦！",
+"d": 1.3,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_finish2": {
-"f": "b9d3cc4ad572.m4a",
+"f": "388dd5515063.m4a",
 "t": "你们都到终点啦！",
-"d": 1.97
+"d": 1.38,
+"who": "vivian",
+"asr": 0.857
 },
 "ui_garage": {
-"f": "bc5ed6747603.m4a",
+"f": "ac52abb4c32e.m4a",
 "t": "选一辆你喜欢的车",
-"d": 2.14
+"d": 1.62,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_go": {
-"f": "6fe0052f78af.m4a",
+"f": "d9aeb141bfed.m4a",
 "t": "出发！",
-"d": 1.22
+"d": 0.74,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_home": {
-"f": "969d2303391f.m4a",
+"f": "dd10fa59f5d5.m4a",
 "t": "回车库",
-"d": 1.42
+"d": 0.83,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_lights": {
-"f": "5aa0c297d91f.m4a",
-"t": "看灯，灯灭就出发",
-"d": 2.07
+"f": "597e87c749fd.m4a",
+"t": "看红灯，灯灭就出发！",
+"d": 2.5,
+"who": "vivian",
+"asr": 1.0
+},
+"ui_loading": {
+"f": "c0e8d66960d9.m4a",
+"t": "赛道正在搭，马上好",
+"d": 2.25,
+"who": "vivian",
+"asr": 1.0
+},
+"ui_map": {
+"f": "4f27c2f3faf2.m4a",
+"t": "去哪里比赛？",
+"d": 0.97,
+"who": "vivian",
+"asr": 1.0
+},
+"ui_marks": {
+"f": "eb43661d5682.m4a",
+"t": "看看你经过了哪里",
+"d": 1.52,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_mode": {
-"f": "c2c2394babf0.m4a",
-"t": "想怎么玩？",
-"d": 1.59
+"f": "d901076f70d3.m4a",
+"t": "今天想怎么玩？",
+"d": 1.14,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_paint": {
-"f": "ee2237b5442c.m4a",
+"f": "23351903603a.m4a",
 "t": "点颜色，给车涂色",
-"d": 2.07
+"d": 2.01,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_parent": {
-"f": "a9a04a497f57.m4a",
+"f": "204a6ce88f26.m4a",
 "t": "这是爸爸妈妈的页面",
-"d": 2.16
+"d": 2.43,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_pause": {
-"f": "a91217fd4fc0.m4a",
-"t": "休息一下",
-"d": 1.38
+"f": "2929f02a2950.m4a",
+"t": "先停一下",
+"d": 1.3,
+"who": "vivian",
+"asr": 1.0
+},
+"ui_photo_add": {
+"f": "609aaf2801b4.m4a",
+"t": "照片放好啦",
+"d": 0.99,
+"who": "vivian",
+"asr": 0.8
 },
 "ui_photos": {
-"f": "7ff5c36080af.m4a",
+"f": "a406eb2b0d30.m4a",
 "t": "看看你拍到了谁",
-"d": 1.92
+"d": 1.46,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_pick2": {
-"f": "829e145b053f.m4a",
-"t": "豆豆在左边，爸爸在右边",
-"d": 3.34
+"f": "19c1610024a7.m4a",
+"t": "Jayden 在左边，爸爸在右边",
+"d": 2.91,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_ready": {
-"f": "6a474f820a96.m4a",
-"t": "豆豆，准备好了吗？",
-"d": 1.99
+"f": "4637277f85d1.m4a",
+"t": "Jayden，准备好了吗？",
+"d": 1.3,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_rest": {
-"f": "f868719eb446.m4a",
+"f": "dae689e6b6ed.m4a",
 "t": "眼睛累了，歇一会儿",
-"d": 2.02
+"d": 2.18,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_rest2": {
-"f": "073314b3d0f8.m4a",
-"t": "看看窗外远的地方",
-"d": 2.22
+"f": "ebadf71bd9cc.m4a",
+"t": "看看窗外远处吧",
+"d": 1.6,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_resume": {
-"f": "b51cfc85b362.m4a",
-"t": "继续开",
-"d": 1.39
+"f": "08b54f83ecc5.m4a",
+"t": "接着开！",
+"d": 0.58,
+"who": "vivian",
+"asr": 1.0
+},
+"ui_sit": {
+"f": "702de840c306.m4a",
+"t": "坐进去，出发！",
+"d": 1.14,
+"who": "vivian",
+"asr": 1.0
+},
+"ui_start": {
+"f": "692b09b14395.m4a",
+"t": "开始！",
+"d": 0.57,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_trophy": {
-"f": "ee0e020e4a0b.m4a",
-"t": "这是豆豆的奖杯",
-"d": 2.14
+"f": "6c20ec8e6e29.m4a",
+"t": "这是 Jayden 的奖杯！",
+"d": 1.3,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_trophy2": {
-"f": "64a6d1da5678.m4a",
-"t": "每个人都有奖杯",
-"d": 2.12
+"f": "7d1d69c99cab.m4a",
+"t": "每个人都有奖杯！",
+"d": 1.7,
+"who": "vivian",
+"asr": 1.0
 },
 "ui_turn": {
-"f": "ade67ba29da7.m4a",
+"f": "785946a6d291.m4a",
 "t": "把 iPad 横过来",
-"d": 2.07
+"d": 1.46,
+"who": "vivian",
+"asr": 0.545
 },
 "ui_turtle_done": {
-"f": "02f9ad72d0c2.m4a",
+"f": "e691a79261ea.m4a",
 "t": "你们一起完成啦！",
-"d": 1.84
+"d": 1.46,
+"who": "vivian",
+"asr": 0.857
 },
 "ui_unknown": {
-"f": "d0f1cd5f5404.m4a",
+"f": "701b67874444.m4a",
 "t": "还没见过它",
-"d": 1.62
+"d": 2.41,
+"who": "vivian",
+"asr": 1.0
+},
+"view_chase": {
+"f": "8340a3c048c0.m4a",
+"t": "从车后面看",
+"d": 1.14,
+"who": "vivian",
+"asr": 1.0
+},
+"view_cockpit": {
+"f": "3b6510ae0aeb.m4a",
+"t": "坐进驾驶座！",
+"d": 0.9,
+"who": "vivian",
+"asr": 1.0
+},
+"view_hood": {
+"f": "1e0b02707f83.m4a",
+"t": "从车头看",
+"d": 0.9,
+"who": "vivian",
+"asr": 1.0
 },
 "whale": {
-"f": "1e195150340a.m4a",
+"f": "f37ee6bf428f.m4a",
 "t": "听，鲸鱼在唱歌！",
-"d": 2.07
+"d": 1.71,
+"who": "vivian",
+"asr": 1.0
+},
+"win_city": {
+"f": "cc41f9a5f28e.m4a",
+"t": "克莱顿街道赛，冠军！",
+"d": 1.86,
+"who": "dylan",
+"asr": 1.0
+},
+"win_sea": {
+"f": "f47701ec96f9.m4a",
+"t": "海底隧道赛，冠军！",
+"d": 2.16,
+"who": "dylan",
+"asr": 1.0
+},
+"win_storm": {
+"f": "3bb6facaefb5.m4a",
+"t": "暴雨里拿下冠军！",
+"d": 1.39,
+"who": "dylan",
+"asr": 1.0
+},
+"wx_cloudy": {
+"f": "39316eb45c5a.m4a",
+"t": "阴天",
+"d": 1.65,
+"who": "vivian",
+"asr": 1.0
+},
+"wx_dusk": {
+"f": "5bfd5813cd88.m4a",
+"t": "傍晚，晚霞真好看",
+"d": 2.34,
+"who": "vivian",
+"asr": 1.0
+},
+"wx_puddle": {
+"f": "47831c22321a.m4a",
+"t": "前面有水坑！",
+"d": 0.9,
+"who": "vivian",
+"asr": 1.0
+},
+"wx_rain": {
+"f": "af5d2cadb5ba.m4a",
+"t": "下雨啦，雨刷打开！",
+"d": 2.02,
+"who": "vivian",
+"asr": 1.0
+},
+"wx_storm": {
+"f": "7b58ed3f663d.m4a",
+"t": "打雷下大雨",
+"d": 2.1,
+"who": "vivian",
+"asr": 1.0
+},
+"wx_sunny": {
+"f": "c412201c67fd.m4a",
+"t": "大晴天",
+"d": 0.82,
+"who": "vivian",
+"asr": 1.0
+},
+"wx_thunder": {
+"f": "b1eacd309b80.m4a",
+"t": "听，打雷啦！",
+"d": 1.82,
+"who": "vivian",
+"asr": 1.0
 }
 }
 }

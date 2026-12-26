@@ -1,0 +1,1177 @@
+{
+  "asphalt": {
+    "c": "asphalt_c.webp",
+    "n": "asphalt_n.webp",
+    "r": "asphalt_r.webp",
+    "tile": 4.04,
+    "avg": [
+      90,
+      89,
+      87
+    ]
+  },
+  "asphalt_patch": {
+    "c": "asphalt_patch_c.webp",
+    "n": "asphalt_patch_n.webp",
+    "r": "asphalt_patch_r.webp",
+    "tile": 3.0,
+    "avg": [
+      83,
+      82,
+      80
+    ]
+  },
+  "asphalt_track": {
+    "c": "asphalt_track_c.webp",
+    "n": "asphalt_track_n.webp",
+    "r": "asphalt_track_r.webp",
+    "tile": 2.0,
+    "avg": [
+      65,
+      65,
+      66
+    ]
+  },
+  "parking": {
+    "c": "parking_c.webp",
+    "n": "parking_n.webp",
+    "r": "parking_r.webp",
+    "tile": 3.0,
+    "avg": [
+      108,
+      106,
+      101
+    ]
+  },
+  "grass": {
+    "c": "grass_c.webp",
+    "n": "grass_n.webp",
+    "r": "grass_r.webp",
+    "tile": 2.51,
+    "avg": [
+      116,
+      116,
+      73
+    ]
+  },
+  "grass_dry": {
+    "c": "grass_dry_c.webp",
+    "n": "grass_dry_n.webp",
+    "r": "grass_dry_r.webp",
+    "tile": 2.0,
+    "avg": [
+      153,
+      132,
+      94
+    ]
+  },
+  "brick_red": {
+    "c": "brick_red_c.webp",
+    "n": "brick_red_n.webp",
+    "r": "brick_red_r.webp",
+    "tile": 2.01,
+    "avg": [
+      133,
+      84,
+      67
+    ]
+  },
+  "brick_brown": {
+    "c": "brick_brown_c.webp",
+    "n": "brick_brown_n.webp",
+    "r": "brick_brown_r.webp",
+    "tile": 4.0,
+    "avg": [
+      99,
+      73,
+      60
+    ]
+  },
+  "brick_beige": {
+    "c": "brick_beige_c.webp",
+    "n": "brick_beige_n.webp",
+    "r": "brick_beige_r.webp",
+    "tile": 1.44,
+    "avg": [
+      164,
+      138,
+      111
+    ]
+  },
+  "brick_cream": {
+    "c": "brick_cream_c.webp",
+    "n": "brick_cream_n.webp",
+    "r": "brick_cream_r.webp",
+    "tile": 2.0,
+    "avg": [
+      184,
+      166,
+      136
+    ]
+  },
+  "brick_white": {
+    "c": "brick_white_c.webp",
+    "n": "brick_white_n.webp",
+    "r": "brick_white_r.webp",
+    "tile": 2.0,
+    "avg": [
+      189,
+      183,
+      172
+    ]
+  },
+  "roof_red": {
+    "c": "roof_red_c.webp",
+    "n": "roof_red_n.webp",
+    "r": "roof_red_r.webp",
+    "tile": 2.5,
+    "avg": [
+      145,
+      77,
+      51
+    ]
+  },
+  "roof_grey": {
+    "c": "roof_grey_c.webp",
+    "n": "roof_grey_n.webp",
+    "r": "roof_grey_r.webp",
+    "tile": 8.0,
+    "avg": [
+      75,
+      76,
+      77
+    ]
+  },
+  "roof_brown": {
+    "c": "roof_brown_c.webp",
+    "n": "roof_brown_n.webp",
+    "r": "roof_brown_r.webp",
+    "tile": 2.6,
+    "avg": [
+      100,
+      73,
+      59
+    ]
+  },
+  "roof_iron_light": {
+    "c": "roof_iron_light_c.webp",
+    "n": "roof_iron_light_n.webp",
+    "r": "roof_iron_light_r.webp",
+    "tile": 1.12,
+    "avg": [
+      164,
+      165,
+      161
+    ]
+  },
+  "roof_iron_dark": {
+    "c": "roof_iron_dark_c.webp",
+    "n": "roof_iron_dark_n.webp",
+    "r": "roof_iron_dark_r.webp",
+    "tile": 2.7,
+    "avg": [
+      67,
+      71,
+      72
+    ]
+  },
+  "sidewalk": {
+    "c": "sidewalk_c.webp",
+    "n": "sidewalk_n.webp",
+    "r": "sidewalk_r.webp",
+    "tile": 3,
+    "avg": [
+      156,
+      151,
+      141
+    ]
+  },
+  "kerb": {
+    "c": "kerb_c.webp",
+    "n": "kerb_n.webp",
+    "r": "kerb_r.webp",
+    "tile": 2,
+    "avg": [
+      148,
+      145,
+      137
+    ]
+  },
+  "barrier": {
+    "c": "barrier_c.webp",
+    "n": "barrier_n.webp",
+    "r": "barrier_r.webp",
+    "tile": 2.0,
+    "avg": [
+      144,
+      142,
+      133
+    ]
+  },
+  "precast": {
+    "c": "precast_c.webp",
+    "n": "precast_n.webp",
+    "r": "precast_r.webp",
+    "tile": 4,
+    "avg": [
+      168,
+      169,
+      162
+    ]
+  },
+  "dirt": {
+    "c": "dirt_c.webp",
+    "n": "dirt_n.webp",
+    "r": "dirt_r.webp",
+    "tile": 2.0,
+    "avg": [
+      114,
+      91,
+      69
+    ]
+  },
+  "gravel": {
+    "c": "gravel_c.webp",
+    "n": "gravel_n.webp",
+    "r": "gravel_r.webp",
+    "tile": 2.25,
+    "avg": [
+      133,
+      127,
+      116
+    ]
+  },
+  "mulch": {
+    "c": "mulch_c.webp",
+    "n": "mulch_n.webp",
+    "r": "mulch_r.webp",
+    "tile": 2.0,
+    "avg": [
+      91,
+      66,
+      46
+    ]
+  },
+  "plaster": {
+    "c": "plaster_c.webp",
+    "n": "plaster_n.webp",
+    "r": "plaster_r.webp",
+    "tile": 1.0,
+    "avg": [
+      193,
+      187,
+      174
+    ]
+  },
+  "weatherboard": {
+    "c": "weatherboard_c.webp",
+    "n": "weatherboard_n.webp",
+    "r": "weatherboard_r.webp",
+    "tile": 1.57,
+    "avg": [
+      181,
+      178,
+      167
+    ]
+  },
+  "corrugated": {
+    "c": "corrugated_c.webp",
+    "n": "corrugated_n.webp",
+    "r": "corrugated_r.webp",
+    "tile": 2.7,
+    "avg": [
+      152,
+      154,
+      151
+    ]
+  },
+  "tile_wall": {
+    "c": "tile_wall_c.webp",
+    "n": "tile_wall_n.webp",
+    "r": "tile_wall_r.webp",
+    "tile": 2.0,
+    "avg": [
+      166,
+      164,
+      155
+    ]
+  },
+  "fence_wood": {
+    "c": "fence_wood_c.webp",
+    "n": "fence_wood_n.webp",
+    "r": "fence_wood_r.webp",
+    "tile": 1.8,
+    "avg": [
+      125,
+      108,
+      86
+    ]
+  },
+  "fence_steel": {
+    "c": "fence_steel_c.webp",
+    "n": "fence_steel_n.webp",
+    "r": "fence_steel_r.webp",
+    "tile": 2.0,
+    "avg": [
+      99,
+      110,
+      104
+    ]
+  },
+  "mesh": {
+    "c": "mesh_c.webp",
+    "n": "mesh_n.webp",
+    "r": "mesh_r.webp",
+    "tile": 0.64,
+    "avg": [
+      132,
+      137,
+      137
+    ]
+  },
+  "rust": {
+    "c": "rust_c.webp",
+    "n": "rust_n.webp",
+    "r": "rust_r.webp",
+    "tile": 1.35,
+    "avg": [
+      114,
+      80,
+      56
+    ]
+  },
+  "tyre_side": {
+    "c": "tyre_side_c.webp",
+    "n": "tyre_side_n.webp",
+    "r": "tyre_side_r.webp",
+    "tile": 0.72,
+    "avg": [
+      35,
+      34,
+      34
+    ]
+  },
+  "tyre_tread": {
+    "c": "tyre_tread_c.webp",
+    "n": "tyre_tread_n.webp",
+    "r": "tyre_tread_r.webp",
+    "tile": 0.32,
+    "avg": [
+      37,
+      36,
+      35
+    ]
+  },
+  "grandstand": {
+    "c": "grandstand_c.webp",
+    "n": "grandstand_n.webp",
+    "r": "grandstand_r.webp",
+    "tile": 0.64,
+    "avg": [
+      135,
+      138,
+      136
+    ]
+  },
+  "atlas": {
+    "win": {
+      "c": "win.webp",
+      "w": 2048,
+      "h": 2048,
+      "cells": [
+        {
+          "id": "slider0",
+          "type": "slider",
+          "x": 6,
+          "y": 6,
+          "w": 500,
+          "h": 372,
+          "mw": 1.8,
+          "mh": 1.2
+        },
+        {
+          "id": "blind1",
+          "type": "blind",
+          "x": 518,
+          "y": 6,
+          "w": 500,
+          "h": 372,
+          "mw": 2.4,
+          "mh": 1.4
+        },
+        {
+          "id": "timber2",
+          "type": "timber",
+          "x": 1030,
+          "y": 6,
+          "w": 500,
+          "h": 372,
+          "mw": 1.5,
+          "mh": 1.4
+        },
+        {
+          "id": "curtain3",
+          "type": "curtain",
+          "x": 1542,
+          "y": 6,
+          "w": 500,
+          "h": 372,
+          "mw": 1.8,
+          "mh": 1.45
+        },
+        {
+          "id": "slider4",
+          "type": "slider",
+          "x": 6,
+          "y": 390,
+          "w": 500,
+          "h": 372,
+          "mw": 2.4,
+          "mh": 1.5
+        },
+        {
+          "id": "half5",
+          "type": "half",
+          "x": 518,
+          "y": 390,
+          "w": 500,
+          "h": 372,
+          "mw": 2.1,
+          "mh": 1.35
+        },
+        {
+          "id": "timber6",
+          "type": "timber",
+          "x": 1030,
+          "y": 390,
+          "w": 500,
+          "h": 372,
+          "mw": 1.55,
+          "mh": 1.4
+        },
+        {
+          "id": "blind7",
+          "type": "blind",
+          "x": 1542,
+          "y": 390,
+          "w": 500,
+          "h": 372,
+          "mw": 1.6,
+          "mh": 1.25
+        },
+        {
+          "id": "office8",
+          "type": "office",
+          "x": 6,
+          "y": 774,
+          "w": 500,
+          "h": 372,
+          "mw": 3,
+          "mh": 2.9
+        },
+        {
+          "id": "office9",
+          "type": "office",
+          "x": 518,
+          "y": 774,
+          "w": 500,
+          "h": 372,
+          "mw": 3.6,
+          "mh": 2.9
+        },
+        {
+          "id": "hospital10",
+          "type": "hospital",
+          "x": 1030,
+          "y": 774,
+          "w": 500,
+          "h": 372,
+          "mw": 3,
+          "mh": 1.65
+        },
+        {
+          "id": "school11",
+          "type": "school",
+          "x": 1542,
+          "y": 774,
+          "w": 500,
+          "h": 372,
+          "mw": 3.1,
+          "mh": 1.65
+        },
+        {
+          "id": "screen0",
+          "type": "screen",
+          "x": 6,
+          "y": 1158,
+          "w": 244,
+          "h": 500,
+          "mw": 0.94,
+          "mh": 2.1
+        },
+        {
+          "id": "screen1",
+          "type": "screen",
+          "x": 262,
+          "y": 1158,
+          "w": 244,
+          "h": 500,
+          "mw": 0.94,
+          "mh": 2.1
+        },
+        {
+          "id": "door2",
+          "type": "door",
+          "x": 518,
+          "y": 1158,
+          "w": 244,
+          "h": 500,
+          "mw": 0.94,
+          "mh": 2.1
+        },
+        {
+          "id": "door3",
+          "type": "door",
+          "x": 774,
+          "y": 1158,
+          "w": 244,
+          "h": 500,
+          "mw": 0.94,
+          "mh": 2.1
+        },
+        {
+          "id": "balcony0",
+          "type": "balcony",
+          "x": 1030,
+          "y": 1158,
+          "w": 500,
+          "h": 500,
+          "mw": 2.4,
+          "mh": 2.15
+        },
+        {
+          "id": "balcony1",
+          "type": "balcony",
+          "x": 1542,
+          "y": 1158,
+          "w": 500,
+          "h": 500,
+          "mw": 2.4,
+          "mh": 2.15
+        },
+        {
+          "id": "garage_single0",
+          "type": "garage_single",
+          "x": 6,
+          "y": 1670,
+          "w": 500,
+          "h": 372,
+          "mw": 2.6,
+          "mh": 2.17
+        },
+        {
+          "id": "garage_double1",
+          "type": "garage_double",
+          "x": 518,
+          "y": 1670,
+          "w": 756,
+          "h": 372,
+          "mw": 5.2,
+          "mh": 2.17
+        },
+        {
+          "id": "garage_double2",
+          "type": "garage_double",
+          "x": 1286,
+          "y": 1670,
+          "w": 756,
+          "h": 372,
+          "mw": 5.1,
+          "mh": 2.17
+        }
+      ]
+    },
+    "shop": {
+      "c": "shop.webp",
+      "w": 2048,
+      "h": 2048,
+      "cells": [
+        {
+          "id": "bakery0",
+          "type": "bakery",
+          "x": 6,
+          "y": 6,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "produce0",
+          "type": "produce",
+          "x": 518,
+          "y": 6,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "hardware0",
+          "type": "hardware",
+          "x": 1030,
+          "y": 6,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "pharmacy0",
+          "type": "pharmacy",
+          "x": 1542,
+          "y": 6,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "cafe0",
+          "type": "cafe",
+          "x": 6,
+          "y": 422,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "barber0",
+          "type": "barber",
+          "x": 518,
+          "y": 422,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "laundry0",
+          "type": "laundry",
+          "x": 1030,
+          "y": 422,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "asian_grocery0",
+          "type": "asian_grocery",
+          "x": 1542,
+          "y": 422,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "bakery1",
+          "type": "bakery",
+          "x": 6,
+          "y": 838,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "produce1",
+          "type": "produce",
+          "x": 518,
+          "y": 838,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "hardware1",
+          "type": "hardware",
+          "x": 1030,
+          "y": 838,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "pharmacy1",
+          "type": "pharmacy",
+          "x": 1542,
+          "y": 838,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "cafe1",
+          "type": "cafe",
+          "x": 6,
+          "y": 1254,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "barber1",
+          "type": "barber",
+          "x": 518,
+          "y": 1254,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "laundry1",
+          "type": "laundry",
+          "x": 1030,
+          "y": 1254,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "asian_grocery1",
+          "type": "asian_grocery",
+          "x": 1542,
+          "y": 1254,
+          "w": 500,
+          "h": 404,
+          "mw": 5,
+          "mh": 4.05
+        },
+        {
+          "id": "awning0",
+          "type": "awning",
+          "x": 6,
+          "y": 1670,
+          "w": 500,
+          "h": 132,
+          "mw": 5,
+          "mh": 1.4
+        },
+        {
+          "id": "poster0",
+          "type": "poster",
+          "x": 6,
+          "y": 1814,
+          "w": 164,
+          "h": 228,
+          "mw": 0.6,
+          "mh": 0.84
+        },
+        {
+          "id": "awning1",
+          "type": "awning",
+          "x": 518,
+          "y": 1670,
+          "w": 500,
+          "h": 132,
+          "mw": 5,
+          "mh": 1.4
+        },
+        {
+          "id": "poster1",
+          "type": "poster",
+          "x": 182,
+          "y": 1814,
+          "w": 164,
+          "h": 228,
+          "mw": 0.6,
+          "mh": 0.84
+        },
+        {
+          "id": "awning2",
+          "type": "awning",
+          "x": 1030,
+          "y": 1670,
+          "w": 500,
+          "h": 132,
+          "mw": 5,
+          "mh": 1.4
+        },
+        {
+          "id": "poster2",
+          "type": "poster",
+          "x": 358,
+          "y": 1814,
+          "w": 164,
+          "h": 228,
+          "mw": 0.6,
+          "mh": 0.84
+        },
+        {
+          "id": "awning3",
+          "type": "awning",
+          "x": 1542,
+          "y": 1670,
+          "w": 500,
+          "h": 132,
+          "mw": 5,
+          "mh": 1.4
+        },
+        {
+          "id": "poster3",
+          "type": "poster",
+          "x": 534,
+          "y": 1814,
+          "w": 164,
+          "h": 228,
+          "mw": 0.6,
+          "mh": 0.84
+        },
+        {
+          "id": "display",
+          "type": "display",
+          "x": 710,
+          "y": 1814,
+          "w": 436,
+          "h": 228,
+          "mw": 5,
+          "mh": 2.65
+        },
+        {
+          "id": "cafe_window",
+          "type": "cafe_window",
+          "x": 1158,
+          "y": 1814,
+          "w": 436,
+          "h": 228,
+          "mw": 5,
+          "mh": 2.65
+        },
+        {
+          "id": "shutter",
+          "type": "shutter",
+          "x": 1606,
+          "y": 1814,
+          "w": 436,
+          "h": 228,
+          "mw": 5,
+          "mh": 2.65
+        }
+      ]
+    },
+    "sign": {
+      "c": "sign.webp",
+      "w": 2048,
+      "h": 2048,
+      "cells": [
+        {
+          "id": "clayton_rd",
+          "type": "street",
+          "x": 8,
+          "y": 8,
+          "w": 1008,
+          "h": 144,
+          "mw": 1.5,
+          "mh": 0.22,
+          "text": "Clayton Rd"
+        },
+        {
+          "id": "centre_rd",
+          "type": "street",
+          "x": 1032,
+          "y": 8,
+          "w": 1008,
+          "h": 144,
+          "mw": 1.5,
+          "mh": 0.22,
+          "text": "Centre Rd"
+        },
+        {
+          "id": "wellington_rd",
+          "type": "street",
+          "x": 8,
+          "y": 168,
+          "w": 1008,
+          "h": 144,
+          "mw": 1.5,
+          "mh": 0.22,
+          "text": "Wellington Rd"
+        },
+        {
+          "id": "princes_hwy",
+          "type": "street",
+          "x": 1032,
+          "y": 168,
+          "w": 1008,
+          "h": 144,
+          "mw": 1.5,
+          "mh": 0.22,
+          "text": "Princes Hwy"
+        },
+        {
+          "id": "springvale_rd",
+          "type": "street",
+          "x": 8,
+          "y": 328,
+          "w": 1008,
+          "h": 144,
+          "mw": 1.5,
+          "mh": 0.22,
+          "text": "Springvale Rd"
+        },
+        {
+          "id": "police_rd",
+          "type": "street",
+          "x": 1032,
+          "y": 328,
+          "w": 1008,
+          "h": 144,
+          "mw": 1.5,
+          "mh": 0.22,
+          "text": "Police Rd"
+        },
+        {
+          "id": "north_rd",
+          "type": "street",
+          "x": 8,
+          "y": 488,
+          "w": 1008,
+          "h": 144,
+          "mw": 1.5,
+          "mh": 0.22,
+          "text": "North Rd"
+        },
+        {
+          "id": "wanda_st",
+          "type": "street",
+          "x": 1032,
+          "y": 488,
+          "w": 1008,
+          "h": 144,
+          "mw": 1.5,
+          "mh": 0.22,
+          "text": "Wanda St"
+        },
+        {
+          "id": "speed40",
+          "type": "speed",
+          "x": 8,
+          "y": 648,
+          "w": 304,
+          "h": 400,
+          "mw": 0.6,
+          "mh": 0.8,
+          "text": "40"
+        },
+        {
+          "id": "speed50",
+          "type": "speed",
+          "x": 328,
+          "y": 648,
+          "w": 304,
+          "h": 400,
+          "mw": 0.6,
+          "mh": 0.8,
+          "text": "50"
+        },
+        {
+          "id": "speed60",
+          "type": "speed",
+          "x": 648,
+          "y": 648,
+          "w": 304,
+          "h": 400,
+          "mw": 0.6,
+          "mh": 0.8,
+          "text": "60"
+        },
+        {
+          "id": "speed70",
+          "type": "speed",
+          "x": 968,
+          "y": 648,
+          "w": 304,
+          "h": 400,
+          "mw": 0.6,
+          "mh": 0.8,
+          "text": "70"
+        },
+        {
+          "id": "school40",
+          "type": "school",
+          "x": 1288,
+          "y": 648,
+          "w": 368,
+          "h": 512,
+          "mw": 0.75,
+          "mh": 1.05
+        },
+        {
+          "id": "bus",
+          "type": "bus",
+          "x": 1672,
+          "y": 648,
+          "w": 368,
+          "h": 512,
+          "mw": 0.48,
+          "mh": 0.68
+        },
+        {
+          "id": "stop",
+          "type": "stop",
+          "x": 8,
+          "y": 1064,
+          "w": 368,
+          "h": 368,
+          "mw": 0.75,
+          "mh": 0.75
+        },
+        {
+          "id": "give_way",
+          "type": "give_way",
+          "x": 392,
+          "y": 1064,
+          "w": 400,
+          "h": 368,
+          "mw": 0.9,
+          "mh": 0.82
+        },
+        {
+          "id": "turn_left",
+          "type": "turn",
+          "x": 808,
+          "y": 1176,
+          "w": 368,
+          "h": 368,
+          "mw": 0.85,
+          "mh": 0.85
+        },
+        {
+          "id": "turn_right",
+          "type": "turn",
+          "x": 1192,
+          "y": 1176,
+          "w": 368,
+          "h": 368,
+          "mw": 0.85,
+          "mh": 0.85
+        },
+        {
+          "id": "sale",
+          "type": "property",
+          "x": 1576,
+          "y": 1176,
+          "w": 464,
+          "h": 264,
+          "mw": 1.6,
+          "mh": 0.92,
+          "text": "FOR SALE"
+        },
+        {
+          "id": "lease",
+          "type": "property",
+          "x": 1576,
+          "y": 1456,
+          "w": 464,
+          "h": 264,
+          "mw": 1.6,
+          "mh": 0.92,
+          "text": "FOR LEASE"
+        },
+        {
+          "id": "parking2P",
+          "type": "parking",
+          "x": 8,
+          "y": 1448,
+          "w": 272,
+          "h": 400,
+          "mw": 0.38,
+          "mh": 0.55
+        },
+        {
+          "id": "parking1P",
+          "type": "parking",
+          "x": 296,
+          "y": 1448,
+          "w": 272,
+          "h": 400,
+          "mw": 0.38,
+          "mh": 0.55
+        },
+        {
+          "id": "pit",
+          "type": "race",
+          "x": 584,
+          "y": 1560,
+          "w": 480,
+          "h": 232,
+          "mw": 2.1,
+          "mh": 1.03,
+          "text": "PIT LANE"
+        },
+        {
+          "id": "paddock",
+          "type": "race",
+          "x": 1080,
+          "y": 1560,
+          "w": 480,
+          "h": 232,
+          "mw": 2.1,
+          "mh": 1.03,
+          "text": "PADDOCK"
+        },
+        {
+          "id": "exit",
+          "type": "race",
+          "x": 584,
+          "y": 1808,
+          "w": 480,
+          "h": 232,
+          "mw": 2.1,
+          "mh": 1.03,
+          "text": "EXIT"
+        },
+        {
+          "id": "entry",
+          "type": "race",
+          "x": 1080,
+          "y": 1808,
+          "w": 480,
+          "h": 232,
+          "mw": 2.1,
+          "mh": 1.03,
+          "text": "RACE ENTRY"
+        },
+        {
+          "id": "brake100",
+          "type": "race",
+          "x": 1576,
+          "y": 1736,
+          "w": 464,
+          "h": 304,
+          "mw": 1.5,
+          "mh": 1
+        },
+        {
+          "id": "chevron",
+          "type": "race",
+          "x": 8,
+          "y": 1864,
+          "w": 560,
+          "h": 176,
+          "mw": 2.4,
+          "mh": 0.76
+        }
+      ]
+    }
+  }
+}
