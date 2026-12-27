@@ -992,29 +992,20 @@
  {
   "part": "film",
   "title": "《夺冠之夜》· 实拍镜头（Pexels）",
-  "author": "Altaf Shah / WeStarMoney Rec / Eno Eltora / Kmeel.com Videos / Kelly / Big Bag Films / Anastasia Shuraeva / TR Studio / Cristian Geza / Sourabh Narwade",
+  "author": "Altaf Shah / WeStarMoney Rec / 정규송 Nui MALAMA / Arjun Majhi",
   "license": "Pexels License (https://www.pexels.com/license/)",
   "url": "https://www.pexels.com/video/fireworks-are-seen-in-the-sky-at-sunset-19735535/",
-  "modified": "各取 1–4 秒，裁切、调色，部分慢放，不带原声。",
-  "note": "片段编号：19735535、27790932、29100310、3320968、12964723、2249402、8515272、9607153、31795069、26744501、36499729"
+  "modified": "各取 1–4 秒，裁切、调色，部分慢放，不带原声。其中几朵烟花放进了本游戏夜景的天空。",
+  "note": "片段编号：19735535、27790932、29373979、17735952"
  },
  {
   "part": "film",
   "title": "《夺冠之夜》· 实拍镜头（Mixkit）",
   "author": "Mixkit",
   "license": "Mixkit Stock Video Free License (https://mixkit.co/license/)",
-  "url": "https://mixkit.co/free-stock-video/people-seeing-fireworks-in-the-beach-4155/",
-  "modified": "各取 1–4 秒，裁切、调色，部分慢放，不带原声。",
-  "note": "片段编号：4155、4151、7406"
- },
- {
-  "part": "film",
-  "title": "《夺冠之夜》· 悉尼海港大桥跨年烟花（实拍）",
-  "author": "Long Vũ",
-  "license": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)",
-  "url": "https://commons.wikimedia.org/wiki/File:2018-2019_New_Year_Fireworks_in_Sydney_Australia_from_Milsons_Point.webm",
-  "credit": "“2018-2019 New Year Fireworks in Sydney Australia from Milsons Point” by Long Vũ, CC BY 3.0, via Wikimedia Commons; cropped, colour-graded, shortened, no sound",
-  "modified": "取 3 段，裁切、调色、压暗，不带原声。"
+  "url": "https://mixkit.co/free-stock-video/fireworks-in-the-sky-4151/",
+  "modified": "各取 1–4 秒，裁切、调色，部分慢放，不带原声。其中几朵烟花放进了本游戏夜景的天空。",
+  "note": "片段编号：4151、7406"
  },
  {
   "part": "film",
@@ -1665,6 +1656,102 @@
   "modified": "开场里只通过 emit('music','intro') 播放"
  },
  {
+  "part": "land/e",
+  "title": "OpenStreetMap，惠灵顿路乡间段 land/e（Overpass API，2026-12-27）",
+  "author": "© OpenStreetMap contributors",
+  "url": "https://www.openstreetmap.org/copyright",
+  "license": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+  "modified": "选线、弧线还原、倒圆和 5 米重采样；路口、路牌、附近道路、窄轨铁路、溪流、湖和水库、水塘、堆石坝、建筑、土地利用、围栏、树行、电线的投影、简化和量化。衍生地图数据库按 ODbL 1.0 提供。"
+ },
+ {
+  "part": "land/e",
+  "title": "Vicmap Elevation DEM 10m，惠灵顿路乡间段 land/e（2026-12-27）",
+  "author": "© State of Victoria (Department of Transport and Planning)",
+  "url": "https://discover.data.vic.gov.au/dataset/vicmap-elevation-dem-10m",
+  "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "modified": "路面纵断面和 5 / 30 / 110 米地形网格：中值去尖、涵洞补平、平滑、切方填方、水塘压低、插值和量化。"
+ },
+ {
+  "part": "land/e",
+  "title": "Vicmap Vegetation Tree Urban，惠灵顿路乡间段 land/e（2026-12-27）",
+  "author": "© State of Victoria (Department of Transport and Planning)",
+  "url": "https://discover.data.vic.gov.au/dataset/vicmap-vegetation-tree-urban-rest-api",
+  "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "modified": "LiDAR 单木位置、树高、冠半径：生成树高栅格和路边 60 米内单木表；去重、筛选、量化。"
+ },
+ {
+  "part": "land/e",
+  "title": "Vicmap Vegetation Tree Extent，惠灵顿路乡间段 land/e（2026-12-27）",
+  "author": "© State of Victoria (Department of Transport and Planning)",
+  "url": "https://discover.data.vic.gov.au/dataset/vicmap-as-a-service-vaas",
+  "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "modified": "树冠范围切片按 10 米格子算覆盖率，和 OSM 土地利用合成地面覆盖；林子种类是推断。"
+ },
+ {
+  "part": "land/e",
+  "title": "Vicmap Property — Vicmap_Parcel，惠灵顿路乡间段 land/e（2026-12-27）",
+  "author": "© State of Victoria (Department of Transport and Planning)",
+  "url": "https://discover.data.vic.gov.au/dataset/vicmap-property-rest-api",
+  "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "modified": "只用地块边界几何（不取属性），量出路两边路权边界，用来放路边围栏线；围栏样式是推算。"
+ },
+ {
+  "part": "land/e",
+  "title": "Microsoft Global ML Building Footprints，惠灵顿路乡间段 land/e（2026-02-03）",
+  "author": "Microsoft",
+  "url": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+  "license": "CDLA Permissive 2.0 https://cdla.dev/permissive-2-0/",
+  "modified": "只补 OSM 没画的房子和房子高度；筛除和道路冲突的轮廓，简化和量化。"
+ },
+ {
+  "part": "land/m",
+  "title": "OpenStreetMap，丹德农山 land/m（Overpass API，2026-12-27）",
+  "author": "© OpenStreetMap contributors",
+  "url": "https://www.openstreetmap.org/copyright",
+  "license": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+  "modified": "选线（Observatory Rd、Ridge Rd、Mount Dandenong Tourist Road、Montrose Road）、倒圆和 5 米重采样，路口、路牌、道路、溪流、水塘、建筑、土地利用、公园边界的简化和量化。衍生地图数据库按 ODbL 1.0 提供。"
+ },
+ {
+  "part": "land/m",
+  "title": "Vicmap Elevation 10m DEM，丹德农山 land/m（Vicmap as a Service，2026-12-27）",
+  "author": "© State of Victoria (Department of Transport and Planning)",
+  "url": "https://discover.data.vic.gov.au/dataset/vicmap-as-a-service-vaas",
+  "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "modified": "路面纵断面和 5 / 25 / 120 米地形网格：中值去尖、平滑、接坡、插值和量化。"
+ },
+ {
+  "part": "land/m",
+  "title": "Vicmap Vegetation Tree Urban，丹德农山 land/m（2026-12-27）",
+  "author": "© State of Victoria (Department of Transport and Planning)",
+  "url": "https://discover.data.vic.gov.au/dataset/vicmap-vegetation-tree-urban-rest-api",
+  "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "modified": "LiDAR 单木位置、树高、冠半径：生成树高栅格和路边 60 米内单木表；去重、筛选、量化。"
+ },
+ {
+  "part": "land/m",
+  "title": "Vicmap Vegetation Tree Extent，丹德农山 land/m（2026-12-27）",
+  "author": "© State of Victoria (Department of Transport and Planning)",
+  "url": "https://discover.data.vic.gov.au/dataset/vicmap-as-a-service-vaas",
+  "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "modified": "树冠范围切片按 10 米格子算覆盖率，和 OSM 土地利用合成地面覆盖；林子种类是推断。"
+ },
+ {
+  "part": "land/o",
+  "title": "OpenStreetMap，大洋路 land/o（Overpass API，2026-12-27）",
+  "author": "© OpenStreetMap contributors",
+  "url": "https://www.openstreetmap.org/copyright",
+  "license": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+  "modified": "选线、倒圆、等距采样；附近道路、建筑、河流、海岸线、沙滩、礁石、悬崖、桥、停车带和观景点的投影、简化和量化。衍生地图数据库按 ODbL 1.0 提供。"
+ },
+ {
+  "part": "land/o",
+  "title": "Vicmap Elevation DEM 10m，大洋路 land/o（2026-12-27）",
+  "author": "© State of Victoria (Department of Transport and Planning)",
+  "url": "https://discover.data.vic.gov.au/dataset/vicmap-elevation-dem-10m",
+  "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "modified": "插值到 5 / 25 / 100 米网格并量化；海底缓坡、沙滩、海蚀平台、切方填方按规则改过（推算）。"
+ },
+ {
   "part": "livery",
   "title": "拉花图案 20 种（金色闪电、斜切色块、火焰、6 号赛车、双条纹、鲨鱼嘴、箭羽、星空、拉力弧线、碳纤维、龙鳞、速度线、极光、碎片迷彩、复古圆环、格子旗、虎纹、蜂巢、撕裂纹、极简细线）和自编赞助商小标",
   "author": "本项目自己用代码画（src/livery.js、src/carmat.js），没有用外部素材",
@@ -2293,6 +2380,22 @@
   "modified": "脚本 .work/me/se/caustic.py，512×512 灰度、四边无缝"
  },
  {
+  "part": "surprise",
+  "title": "惊喜单的东西：直升机、两架彩烟喷气机、热气球、充气拱门、6 号大旗、橡胶锥、金色闪电、大珍珠、水洼、礼炮和彩纸",
+  "author": "Jayden 车队",
+  "url": "",
+  "license": "自制（程序生成的模型和贴图）",
+  "modified": "全部由代码现场生成（src/surprise-kit.js），没有用外面的模型"
+ },
+ {
+  "part": "surprise",
+  "title": "贴纸册 24 张贴纸（ui/stk）",
+  "author": "Jayden 车队",
+  "url": "",
+  "license": "自制（用游戏里已有的模型和画面渲染）；车和海洋动物模型的作者、许可见各自那一条",
+  "modified": "车、小蓝企鹅、绿海龟、鲸鲨等是把游戏里已有的模型拍成小图，加了白边；奖杯、奖牌自制；三张天气是比赛截图"
+ },
+ {
   "part": "tex",
   "title": "地面贴图：Asphalt Track",
   "author": "Dimitrios Savva / Poly Haven",
@@ -2743,6 +2846,190 @@
   "url": "",
   "license": "自制",
   "modified": "每个素材的文件、现实尺寸、朝向、用途"
+ },
+ {
+  "part": "wild/rocks/reef_whale1",
+  "title": "Poly Haven：Namaqualand Boulder 05",
+  "author": "Jenelle van Heerden、Dario Barresi（Poly Haven）",
+  "url": "https://polyhaven.com/a/namaqualand_boulder_05",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描模型减面成三档，法线、AO、颜色重新烘进共用图集，颜色按当地照片调过。节点 reef_whale1_0/1/2"
+ },
+ {
+  "part": "wild/rocks/reef_whale2",
+  "title": "Poly Haven：Namaqualand Boulder 06",
+  "author": "Greg Zaal、Jenelle van Heerden（Poly Haven）",
+  "url": "https://polyhaven.com/a/namaqualand_boulder_06",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描模型减面成三档，法线、AO、颜色重新烘进共用图集，颜色按当地照片调过。节点 reef_whale2_0/1/2"
+ },
+ {
+  "part": "wild/rocks/reef_slab1",
+  "title": "Poly Haven：Rock 09",
+  "author": "Jenelle van Heerden（Poly Haven）",
+  "url": "https://polyhaven.com/a/rock_09",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描模型减面成三档，法线、AO、颜色重新烘进共用图集，颜色按当地照片调过。节点 reef_slab1_0/1/2"
+ },
+ {
+  "part": "wild/rocks/reef_slab2",
+  "title": "Poly Haven：Rock 07",
+  "author": "Jenelle van Heerden（Poly Haven）",
+  "url": "https://polyhaven.com/a/rock_07",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描模型减面成三档，法线、AO、颜色重新烘进共用图集，颜色按当地照片调过。节点 reef_slab2_0/1/2"
+ },
+ {
+  "part": "wild/rocks/reef_shelf1",
+  "title": "Poly Haven：Rock Face 02",
+  "author": "Dario Barresi、Rico Cilliers（Poly Haven）",
+  "url": "https://polyhaven.com/a/rock_face_02",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描模型减面成三档，法线、AO、颜色重新烘进共用图集，颜色按当地照片调过，躺平当岩架用。节点 reef_shelf1_0/1/2"
+ },
+ {
+  "part": "wild/rocks/reef_shelf2",
+  "title": "Poly Haven：Rock Face 01",
+  "author": "Dario Barresi（Poly Haven）",
+  "url": "https://polyhaven.com/a/rock_face_01",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描模型减面成三档，法线、AO、颜色重新烘进共用图集，颜色按当地照片调过，躺平当岩架用。节点 reef_shelf2_0/1/2"
+ },
+ {
+  "part": "wild/rocks/reef_ribs",
+  "title": "Poly Haven：Mountainside",
+  "author": "Dario Barresi、Rico Cilliers（Poly Haven）",
+  "url": "https://polyhaven.com/a/mountainside",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描模型减面成三档，法线、AO、颜色重新烘进共用图集，颜色按当地照片调过，躺平当岩架用。节点 reef_ribs_0/1/2"
+ },
+ {
+  "part": "wild/rocks/reef_crag",
+  "title": "Poly Haven：Boulder 01",
+  "author": "Rico Cilliers（Poly Haven）",
+  "url": "https://polyhaven.com/a/boulder_01",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描模型减面成三档，法线、AO、颜色重新烘进共用图集，颜色按当地照片调过。节点 reef_crag_0/1/2"
+ },
+ {
+  "part": "wild/rocks/rubble",
+  "title": "Poly Haven：Namaqualand Boulder 02",
+  "author": "Greg Zaal、Rico Cilliers（Poly Haven）",
+  "url": "https://polyhaven.com/a/namaqualand_boulder_02",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描模型减面成三档，法线、AO、颜色重新烘进共用图集，颜色按当地照片调过。节点 rubble_0/1/2"
+ },
+ {
+  "part": "wild/rocks/cliff_block",
+  "title": "Poly Haven：Namaqualand Cliff 02",
+  "author": "Dario Barresi、Rico Cilliers（Poly Haven）",
+  "url": "https://polyhaven.com/a/namaqualand_cliff_02",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描模型减面成三档，法线、AO、颜色重新烘进共用图集，颜色按当地照片调过。节点 cliff_block_0/1/2"
+ },
+ {
+  "part": "wild/rocks/moss_rock1",
+  "title": "Poly Haven：Rock Moss Set 01",
+  "author": "Kless Gyzen（Poly Haven）",
+  "url": "https://polyhaven.com/a/rock_moss_set_01",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描模型减面成三档，法线、AO、颜色重新烘进共用图集，颜色按当地照片调过。节点 moss_rock1_0/1/2"
+ },
+ {
+  "part": "wild/rocks/moss_rock2",
+  "title": "Poly Haven：Rock Moss Set 02",
+  "author": "Kless Gyzen（Poly Haven）",
+  "url": "https://polyhaven.com/a/rock_moss_set_02",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描模型减面成三档，法线、AO、颜色重新烘进共用图集，颜色按当地照片调过。节点 moss_rock2_0/1/2"
+ },
+ {
+  "part": "wild/scrub/searsia_lucida",
+  "title": "Poly Haven：Searsia Lucida",
+  "author": "James Ray Cock、Jenelle van Heerden（Poly Haven）",
+  "url": "https://polyhaven.com/a/searsia_lucida",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描植物拼成丛，拍成枝叶小图和 8 方向立牌，叶色按当地照片调过，再搭成卡片模型。用在：海岸须石南丛、贴地矮丛、成片灌丛"
+ },
+ {
+  "part": "wild/scrub/searsia_burchellii",
+  "title": "Poly Haven：Searsia Burchellii",
+  "author": "James Ray Cock、Jenelle van Heerden（Poly Haven）",
+  "url": "https://polyhaven.com/a/searsia_burchellii",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描植物拼成丛，拍成枝叶小图和 8 方向立牌，叶色按当地照片调过，再搭成卡片模型。用在：海岸茶树丛、成片灌丛"
+ },
+ {
+  "part": "wild/scrub/othonna_cerarioides",
+  "title": "Poly Haven：Othonna Cerarioides",
+  "author": "James Ray Cock、Jenelle van Heerden（Poly Haven）",
+  "url": "https://polyhaven.com/a/othonna_cerarioides",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描植物拼成丛，拍成枝叶小图和 8 方向立牌，叶色按当地照片调过，再搭成卡片模型。用在：海岸雏菊木、成片灌丛"
+ },
+ {
+  "part": "wild/scrub/shrub_02",
+  "title": "Poly Haven：Shrub 02",
+  "author": "Rico Cilliers（Poly Haven）",
+  "url": "https://polyhaven.com/a/shrub_02",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描植物拼成丛，拍成枝叶小图和 8 方向立牌，叶色按当地照片调过，再搭成卡片模型。用在：海岸金合欢、成片灌丛"
+ },
+ {
+  "part": "wild/scrub/wild_rooibos_bush",
+  "title": "Poly Haven：Wild Rooibos Bush",
+  "author": "James Ray Cock、Jenelle van Heerden（Poly Haven）",
+  "url": "https://polyhaven.com/a/wild_rooibos_bush",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描植物拼成丛，拍成枝叶小图和 8 方向立牌，叶色按当地照片调过，再搭成卡片模型。用在：半枯的矮丛、贴地矮丛、成片灌丛"
+ },
+ {
+  "part": "wild/scrub/shrub_04",
+  "title": "Poly Haven：Shrub 04",
+  "author": "Rico Cilliers（Poly Haven）",
+  "url": "https://polyhaven.com/a/shrub_04",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描植物拼成丛，拍成枝叶小图和 8 方向立牌，叶色按当地照片调过，再搭成卡片模型。用在：桉树幼树丛"
+ },
+ {
+  "part": "wild/scrub/fern_02",
+  "title": "Poly Haven：Fern 02（灌丛）",
+  "author": "Rob Tuytel、Rico Cilliers（Poly Haven）",
+  "url": "https://polyhaven.com/a/fern_02",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描植物拼成丛，拍成枝叶小图和 8 方向立牌，叶色按当地照片调过，再搭成卡片模型。用在：蕨丛"
+ },
+ {
+  "part": "wild/scrub/grass_medium_02",
+  "title": "Poly Haven：Grass Medium 02",
+  "author": "Rico Cilliers（Poly Haven）",
+  "url": "https://polyhaven.com/a/grass_medium_02",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "1K 扫描植物拼成丛，拍成枝叶小图和 8 方向立牌，叶色按当地照片调过，再搭成卡片模型。用在：贴地矮丛里的草、成片灌丛"
+ },
+ {
+  "part": "wild/rocks/index、wild/scrub/index",
+  "title": "礁石和灌丛清单（自制）",
+  "author": "本项目（脚本）",
+  "url": "",
+  "license": "自制",
+  "modified": "每块石头、每种灌丛的文件、节点名、三档、现实尺寸、用途、建议密度"
+ },
+ {
+  "part": "wild-gum",
+  "title": "野外图的树、灌木、树蕨和蕨叶图集（山灰桉 3 棵、信使桉、窄叶桉、黑木相思、歪脖子海岸桉 2 棵、木麻黄、海岸茶树、林下灌木、软树蕨、蕨丛、蕨叶 4 片；public/wild/gum/gum.webp、gum_a.webp、gum.json）",
+  "author": "团队素材组（AI 生成）",
+  "url": "wild/gum/gum.json",
+  "license": "团队自制，AI 生成（自家）",
+  "modified": "按文字描述生成，没有用任何真实照片当底图；脚本抠图、去溢色、量枝条骨架和叶团位置、固有色按树种校准（.work/gum/gpack.py）"
+ },
+ {
+  "part": "wild-gum",
+  "title": "山灰桉树皮（光滑皮、纤维皮、两种皮的交界）、粗灰皮和叶子图（public/wild/gum/gum_bark.webp）",
+  "author": "团队素材组（树皮：AI 生成；叶子图：脚本画的，取自 cityart/nature/bark3.webp）",
+  "url": "wild/gum/gum_bark.webp",
+  "license": "团队自制，AI 生成（自家）",
+  "modified": "树皮做成能接上的平铺图；叶子图是一片片叶子的高低图，近处用来镂空叶团"
  },
  {
   "part": "wx",
