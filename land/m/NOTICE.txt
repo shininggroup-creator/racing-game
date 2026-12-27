@@ -1,0 +1,25 @@
+OpenStreetMap (Overpass API, snapshot 2026-12-27)
+© OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/
+https://overpass-api.de/ — 选线（Observatory Rd、Ridge Rd、Mount Dandenong Tourist Road、Montrose Road）、倒圆和 5 米重采样，路口、限速、让行/停车/信号灯、公交站、观景点、停车场，附近道路、溪流、水塘、建筑轮廓、土地利用和国家公园边界；简化和量化。衍生地图数据库按 ODbL 1.0 提供。只保留公共路名和公共地标名，住宅不写名字和门牌。
+
+Vicmap Elevation 10m DEM (Vicmap as a Service, Vicmap_10m_DEM ImageServer, accessed 2026-12-27)
+© State of Victoria (Department of Transport and Planning)
+https://discover.data.vic.gov.au/dataset/vicmap-as-a-service-vaas
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+路面纵断面（中值去尖、高斯平滑、坡度变化限制）、路边 5 米精细地形（路面两侧按 1:1.2 接回山坡）、25 米中景和 120 米远景地形；插值和量化。
+
+Vicmap Vegetation Tree Urban (Vicmap as a Service, accessed 2026-12-27)
+© State of Victoria (Department of Transport and Planning)
+https://discover.data.vic.gov.au/dataset/vicmap-vegetation-tree-urban-rest-api
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+LiDAR 单木位置、树高、冠半径：生成冠层高度栅格和路边 60 米内单木表；去重、筛掉压在路面上的、量化。
+
+Vicmap Vegetation Tree Extent (Vicmap as a Service, accessed 2026-12-27)
+© State of Victoria (Department of Transport and Planning)
+https://discover.data.vic.gov.au/dataset/vicmap-as-a-service-vaas
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+树冠范围切片：按 10 米格子算覆盖率，和 OSM 土地利用合成地面覆盖。桉树林 / 蕨类湿林的区分是按地形（沟谷、溪边）推断，不是测量结果。
+
+推算内容（不是测量数据）：护栏位置按路外侧地形落差推算；没有单木数据的林地树高按类别估计（桉树林 32 米、湿林 38 米、灌木 3 米、零散树 14 米）。

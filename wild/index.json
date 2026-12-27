@@ -1,0 +1,752 @@
+{
+ "_说明": "野外图（m 丹德农山森林下山、o 大洋路海边悬崖）的画面和声音素材。单位：米；y 朝上；贴图 webp（游戏上传时会转 ASTC，见 src/astc.js）。署名见 credits/wild.json。每条：file 文件（相对 public/wild/）、m 现实尺寸、facing 朝向、use 用途、map 哪张图用。",
+ "tex": {
+  "litter": {
+   "file": [
+    "tex/litter_c.webp",
+    "tex/litter_n.webp",
+    "tex/litter_r.webp"
+   ],
+   "m": [
+    2.0,
+    2.0
+   ],
+   "facing": "平铺在地面或崖面上；法线 OpenGL（绿 = 贴图 v 往上）",
+   "channels": "_c 颜色 sRGB；_n 法线；_r：R=AO G=粗糙度 B=高度（0..1，相对）",
+   "avg_srgb": [
+    101,
+    81,
+    66
+   ],
+   "use": "林下落叶土",
+   "map": "m",
+   "bytes": 477684
+  },
+  "mudbank": {
+   "file": [
+    "tex/mudbank_c.webp",
+    "tex/mudbank_n.webp",
+    "tex/mudbank_r.webp"
+   ],
+   "m": [
+    2.0,
+    2.0
+   ],
+   "facing": "平铺在地面或崖面上；法线 OpenGL（绿 = 贴图 v 往上）",
+   "channels": "_c 颜色 sRGB；_n 法线；_r：R=AO G=粗糙度 B=高度（0..1，相对）",
+   "avg_srgb": [
+    108,
+    77,
+    42
+   ],
+   "use": "湿泥土坎",
+   "map": "m",
+   "bytes": 317804
+  },
+  "mossrock": {
+   "file": [
+    "tex/mossrock_c.webp",
+    "tex/mossrock_n.webp",
+    "tex/mossrock_r.webp"
+   ],
+   "m": [
+    2.0,
+    2.0
+   ],
+   "facing": "平铺在地面或崖面上；法线 OpenGL（绿 = 贴图 v 往上）",
+   "channels": "_c 颜色 sRGB；_n 法线；_r：R=AO G=粗糙度 B=高度（0..1，相对）",
+   "avg_srgb": [
+    88,
+    77,
+    53
+   ],
+   "use": "苔藓石",
+   "map": "m",
+   "bytes": 313560
+  },
+  "sandstone": {
+   "file": [
+    "tex/sandstone_c.webp",
+    "tex/sandstone_n.webp",
+    "tex/sandstone_r.webp"
+   ],
+   "m": [
+    1.83,
+    1.83
+   ],
+   "facing": "平铺在地面或崖面上；法线 OpenGL（绿 = 贴图 v 往上）",
+   "channels": "_c 颜色 sRGB；_n 法线；_r：R=AO G=粗糙度 B=高度（0..1，相对）",
+   "avg_srgb": [
+    123,
+    82,
+    49
+   ],
+   "use": "砂岩崖壁",
+   "map": "o",
+   "bytes": 347416
+  },
+  "gravel": {
+   "file": [
+    "tex/gravel_c.webp",
+    "tex/gravel_n.webp",
+    "tex/gravel_r.webp"
+   ],
+   "m": [
+    3.0,
+    3.0
+   ],
+   "facing": "平铺在地面或崖面上；法线 OpenGL（绿 = 贴图 v 往上）",
+   "channels": "_c 颜色 sRGB；_n 法线；_r：R=AO G=粗糙度 B=高度（0..1，相对）",
+   "avg_srgb": [
+    114,
+    107,
+    91
+   ],
+   "use": "碎石路肩",
+   "map": "m o",
+   "bytes": 539446
+  },
+  "sandwet": {
+   "file": [
+    "tex/sandwet_c.webp",
+    "tex/sandwet_n.webp",
+    "tex/sandwet_r.webp"
+   ],
+   "m": [
+    2.0,
+    2.0
+   ],
+   "facing": "平铺在地面或崖面上；法线 OpenGL（绿 = 贴图 v 往上）",
+   "channels": "_c 颜色 sRGB；_n 法线；_r：R=AO G=粗糙度 B=高度（0..1，相对）",
+   "avg_srgb": [
+    108,
+    96,
+    76
+   ],
+   "use": "海滩湿沙",
+   "map": "o",
+   "bytes": 243270
+  },
+  "sanddry": {
+   "file": [
+    "tex/sanddry_c.webp",
+    "tex/sanddry_n.webp",
+    "tex/sanddry_r.webp"
+   ],
+   "m": [
+    1.8,
+    1.8
+   ],
+   "facing": "平铺在地面或崖面上；法线 OpenGL（绿 = 贴图 v 往上）",
+   "channels": "_c 颜色 sRGB；_n 法线；_r：R=AO G=粗糙度 B=高度（0..1，相对）",
+   "avg_srgb": [
+    147,
+    128,
+    99
+   ],
+   "use": "海滩干沙",
+   "map": "o",
+   "bytes": 304882
+  },
+  "reef": {
+   "file": [
+    "tex/reef_c.webp",
+    "tex/reef_n.webp",
+    "tex/reef_r.webp"
+   ],
+   "m": [
+    2.0,
+    2.0
+   ],
+   "facing": "平铺在地面或崖面上；法线 OpenGL（绿 = 贴图 v 往上）",
+   "channels": "_c 颜色 sRGB；_n 法线；_r：R=AO G=粗糙度 B=高度（0..1，相对）",
+   "avg_srgb": [
+    84,
+    71,
+    56
+   ],
+   "use": "礁石",
+   "map": "o",
+   "bytes": 324240
+  },
+  "coastgrass": {
+   "file": [
+    "tex/coastgrass_c.webp",
+    "tex/coastgrass_n.webp",
+    "tex/coastgrass_r.webp"
+   ],
+   "m": [
+    2.51,
+    2.51
+   ],
+   "facing": "平铺在地面或崖面上；法线 OpenGL（绿 = 贴图 v 往上）",
+   "channels": "_c 颜色 sRGB；_n 法线；_r：R=AO G=粗糙度 B=高度（0..1，相对）",
+   "avg_srgb": [
+    109,
+    96,
+    61
+   ],
+   "use": "海边草坡",
+   "map": "o",
+   "bytes": 365076
+  },
+  "asphalt": {
+   "file": [
+    "tex/asphalt_c.webp",
+    "tex/asphalt_n.webp",
+    "tex/asphalt_r.webp"
+   ],
+   "m": [
+    2.5,
+    2.5
+   ],
+   "facing": "平铺在地面或崖面上；法线 OpenGL（绿 = 贴图 v 往上）",
+   "channels": "_c 颜色 sRGB；_n 法线；_r：R=AO G=粗糙度 B=高度（0..1，相对）",
+   "avg_srgb": [
+    49,
+    49,
+    46
+   ],
+   "use": "旧沥青",
+   "map": "m o",
+   "bytes": 339922,
+   "note": "一格 2.5 米是估的（ambientCG 没给实物尺寸），按裂缝和补丁大小定"
+  },
+  "drygrass": {
+   "file": [
+    "tex/drygrass_c.webp",
+    "tex/drygrass_n.webp",
+    "tex/drygrass_r.webp"
+   ],
+   "m": [
+    2.0,
+    2.0
+   ],
+   "facing": "平铺在地面或崖面上；法线 OpenGL（绿 = 贴图 v 往上）",
+   "channels": "_c 颜色 sRGB；_n 法线；_r：R=AO G=粗糙度 B=高度（0..1，相对）",
+   "avg_srgb": [
+    172,
+    147,
+    121
+   ],
+   "use": "干草地",
+   "map": "o m",
+   "bytes": 483754
+  }
+ },
+ "plants": {
+  "gum1": {
+   "file": "plants/plants.gltf",
+   "node": "gum1",
+   "tris": 4086,
+   "m": [
+    24.82,
+    67.23,
+    23.11
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "山灰桉，62 米，直立，树冠在上三成",
+   "map": "m",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "gum2": {
+   "file": "plants/plants.gltf",
+   "node": "gum2",
+   "tris": 3876,
+   "m": [
+    20.9,
+    59.47,
+    20.17
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "山灰桉，55 米，有几根枯枝",
+   "map": "m",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "gum3": {
+   "file": "plants/plants.gltf",
+   "node": "gum3",
+   "tris": 3360,
+   "m": [
+    15.27,
+    41.99,
+    15.46
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "年轻山灰桉，40 米，细",
+   "map": "m",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "gum4": {
+   "file": "plants/plants.gltf",
+   "node": "gum4",
+   "tris": 3496,
+   "m": [
+    21.81,
+    53.63,
+    17.02
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "山灰桉，50 米，微斜",
+   "map": "m",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "gum5": {
+   "file": "plants/plants.gltf",
+   "node": "gum5",
+   "tris": 1896,
+   "m": [
+    9.74,
+    39.83,
+    12.48
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "老山灰桉，顶被风折断（39 米），半边枯枝",
+   "map": "m",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "treefern1": {
+   "file": "plants/plants.gltf",
+   "node": "treefern1",
+   "tris": 948,
+   "m": [
+    5.2,
+    4.12,
+    5.03
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "软树蕨，干 2.6 米",
+   "map": "m",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "treefern2": {
+   "file": "plants/plants.gltf",
+   "node": "treefern2",
+   "tris": 948,
+   "m": [
+    5.1,
+    5.25,
+    4.94
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "软树蕨，干 3.6 米",
+   "map": "m",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "treefern3": {
+   "file": "plants/plants.gltf",
+   "node": "treefern3",
+   "tris": 868,
+   "m": [
+    5.15,
+    3.62,
+    4.89
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "软树蕨，干 1.6 米（矮）",
+   "map": "m",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "fern1": {
+   "file": "plants/plants.gltf",
+   "node": "fern1",
+   "tris": 784,
+   "m": [
+    1.77,
+    0.92,
+    1.96
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "林下蕨丛（扫描）",
+   "map": "m",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "fern2": {
+   "file": "plants/plants.gltf",
+   "node": "fern2",
+   "tris": 2384,
+   "m": [
+    1.88,
+    0.81,
+    1.7
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "林下蕨丛（扫描）",
+   "map": "m",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "fern3": {
+   "file": "plants/plants.gltf",
+   "node": "fern3",
+   "tris": 2248,
+   "m": [
+    2.36,
+    0.94,
+    2.07
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "林下蕨丛（扫描）",
+   "map": "m",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "shrub_teatree": {
+   "file": "plants/plants.gltf",
+   "node": "shrub_teatree",
+   "tris": 820,
+   "m": [
+    5.8,
+    3,
+    4.17
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "海岸茶树，被海风吹斜",
+   "map": "o",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "shrub_beardheath": {
+   "file": "plants/plants.gltf",
+   "node": "shrub_beardheath",
+   "tris": 540,
+   "m": [
+    2.95,
+    1.67,
+    2.58
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "海岸须石南，圆丛",
+   "map": "o",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "shrub_banksia": {
+   "file": "plants/plants.gltf",
+   "node": "shrub_banksia",
+   "tris": 780,
+   "m": [
+    5.46,
+    4.5,
+    4.71
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "海岸佛塔树（小树）",
+   "map": "o",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "shrub_cushion": {
+   "file": "plants/plants.gltf",
+   "node": "shrub_cushion",
+   "tris": 220,
+   "m": [
+    1.34,
+    0.65,
+    1.4
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "银白垫子丛，贴地",
+   "map": "o",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "grass_tussock": {
+   "file": "plants/plants.gltf",
+   "node": "grass_tussock",
+   "tris": 6,
+   "m": [
+    1.09,
+    0.85,
+    1.06
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "银绿禾草丛",
+   "map": "o",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "grass_drygrass": {
+   "file": "plants/plants.gltf",
+   "node": "grass_drygrass",
+   "tris": 6,
+   "m": [
+    0.89,
+    0.7,
+    0.84
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "夏天枯草，带穗",
+   "map": "o",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "grass_lomandra": {
+   "file": "plants/plants.gltf",
+   "node": "grass_lomandra",
+   "tris": 8,
+   "m": [
+    1.19,
+    0.95,
+    1.19
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "席草（宽叶丛）",
+   "map": "o",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "grass_seedgrass": {
+   "file": "plants/plants.gltf",
+   "node": "grass_seedgrass",
+   "tris": 6,
+   "m": [
+    0.99,
+    0.8,
+    0.94
+   ],
+   "facing": "原点在根部中心（地面），y 朝上；随便绕 y 轴转",
+   "use": "海边带穗的草",
+   "map": "o",
+   "vertex_color": "COLOR_0：r = 环境遮挡（1 = 不遮），g = 随风摆权重（根 0、梢 1）"
+  },
+  "_files": {
+   "gltf": "plants/plants.gltf",
+   "bin": "plants/plants.bin",
+   "bytes": 636601,
+   "compress": "EXT_meshopt_compression + KHR_mesh_quantization（three 的 GLTFLoader 要 setMeshoptDecoder）",
+   "textures": {
+    "foliage.webp": "叶片图集 2048×2048 RGBA（透明裁切，alphaTest 0.5）",
+    "bark_ash_c/_n.webp": "山灰桉白树皮，一格 1.82 米",
+    "bark_stock_c/_n.webp": "下半截粗皮和树蕨干",
+    "fern.webp": "扫描蕨丛的贴图"
+   }
+  }
+ },
+ "far": {
+  "gum": {
+   "file": "plants/far_gum.webp",
+   "cell_px": [
+    256,
+    512
+   ],
+   "views": 8,
+   "facing": "每行一种植物，每行 8 格 = 绕 y 轴每 45° 一张；第 0 格是从 +z 往 -z 看，第 1 格镜头绕 y 轴转 +45°（从 +x+z 之间看过来）；底边中点 = 树根",
+   "items": [
+    {
+     "node": "gum1",
+     "row": 0,
+     "m": [
+      33.95,
+      67.89
+     ]
+    },
+    {
+     "node": "gum2",
+     "row": 1,
+     "m": [
+      30.03,
+      60.05
+     ]
+    },
+    {
+     "node": "gum3",
+     "row": 2,
+     "m": [
+      21.2,
+      42.4
+     ]
+    },
+    {
+     "node": "gum4",
+     "row": 3,
+     "m": [
+      28.65,
+      57.3
+     ]
+    },
+    {
+     "node": "gum5",
+     "row": 4,
+     "m": [
+      20.11,
+      40.21
+     ]
+    }
+   ],
+   "use": "远处（建议 > 120 米）的立牌，平光固有色 × AO，游戏里再打光",
+   "bytes": 395116
+  }
+ },
+ "sky": {
+  "forest": {
+   "file": [
+    "sky/forest.hdr",
+    "sky/forest-hi.webp"
+   ],
+   "px": [
+    1024,
+    512
+   ],
+   "sunDir": [
+    0.4204,
+    0.8543,
+    0.3056
+   ],
+   "sun_elev_deg": null,
+   "facing": "等距柱状全景，u = atan2(z,x)/2π + 0.5，第 0 行是天顶；-hi.webp 是仰角 -3°..42° 的云细节倍数（解码同 src/wx.js 的 wxHi），4096×512",
+   "use": "森林：多云有光（丹德农山）",
+   "map": "m"
+  },
+  "coast": {
+   "file": [
+    "sky/coast.hdr",
+    "sky/coast-hi.webp"
+   ],
+   "px": [
+    1024,
+    512
+   ],
+   "sunDir": [
+    0.6384,
+    0.6156,
+    0.462
+   ],
+   "sun_elev_deg": null,
+   "facing": "等距柱状全景，u = atan2(z,x)/2π + 0.5，第 0 行是天顶；-hi.webp 是仰角 -3°..42° 的云细节倍数（解码同 src/wx.js 的 wxHi），4096×512",
+   "use": "海边：晴天有云（大洋路）",
+   "map": "o"
+  }
+ },
+ "sea": {
+  "water_n1": {
+   "file": "sea/water_n1.webp",
+   "m": [
+    4,
+    4
+   ],
+   "facing": "平铺在海面上，OpenGL 法线",
+   "use": "风吹的小碎波；和 n2 往不同方向滚动叠加"
+  },
+  "water_n2": {
+   "file": "sea/water_n2.webp",
+   "m": [
+    32,
+    32
+   ],
+   "facing": "同上",
+   "use": "大一点的浪"
+  },
+  "foam": {
+   "file": "sea/foam.webp",
+   "m": [
+    15,
+    15
+   ],
+   "facing": "平铺，灰度 = 泡沫多少（当透明度用）",
+   "use": "碎浪区、礁石边的白沫"
+  },
+  "shore": {
+   "file": "sea/shore.webp",
+   "frame_px": [
+    512,
+    192
+   ],
+   "m": [
+    60,
+    15
+   ],
+   "frames": 24,
+   "cols": 4,
+   "rows": 6,
+   "fps": 6,
+   "facing": "平铺在岸边（沿海岸线可以横向重复）；每帧上边是海、下边是沙滩；灰度 = 泡沫多少",
+   "use": "岸边白浪冲上沙滩的动画，按行从左到右播放、首尾相接",
+   "note": "米数是估的：无人机画面宽约 60 米（按浪间距估），没有比例尺"
+  },
+  "ref": {
+   "file": "sea/ref.jpg",
+   "use": "海面颜色和高光参考（无人机正上方拍的原帧）",
+   "colors": {
+    "deep_srgb": [
+     0.078,
+     0.298,
+     0.345
+    ],
+    "surf_foam_srgb": [
+     0.663,
+     0.839,
+     0.906
+    ],
+    "wet_sand_srgb": [
+     0.576,
+     0.549,
+     0.573
+    ],
+    "dry_sand_srgb": [
+     0.588,
+     0.537,
+     0.486
+    ],
+    "note": "颜色是 sRGB 0..1，从参考帧取中位数；深水 = 碎浪之间的青绿色，泡沫 = 最亮那部分"
+   }
+  }
+ },
+ "snd": {
+  "kookaburra": {
+   "file": "snd/kookaburra.m4a",
+   "sec": 27.5,
+   "loop": true,
+   "lufs": -20,
+   "use": "笑翠鸟群笑（维州林子里）",
+   "map": "m",
+   "format": "AAC m4a，48 kHz 立体声（同 public/snd 里的环境声）"
+  },
+  "lyrebird": {
+   "file": "snd/lyrebird.m4a",
+   "sec": 32,
+   "loop": true,
+   "lufs": -21,
+   "use": "琴鸟鸣唱（学别的鸟叫）",
+   "map": "m",
+   "format": "AAC m4a，48 kHz 立体声（同 public/snd 里的环境声）"
+  },
+  "bellbird": {
+   "file": "snd/bellbird.m4a",
+   "sec": 33,
+   "loop": true,
+   "lufs": -22,
+   "use": "钟雀（叮叮的铃声鸟）",
+   "map": "m",
+   "format": "AAC m4a，48 kHz 立体声（同 public/snd 里的环境声）"
+  },
+  "windtrees": {
+   "file": "snd/windtrees.m4a",
+   "sec": 36,
+   "loop": true,
+   "lufs": -24,
+   "use": "风穿过树林（循环）",
+   "map": "m",
+   "format": "AAC m4a，48 kHz 立体声（同 public/snd 里的环境声）"
+  },
+  "waves": {
+   "file": "snd/waves.m4a",
+   "sec": 36,
+   "loop": true,
+   "lufs": -21,
+   "use": "海浪拍沙滩（循环）",
+   "map": "o",
+   "format": "AAC m4a，48 kHz 立体声（同 public/snd 里的环境声）"
+  },
+  "gulls": {
+   "file": "snd/gulls.m4a",
+   "sec": 38,
+   "loop": true,
+   "lufs": -22,
+   "use": "澳洲海滩：浪声和海鸥",
+   "map": "o",
+   "format": "AAC m4a，48 kHz 立体声（同 public/snd 里的环境声）"
+  },
+  "surffar": {
+   "file": "snd/surffar.m4a",
+   "sec": 36,
+   "loop": true,
+   "lufs": -26,
+   "use": "远处的浪声（悬崖上的路听到的）",
+   "map": "o",
+   "format": "AAC m4a，48 kHz 立体声（同 public/snd 里的环境声）"
+  }
+ },
+ "_bytes": 12005389
+}
