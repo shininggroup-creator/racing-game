@@ -1096,6 +1096,101 @@
   "modified": "重新剪短、调音量。"
  },
  {
+  "part": "film",
+  "title": "《丹德农下山》· 实拍镜头（Pexels）",
+  "author": "Aditya Banerjee / Duy Nguyen / Carsten Link / Eclipse Chasers / Jozef Papp / AMA RED / Aerial Wanderlust / Yaroslav Shuraev / Kelly / Harvey Tan Villarino / Frederick Adegoke Snr. / Macourt Media",
+  "license": "Pexels License (https://www.pexels.com/license/)",
+  "url": "https://www.pexels.com/video/mist-covered-hills-26776945/",
+  "modified": "各取 0.75–3 秒，裁切、统一调色（山顶偏冷、雾区青绿、出林偏暖；原片偏黄的减黄），部分 2–3 倍速、左右翻转或推镜，不带原声。真素材里的车都是对手，或只露轮子、方向盘、后视镜；车牌、车尾车标和引擎盖贴纸已打码（h09、h16）。",
+  "note": "片段编号：26776945、32726992、14057076、20432002、18508077、33757037、16692830、19946584、5909386、4254119、36223813、36219918、36220224、36223826、37149553、31745349"
+ },
+ {
+  "part": "film",
+  "title": "《丹德农下山》· 配乐 Pursuit",
+  "author": "Scott Buckley (www.scottbuckley.com.au)",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "url": "https://www.scottbuckley.com.au/library/pursuit/",
+  "credit": "\"Pursuit\" by Scott Buckley (www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: re-cut to 62 seconds, volume-adjusted.",
+  "modified": "重新剪成 62 秒（原曲 78.94–140.44 秒整段连用），调音量；12.8–15.0 秒、51.0–53.3 秒压低 4 dB。"
+ },
+ {
+  "part": "film",
+  "title": "《丹德农下山》· 游戏实拍镜头",
+  "author": "Jayden 车队（在本游戏的丹德农山地图里逐帧拍摄）",
+  "license": "自制（游戏画面）",
+  "url": "",
+  "modified": "本游戏晴天的丹德农山下山赛道（地图数据见游戏的地图署名：OpenStreetMap、Vicmap），主角车是绿漆金闪电；雾、慢动作、摇臂和贴地机位在游戏里拍，片名、字幕、海拔数字、调色为后期制作。",
+  "note": "片子里没有家人的照片。"
+ },
+ {
+  "part": "film",
+  "title": "《丹德农下山》· 音效",
+  "author": "同《5 部大片 · 音效》（Freesound、Wikimedia Commons 的 CC0 录音）；林间风声 TRP、钟雀 RevEwwEr、琴鸟 curmudgeon56、笑翠鸟 Sassaby（Freesound）",
+  "license": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+  "url": "https://freesound.org/people/TRP/sounds/574549/",
+  "modified": "截取、混合、调音量；风声和鸟叫用的是游戏里已有的 wild/snd 循环。"
+ },
+ {
+  "part": "film",
+  "title": "《丹德农下山》· 旁白",
+  "author": "Qwen Team, Alibaba Cloud（Qwen3-TTS，预设音色 Dylan；英文版 Aiden）",
+  "license": "Apache-2.0（AI 生成）",
+  "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+  "modified": "用游戏里现成的三句解说（intro_m1、intro_m2、win_m），本机离线合成，没有克隆真人声音；混进片子声音里。"
+ },
+ {
+  "part": "film",
+  "title": "《大洋路》· 实拍镜头（Pexels）",
+  "author": "Ivan A / Agnieszka Taggart / Jess Ruyter / Atlantic Ambience / Ali Akdemir / Dubang chang / Dimitris Mourousiadis / Mikhail Nilov / Arsel Ozgurdal / Elia Clerici / Mario Krimer",
+  "license": "Pexels License (https://www.pexels.com/license/)",
+  "url": "https://www.pexels.com/video/drone-footage-of-the-sea-cliff-bridge-in-australia-11851642/",
+  "modified": "各取 0.5–2 秒，裁切、调色（白天清亮、黄昏金橙），部分 2 倍速或推近，不带原声。真素材里的车都是对手，看不清车标和车牌。",
+  "note": "片段编号：11851642、11837504、37577383、9781020、19821145、35317906、29102069、6440236、8358539、9573936、2053567、14902912"
+ },
+ {
+  "part": "film",
+  "title": "《大洋路》· 实拍镜头（Mixkit）",
+  "author": "Mixkit",
+  "license": "Mixkit Stock Video Free License (https://mixkit.co/license/)",
+  "url": "https://mixkit.co/free-stock-video/a-red-sports-car-traveling-along-a-curvy-asphalt-road-52427/",
+  "modified": "取 1 秒，裁切、调色、左右翻转，不带原声。",
+  "note": "片段编号：52427"
+ },
+ {
+  "part": "film",
+  "title": "《大洋路》· 配乐 Rainbows",
+  "author": "Scott Buckley",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "url": "https://www.scottbuckley.com.au/library/rainbows/",
+  "credit": "\"Rainbows\" by Scott Buckley (www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: re-cut to 62 seconds, volume-adjusted.",
+  "modified": "重新剪成 62 秒（原曲 9.38–49.37 秒 + 81.37–103.37 秒），调音量；32–34 秒压低 3 dB。"
+ },
+ {
+  "part": "film",
+  "title": "《大洋路》· 游戏实拍镜头",
+  "author": "Jayden 车队（在本游戏的大洋路地图里逐帧拍摄）",
+  "license": "自制（游戏画面）",
+  "url": "",
+  "modified": "本游戏的大洋路地图（地形和道路来自 OpenStreetMap 与 Vicmap，见地图署名），白天和黄昏两种天气，主角车是绿漆金闪电。片名、字幕、片尾字、调色、镜头水雾为后期制作。",
+  "note": "片子里没有家人的照片。"
+ },
+ {
+  "part": "film",
+  "title": "《大洋路》· 音效",
+  "author": "同《5 部大片 · 音效》（Freesound、Wikimedia Commons 的 CC0 录音）；海鸥和浪声 moto_harmony、goochiano、bdgdoherty，风声 TRP（Freesound）；大水花声为本项目自制",
+  "license": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+  "url": "https://freesound.org/people/moto_harmony/sounds/201284/",
+  "modified": "截取、混合、调音量；水花声用程序合成（.work/film3/city/synth.py）。海鸥、浪、风声和游戏里大洋路地图用的是同一批录音。"
+ },
+ {
+  "part": "film",
+  "title": "《大洋路》· 旁白",
+  "author": "Qwen Team, Alibaba Cloud（Qwen3-TTS，预设音色 Dylan；英文版 Aiden）",
+  "license": "Apache-2.0（AI 生成）",
+  "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+  "modified": "用游戏里现成的三句解说（intro_o1、intro_o2、win_o），本机离线合成，没有克隆真人声音；混进片子声音里。"
+ },
+ {
   "part": "fish、sea2-fish",
   "title": "Yellowtail, Brazil.JPG",
   "author": "Fernando Mistrorigo de Almeida",
