@@ -1,0 +1,11 @@
+OpenStreetMap, Great Ocean Road (Overpass API, overpass-api.de, 2026-12-27)
+© OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/
+大洋路中线选线、倒圆、等距采样；附近道路、建筑、河流、海岸线、沙滩、裸岩（海蚀平台）、悬崖、桥、停车带和观景点的投影、简化和量化；地面覆盖按 OSM 分类推算。衍生地图数据库按 ODbL 1.0 提供。
+
+Vicmap Elevation DEM 10m（Vicmap_10m_DEM 瓦片服务）
+© State of Victoria (Department of Transport and Planning)
+https://discover.data.vic.gov.au/dataset/vicmap-elevation-dem-10m
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+插值到 5、25、100 米网格并量化；海面以下按离岸距离补 -3～-12 米缓坡；沙滩、海蚀平台、OSM 悬崖下方、路基切方和填方按规则改过（推算）。路面高程由 DEM 平滑得到。
