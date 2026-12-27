@@ -1,0 +1,158 @@
+{
+ "open": [
+  {
+   "t": 8.366,
+   "d": 2.611,
+   "who": "dad",
+   "tag": "nod"
+  },
+  {
+   "t": 27.164,
+   "d": 2.089,
+   "who": "dad",
+   "tag": "cheer",
+   "zh": [
+    "加油！",
+    "爸爸 · 车队经理"
+   ],
+   "en": [
+    "GO! GO!",
+    "DAD · TEAM BOSS"
+   ]
+  },
+  {
+   "t": 33.43,
+   "d": 2.089,
+   "who": "kid"
+  }
+ ],
+ "storm": [
+  {
+   "t": 11.44,
+   "d": 1.43,
+   "who": "kid",
+   "zh": [
+    "JAYDEN",
+    "雨战车手"
+   ],
+   "en": [
+    "JAYDEN",
+    "RAIN DRIVER"
+   ]
+  },
+  {
+   "t": 27.16,
+   "d": 1.42,
+   "who": "dad",
+   "tag": "cheer",
+   "zh": [
+    "稳住！",
+    "爸爸 · 车队经理"
+   ],
+   "en": [
+    "STEADY!",
+    "DAD · TEAM BOSS"
+   ]
+  },
+  {
+   "t": 38.58,
+   "d": 2.86,
+   "who": "dad",
+   "tag": "nod"
+  }
+ ],
+ "done": [
+  {
+   "t": 24.01,
+   "d": 2.4,
+   "who": "kid",
+   "zh": [
+    "JAYDEN",
+    "完赛英雄"
+   ],
+   "en": [
+    "JAYDEN",
+    "FINISHER"
+   ]
+  },
+  {
+   "t": 28.81,
+   "d": 2.4,
+   "who": "dad",
+   "tag": "thumb",
+   "zh": [
+    "开得好！",
+    "爸爸 · 车队经理"
+   ],
+   "en": [
+    "WELL DONE!",
+    "DAD · TEAM BOSS"
+   ]
+  },
+  {
+   "t": 43.21,
+   "d": 2.4,
+   "who": "both"
+  }
+ ],
+ "sea": [
+  {
+   "t": 28.01,
+   "d": 2.0,
+   "who": "kid",
+   "zh": [
+    "JAYDEN",
+    "海底车手"
+   ],
+   "en": [
+    "JAYDEN",
+    "OCEAN DRIVER"
+   ]
+  },
+  {
+   "t": 40.01,
+   "d": 2.0,
+   "who": "dad",
+   "tag": "nod"
+  },
+  {
+   "t": 56.01,
+   "d": 2.0,
+   "who": "both"
+  }
+ ],
+ "win": [
+  {
+   "t": 25.38,
+   "d": 1.95,
+   "who": "dad",
+   "tag": "cheer",
+   "zh": [
+    "太棒了！",
+    "爸爸 · 车队经理"
+   ],
+   "en": [
+    "YES! YES!",
+    "DAD · TEAM BOSS"
+   ]
+  },
+  {
+   "t": 27.33,
+   "d": 1.95,
+   "who": "kid",
+   "zh": [
+    "JAYDEN",
+    "今晚的冠军"
+   ],
+   "en": [
+    "JAYDEN",
+    "TONIGHT'S CHAMPION"
+   ]
+  },
+  {
+   "t": 42.94,
+   "d": 1.95,
+   "who": "both"
+  }
+ ]
+}

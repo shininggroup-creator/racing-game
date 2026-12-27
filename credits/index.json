@@ -983,7 +983,7 @@
  {
   "part": "film",
   "title": "5 部大片 · 音效",
-  "author": "audible-edge / PauliusI / squareal / magnuswaker / qubodup / Pól / Kinoton / xkeril / weaveofkev / CeebFrack / modusmogulus / IENBA / Crinkem / eguobyte；低音、转场、心跳、雷雨、水下、烟花、海浪声为本项目自制",
+  "author": "audible-edge / PauliusI / squareal / magnuswaker / qubodup / Pól / Kinoton / xkeril / weaveofkev / CeebFrack / modusmogulus / IENBA / Crinkem / eguobyte；低音、转场、心跳、雷雨、水下、海浪声为本项目自制；烟花声是真实现场录音，见《夺冠之夜》",
   "license": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
   "url": "https://freesound.org/people/audible-edge/sounds/71739/",
   "modified": "截取、混合、调音量，和自己合成的低音、转场声叠在一起。",
@@ -992,20 +992,54 @@
  {
   "part": "film",
   "title": "《夺冠之夜》· 实拍镜头（Pexels）",
-  "author": "Kelly / Big Bag Films / Anastasia Shuraeva / TR Studio / Cristian Geza / Sourabh Narwade / Abdelmoughit LAHBABI / 정규송 Nui MALAMA / Arjun Majhi / Artur Szczubelek",
+  "author": "Altaf Shah / WeStarMoney Rec / Eno Eltora / Kmeel.com Videos / Kelly / Big Bag Films / Anastasia Shuraeva / TR Studio / Cristian Geza / Sourabh Narwade",
   "license": "Pexels License (https://www.pexels.com/license/)",
-  "url": "https://www.pexels.com/video/aerial-view-of-a-soccer-field-at-night-2249402/",
+  "url": "https://www.pexels.com/video/fireworks-are-seen-in-the-sky-at-sunset-19735535/",
   "modified": "各取 1–4 秒，裁切、调色，部分慢放，不带原声。",
-  "note": "片段编号：2249402、8515272、9607153、31795069、26744501、36499729、33025193、29373995、17735952、12298312"
+  "note": "片段编号：19735535、27790932、29100310、3320968、12964723、2249402、8515272、9607153、31795069、26744501、36499729"
  },
  {
   "part": "film",
   "title": "《夺冠之夜》· 实拍镜头（Mixkit）",
   "author": "Mixkit",
   "license": "Mixkit Stock Video Free License (https://mixkit.co/license/)",
-  "url": "https://mixkit.co/free-stock-video/close-up-shot-of-metallic-confetti-falling-over-a-black-99994/",
+  "url": "https://mixkit.co/free-stock-video/people-seeing-fireworks-in-the-beach-4155/",
   "modified": "各取 1–4 秒，裁切、调色，部分慢放，不带原声。",
-  "note": "片段编号：99994"
+  "note": "片段编号：4155、4151、7406"
+ },
+ {
+  "part": "film",
+  "title": "《夺冠之夜》· 悉尼海港大桥跨年烟花（实拍）",
+  "author": "Long Vũ",
+  "license": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)",
+  "url": "https://commons.wikimedia.org/wiki/File:2018-2019_New_Year_Fireworks_in_Sydney_Australia_from_Milsons_Point.webm",
+  "credit": "“2018-2019 New Year Fireworks in Sydney Australia from Milsons Point” by Long Vũ, CC BY 3.0, via Wikimedia Commons; cropped, colour-graded, shortened, no sound",
+  "modified": "取 3 段，裁切、调色、压暗，不带原声。"
+ },
+ {
+  "part": "film",
+  "title": "《夺冠之夜》· 真实烟花声 New Year Fireworks In The Distance With Shouts And Urban Echo",
+  "author": "Matteo_Fusi",
+  "license": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+  "url": "https://freesound.org/people/Matteo_Fusi/sounds/843937/",
+  "modified": "截取、淡入淡出、调音量。"
+ },
+ {
+  "part": "film",
+  "title": "《夺冠之夜》· 真实烟花声 Sorrento Fireworks",
+  "author": "kangaroovindaloo",
+  "license": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+  "url": "https://freesound.org/people/kangaroovindaloo/sounds/259735/",
+  "modified": "截取、淡入淡出、调音量。"
+ },
+ {
+  "part": "film",
+  "title": "《夺冠之夜》· 真实烟花声 Winter Festival Fireworks",
+  "author": "kangaroovindaloo",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "url": "https://freesound.org/people/kangaroovindaloo/sounds/397386/",
+  "modified": "截取、淡入淡出、调音量。",
+  "credit": "“Winter Festival Fireworks” by kangaroovindaloo (freesound.org), CC BY 4.0; trimmed, faded, level-adjusted"
  },
  {
   "part": "film",
@@ -1019,11 +1053,11 @@
  {
   "part": "film",
   "title": "《完赛英雄》· 实拍镜头（Pexels）",
-  "author": "gürkan midyat / Mihriban Bşrı / Tetrakis Sphericon / Marek Piwnicki / Berk Özden / Mario Krimer / zeynep / Dmitry Varennikov / 정규송 Nui MALAMA",
+  "author": "gürkan midyat / Mihriban Bşrı / Tetrakis Sphericon / Marek Piwnicki / Berk Özden / Mario Krimer / zeynep / Dmitry Varennikov / WeStarMoney Rec",
   "license": "Pexels License (https://www.pexels.com/license/)",
   "url": "https://www.pexels.com/video/scenic-coastal-drive-at-sunset-in-europe-29492458/",
   "modified": "各取 1–4 秒，裁切、调色，部分慢放，不带原声。",
-  "note": "片段编号：29492458、16067295、7691418、38297156、15344317、11280513、41538942、38908605、12803292、13382270、29373995"
+  "note": "片段编号：29492458、16067295、7691418、38297156、15344317、11280513、41538942、38908605、12803292、13382270、27394992"
  },
  {
   "part": "film",
