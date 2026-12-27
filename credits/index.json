@@ -107,63 +107,87 @@
   "author": "本游戏自己写的合成程序（src/audio.js、src/audio/*.js）",
   "url": "",
   "license": "本项目自有",
-  "modified": "实时合成，没有用别人的录音（第二版 12-26：引擎加足 300–4000Hz 谐波、切掉 130Hz 以下、加回火和电动车电机/齿轮啸叫；看台人声复用上面的 CC0 录音做水族馆大厅低语）；第三版 12-26 夜：燃油车的主体换成上面三段真车录音（V8 / V12 / 直六），合成器降到约四成，只补回火、换挡断油、涡轮泄压和高转；电动车仍是合成（没找到能用的真电机录音）；第四版 12-27：V8 和六缸类换上自己的高转真录音（Corvette Z06、Shelby GT350、日产 R34、保时捷 911 GT3 RS），不再借 V12 录音，转速在录音层范围内时合成器只占小部分；第五版 12-27：实际比例写清楚——有录音层时，踩油门合成器只留约一成（点火颗粒），换挡断油、收油时回到约五成半（补断油、回火、涡轮泄压）；转速超出最高录音层约 2.1 倍变调范围时（主要是 V10/V12 约 7000 转以上）合成器补回来；合成器起音改圆滑、最后加 3.4–5kHz 低通，去掉咔哒和刺耳高频；电动车仍全是合成（没找到许可合格的真电机录音），加了胎噪、路噪和齿轮边带"
+  "modified": "合成部分（合成器程序、低频次谐波、合成的“嘭”）为本项目自有；燃油车用到的真车录音不是自有的，另列在下面各条（CC BY 3.0，署名见各条）。第六版 12-27（eng2）实际情况：燃油车的主体是下面这些真车录音（V8 / V10-V12 / 六缸三类，每类“踩油门”和“收油”两套、每层 1–3 秒）；合成器只留约 7% 的点火颗粒，收油时约 25%（补涡轮泄压、细碎噼啪），录音覆盖不到的转速合成器补回来（第七版 12-27 验收后：V12 补了 12Cilindri 6900/8300 转两层，最高一层允许变调到 1.5 倍，现在只剩 Viper 约 6070 转以上〔红线 98% 以上〕和六缸约 1650–2000 转一小段是合成）；自己的车另加低频架、点火频率一半的正弦次谐波和 50–160Hz 轻饱和（游戏程序生成，不是录音）；换挡、收油的“砰”是下面 M3 / GT-R 的真放炮录音加一声合成的低频“嘭”；电动车仍全是合成（没找到许可合格的真电机录音）。以前的版本见 git 外的 .work/snap/credits-audio.before-eng2.json。"
  },
  {
   "part": "audio",
   "title": "Chevrolet Corvette Stingray - engine and exhaust sound (YouTube TiObDdbrbOs)（V8 类真录音）",
   "author": "Gripforce Clutches (YouTube)",
   "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_Stingray_-_engine_and_exhaust_sound_(YouTube_TiObDdbrbOs).opus",
-  "license": "CC BY 3.0",
-  "modified": "引擎真录音层：按点火频率找出稳定的 1 秒段，用相位对齐把音高“拉平”、做成整周期无缝循环、响度对齐 -18dBFS、转 24kHz 单声道 AAC，文件里重复 2 遍；游戏里按转速变调、相邻层交叉淡化，再叠本游戏的合成器：截取 13.7s、43.5s、57.1s 三段（约 750/1060/1520 转）→ public/snd/eng-v8-0/1/2.m4a"
+  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27：{{YouTube CC-BY}}，Commons 的许可复核还没做完）；本地存档 2026-12-27（.work/eng2/archive/：Commons 文件页 wikitext commons-d94f804f.wikitext.txt 带 {{YouTube CC-BY}}，YouTube 原页 youtube-TiObDdbrbOs.html 写着 “Creative Commons Attribution licence (reuse allowed)”、能正常播放）",
+  "modified": "第六版 12-27（eng2）：按实测点火频率线跟踪、把每一段“拉平”成固定音高，多段拼接（接缝处按波形相关度对齐再交叉淡化）做成 1–3 秒整循环无缝循环，保留 40Hz 以上低频、电平摊平、响度对齐 -16dBFS RMS，前后各垫 0.15 秒，转 32kHz 单声道 AAC；游戏里只在 0.75–1.35 倍变调范围内用，相邻层等功率交叉淡化。截取 47–58.5s 低转巡航段，和 Z06 的低转段拼成 → public/snd/e2-v8on-55.m4a、e2-v8on-85.m4a。（以前的版本：引擎真录音层：按点火频率找出稳定的 1 秒段，用相位对齐把音高“拉平”、做成整周期无缝循环、响度对齐 -18dBFS、转…）"
  },
  {
   "part": "audio",
   "title": "Ferrari 12Cilindri Spider with Novitec exhaust - engine and exhaust sound (YouTube- Vrgg4q2oJE)（V10/V12 类真录音）",
   "author": "NOVITEC (YouTube)",
   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_12Cilindri_Spider_with_Novitec_exhaust_-_engine_and_exhaust_sound_(YouTube-_Vrgg4q2oJE).opus",
-  "license": "CC BY 3.0",
-  "modified": "引擎真录音层：按点火频率找出稳定的 1 秒段，用相位对齐把音高“拉平”、做成整周期无缝循环、响度对齐 -18dBFS、转 24kHz 单声道 AAC，文件里重复 2 遍；游戏里按转速变调、相邻层交叉淡化，再叠本游戏的合成器：截取 500.5s、445.0s、295.0s 三段（约 1000/1890/3290 转）→ public/snd/eng-v12-0/1/2.m4a"
+  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27：{{YouTube CC-BY}}，Commons 的许可复核还没做完）；本地存档 2026-12-27（.work/eng2/archive/：Commons 文件页 wikitext commons-da8c8b0f.wikitext.txt 带 {{YouTube CC-BY}}，YouTube 原页 youtube-_Vrgg4q2oJE.html 写着 “Creative Commons Attribution licence (reuse allowed)”、能正常播放）",
+  "modified": "第六版 12-27（eng2）：按实测点火频率线跟踪、把每一段“拉平”成固定音高，多段拼接（接缝处按波形相关度对齐再交叉淡化）做成 1–3 秒整循环无缝循环，保留 40Hz 以上低频、电平摊平、响度对齐 -16dBFS RMS，前后各垫 0.15 秒，转 32kHz 单声道 AAC；游戏里只在 0.75–1.35 倍变调范围内用，相邻层等功率交叉淡化。292.3–296.0s 加速段 → e2-hion-330.m4a；第七版（12-27 验收后）：0.9–1.95s、175.45–181.3s、194.9–198.0s、270.0–276.3s 几次换挡之间的全油门上拉（实测点火频率 640–920Hz，约 6400–9200 转），按同样方法拉平拼接 → e2-hion-690.m4a（2.37 秒）、e2-hion-830.m4a（2.30 秒），V10/V12 车高转用；第三版剪的 500.5s、445.0s 两段重做 → e2-oldv12-0.m4a、e2-oldv12-1.m4a（445s 一带有旁白人声，只用了很短的一圈）。（以前的版本：引擎真录音层：按点火频率找出稳定的 1 秒段，用相位对齐把音高“拉平”、做成整周期无缝循环、响度对齐 -18dBFS、转…）"
  },
  {
   "part": "audio",
   "title": "BMW 335i - engine and exhaust sound (YouTube dsUE2KJEpqQ)（直六涡轮 / 平六类真录音）",
   "author": "때먕TV (YouTube)",
   "url": "https://commons.wikimedia.org/wiki/File:BMW_335i_-_engine_and_exhaust_sound_(YouTube_dsUE2KJEpqQ).opus",
-  "license": "CC BY 3.0",
-  "modified": "引擎真录音层：按点火频率找出稳定的 1 秒段，用相位对齐把音高“拉平”、做成整周期无缝循环、响度对齐 -18dBFS、转 24kHz 单声道 AAC，文件里重复 2 遍；游戏里按转速变调、相邻层交叉淡化，再叠本游戏的合成器：截取 37.2s、6.0s 两段（约 920/1430 转）→ public/snd/eng-i6-0/1.m4a"
+  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27：{{YouTube CC-BY}}，Commons 的许可复核还没做完）；本地存档 2026-12-27（.work/eng2/archive/：Commons 文件页 wikitext commons-4909dcce.wikitext.txt 带 {{YouTube CC-BY}}，YouTube 原页 youtube-dsUE2KJEpqQ.html 写着 “Creative Commons Attribution licence (reuse allowed)”、能正常播放）",
+  "modified": "第六版 12-27（eng2）：按实测点火频率线跟踪、把每一段“拉平”成固定音高，多段拼接（接缝处按波形相关度对齐再交叉淡化）做成 1–3 秒整循环无缝循环，保留 40Hz 以上低频、电平摊平、响度对齐 -16dBFS RMS，前后各垫 0.15 秒，转 32kHz 单声道 AAC；游戏里只在 0.75–1.35 倍变调范围内用，相邻层等功率交叉淡化。8–25s 快怠速 → e2-sixon-58.m4a；29–44.5s 怠速 → e2-sixoff-48.m4a。（以前的版本：引擎真录音层：按点火频率找出稳定的 1 秒段，用相位对齐把音高“拉平”、做成整周期无缝循环、响度对齐 -18dBFS、转…）"
  },
  {
   "part": "audio",
   "title": "Chevrolet Corvette Z06 - engine and exhaust sound (YouTube 8kg9FOz-zR8)（V8 类中高转真录音）",
   "author": "Odonnell Chevy Buick (YouTube)",
   "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_Z06_-_engine_and_exhaust_sound_(YouTube_8kg9FOz-zR8).opus",
-  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27）",
-  "modified": "引擎真录音层（第四版 12-27）：用自相关量点火频率换算转速，取约 1 秒稳定段，按实测音高曲线做时间重采样把音高“拉平”，剪成整周期、60ms 交叉淡化的无缝循环，响度对齐 -18dBFS、转 24kHz 单声道 AAC，文件里重复 2 遍；游戏里按转速变调、相邻层交叉淡化：截取 122.3s 处（实测点火 222.8Hz，约 3340 转）→ public/snd/eng-v8-3.m4a"
+  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27；{{YouTube CC-BY}}，Commons 的许可复核还没做完）；本地存档 2026-12-27（.work/eng2/archive/：Commons 文件页 wikitext commons-c4d77803.wikitext.txt 带 {{YouTube CC-BY}}，YouTube 原页 youtube-8kg9FOz-zR8.html 写着 “Creative Commons Attribution licence (reuse allowed)”、能正常播放）",
+  "modified": "第六版 12-27（eng2）：按实测点火频率线跟踪、把每一段“拉平”成固定音高，多段拼接（接缝处按波形相关度对齐再交叉淡化）做成 1–3 秒整循环无缝循环，保留 40Hz 以上低频、电平摊平、响度对齐 -16dBFS RMS，前后各垫 0.15 秒，转 32kHz 单声道 AAC；游戏里只在 0.75–1.35 倍变调范围内用，相邻层等功率交叉淡化。截取 30.9–35.5s、37.0–38.5s、35.7–36.3s、112.4–117.6s、163.4–167.2s 五段上坡加速扫频（踩油门）→ e2-v8on-55/85/130/195/290/345.m4a；204–233s 怠速 → e2-v8off-45.m4a；91–97s 松油门滑行 → e2-v8off-60.m4a；41.3–41.9s、50.3–52.5s、131.0–132.4s 收油滑行 → e2-v8off-240.m4a。（以前的版本：引擎真录音层（第四版 12-27）：用自相关量点火频率换算转速，取约 1 秒稳定段，按实测音高曲线做时间重采样把音高“拉…）"
  },
  {
   "part": "audio",
   "title": "Shelby GT350 - engine and exhaust sound (YouTube tZyiN61fTHI)（平面曲轴 V8 类高转真录音；第五版起只给平面曲轴的车用，十字曲轴 V8 不用）",
   "author": "Triple A Dogs (YouTube)",
   "url": "https://commons.wikimedia.org/wiki/File:Shelby_GT350_-_engine_and_exhaust_sound_(YouTube_tZyiN61fTHI).opus",
-  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27）",
-  "modified": "引擎真录音层（第四版 12-27）：用自相关量点火频率换算转速，取约 1 秒稳定段，按实测音高曲线做时间重采样把音高“拉平”，剪成整周期、60ms 交叉淡化的无缝循环，响度对齐 -18dBFS、转 24kHz 单声道 AAC，文件里重复 2 遍；游戏里按转速变调、相邻层交叉淡化：截取 332.6s 处（实测点火 554.8Hz，约 8320 转）→ public/snd/eng-v8-4.m4a"
+  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27；{{YouTube CC-BY}}，Commons 的许可复核还没做完）；本地存档 2026-12-27（.work/eng2/archive/：Commons 文件页 wikitext commons-5fffe094.wikitext.txt 带 {{YouTube CC-BY}}，YouTube 原页 youtube-tZyiN61fTHI.html 写着 “Creative Commons Attribution licence (reuse allowed)”、能正常播放）",
+  "modified": "第六版 12-27（eng2）：按实测点火频率线跟踪、把每一段“拉平”成固定音高，多段拼接（接缝处按波形相关度对齐再交叉淡化）做成 1–3 秒整循环无缝循环，保留 40Hz 以上低频、电平摊平、响度对齐 -16dBFS RMS，前后各垫 0.15 秒，转 32kHz 单声道 AAC；游戏里只在 0.75–1.35 倍变调范围内用，相邻层等功率交叉淡化。第四版剪的 332.6s 处高转循环（实测点火 554.8Hz，约 8320 转）重做成 2 圈、同样的电平和响度 → e2-oldv8-4.m4a（平面曲轴 V8 和 V10/V12 的最高一层）。（以前的版本：引擎真录音层（第四版 12-27）：用自相关量点火频率换算转速，取约 1 秒稳定段，按实测音高曲线做时间重采样把音高“拉…）"
  },
  {
   "part": "audio",
   "title": "Nissan Skyline R34 - engine and exhaust sound (YouTube 2L4tuUZNQ_Q)（直六涡轮类中高转真录音）",
   "author": "ApelSINKA (YouTube)",
   "url": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_R34_-_engine_and_exhaust_sound_(YouTube_2L4tuUZNQ_Q).opus",
-  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27）",
-  "modified": "引擎真录音层（第四版 12-27）：用自相关量点火频率换算转速，取约 1 秒稳定段，按实测音高曲线做时间重采样把音高“拉平”，剪成整周期、60ms 交叉淡化的无缝循环，响度对齐 -18dBFS、转 24kHz 单声道 AAC，文件里重复 2 遍；游戏里按转速变调、相邻层交叉淡化：截取 197.3s、133.75s 两段（实测点火 151.2Hz / 345.3Hz，约 3020 / 6900 转）→ public/snd/eng-i6-2.m4a、eng-i6-4.m4a"
+  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27；{{YouTube CC-BY}}，Commons 的许可复核还没做完）；本地存档 2026-12-27（.work/eng2/archive/：Commons 文件页 wikitext commons-c05827ee.wikitext.txt 带 {{YouTube CC-BY}}，YouTube 原页 youtube-2L4tuUZNQ_Q.html 写着 “Creative Commons Attribution licence (reuse allowed)”、能正常播放）",
+  "modified": "第六版 12-27（eng2）：按实测点火频率线跟踪、把每一段“拉平”成固定音高，多段拼接（接缝处按波形相关度对齐再交叉淡化）做成 1–3 秒整循环无缝循环，保留 40Hz 以上低频、电平摊平、响度对齐 -16dBFS RMS，前后各垫 0.15 秒，转 32kHz 单声道 AAC；游戏里只在 0.75–1.35 倍变调范围内用，相邻层等功率交叉淡化。123.7–126.9s、142.6–145.2s 松油门转速下降 → e2-sixoff-125.m4a；第四版剪的 197.3s、133.75s 两圈重做 → e2-oldi6-2.m4a、e2-oldi6-4.m4a。（以前的版本：引擎真录音层（第四版 12-27）：用自相关量点火频率换算转速，取约 1 秒稳定段，按实测音高曲线做时间重采样把音高“拉…）"
  },
  {
   "part": "audio",
   "title": "Porsche 911 GT3 RS (991) - engine and exhaust sound (YouTube otznJ2rBoks)（平六类高转真录音）",
   "author": "Automotion Media (YouTube)",
   "url": "https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_RS_(991)_-_engine_and_exhaust_sound_(YouTube_otznJ2rBoks).opus",
-  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27）",
-  "modified": "引擎真录音层（第四版 12-27）：用自相关量点火频率换算转速，取约 1 秒稳定段，按实测音高曲线做时间重采样把音高“拉平”，剪成整周期、60ms 交叉淡化的无缝循环，响度对齐 -18dBFS、转 24kHz 单声道 AAC，文件里重复 2 遍；游戏里按转速变调、相邻层交叉淡化：截取 139.35s 处（实测点火 239.4Hz，约 4790 转）→ public/snd/eng-i6-3.m4a"
+  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27；{{YouTube CC-BY}}，Commons 的许可复核还没做完）；本地存档 2026-12-27（.work/eng2/archive/：Commons 文件页 wikitext commons-05ea5c43.wikitext.txt 带 {{YouTube CC-BY}}，YouTube 原页 youtube-otznJ2rBoks.html 写着 “Creative Commons Attribution licence (reuse allowed)”、能正常播放）",
+  "modified": "第六版 12-27（eng2）：按实测点火频率线跟踪、把每一段“拉平”成固定音高，多段拼接（接缝处按波形相关度对齐再交叉淡化）做成 1–3 秒整循环无缝循环，保留 40Hz 以上低频、电平摊平、响度对齐 -16dBFS RMS，前后各垫 0.15 秒，转 32kHz 单声道 AAC；游戏里只在 0.75–1.35 倍变调范围内用，相邻层等功率交叉淡化。139.45–141.5s 稳定高转 → e2-sixon-240.m4a。（以前的版本：引擎真录音层（第四版 12-27）：用自相关量点火频率换算转速，取约 1 秒稳定段，按实测音高曲线做时间重采样把音高“拉…）"
+ },
+ {
+  "part": "audio",
+  "title": "Lamborghini Aventador SV - engine and exhaust sound (YouTube qll6WBfaXvM)（V12 类怠速真录音）",
+  "author": "Erwin Lindsen (YouTube)",
+  "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SV_-_engine_and_exhaust_sound_(YouTube_qll6WBfaXvM).opus",
+  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27：{{YouTube CC-BY|Erwin Lindsen}}，Commons 的许可复核还没做完）；本地存档 2026-12-27（.work/eng2/archive/：Commons 文件页 wikitext commons-3fe49eb5.wikitext.txt 带 {{YouTube CC-BY}}，YouTube 原页 youtube-qll6WBfaXvM.html 写着 “Creative Commons Attribution licence (reuse allowed)”、能正常播放）",
+  "modified": "第六版 12-27（eng2）：按实测点火频率线跟踪、把每一段“拉平”成固定音高，多段拼接（接缝处按波形相关度对齐再交叉淡化）做成 1–3 秒整循环无缝循环，保留 40Hz 以上低频、电平摊平、响度对齐 -16dBFS RMS，前后各垫 0.15 秒，转 32kHz 单声道 AAC；游戏里只在 0.75–1.35 倍变调范围内用，相邻层等功率交叉淡化。截取 0.7–15.8s 怠速（实测点火约 105Hz，约 1050 转）→ public/snd/e2-hioff-105.m4a。"
+ },
+ {
+  "part": "audio",
+  "title": "BMW M3 Competition with Fi Exhaust - engine and exhaust sound (YouTube kUIorGHpeVg)（排气放炮真录音）",
+  "author": "FiExhaust (YouTube)",
+  "url": "https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_with_Fi_Exhaust_-_engine_and_exhaust_sound_(YouTube_kUIorGHpeVg).opus",
+  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27：{{YouTube CC-BY|FiExhaust}}，Commons 的许可复核还没做完）；本地存档 2026-12-27（.work/eng2/archive/：Commons 文件页 wikitext commons-7b5f51cf.wikitext.txt 带 {{YouTube CC-BY}}，YouTube 原页 youtube-kUIorGHpeVg.html 写着 “Creative Commons Attribution licence (reuse allowed)”、能正常播放）",
+  "modified": "第六版 12-27（eng2）：按 0.8–8kHz 能量突跳自动找出收油时的“噼啪”，截取 28.39、28.74、29.06、33.37、34.83、37.40、39.76、44.67s 处各 0.18 秒，高通 50Hz、淡入淡出、峰值对齐 -3dBFS，和下面 GT-R 的两声一起放进 public/snd/e2-pops.m4a（32kHz 单声道 AAC）；游戏里换挡、急收油、降挡时随机挑一声、音高 ±12%。"
+ },
+ {
+  "part": "audio",
+  "title": "Nissan GT-R with Fi Exhaust - engine and exhaust sound (YouTube FC-YlgfD7sc)（排气大放炮真录音）",
+  "author": "FiExhaust (YouTube)",
+  "url": "https://commons.wikimedia.org/wiki/File:Nissan_GT-R_with_Fi_Exhaust_-_engine_and_exhaust_sound_(YouTube_FC-YlgfD7sc).opus",
+  "license": "CC BY 3.0（Commons 文件页核对 2026-12-27：{{YouTube CC-BY|FiExhaust}}，Commons 的许可复核还没做完）；本地存档 2026-12-27（.work/eng2/archive/：Commons 文件页 wikitext commons-05c2b79a.wikitext.txt 带 {{YouTube CC-BY}}，YouTube 原页 youtube-FC-YlgfD7sc.html 写着 “Creative Commons Attribution licence (reuse allowed)”、能正常播放）",
+  "modified": "第六版 12-27（eng2）：截取 210.97s、238.5s 两声大的放炮各 0.18 秒，处理同上 → public/snd/e2-pops.m4a 的第 9、10 声（自己的车急收油时用）。"
  },
  {
   "part": "circuit",
@@ -930,6 +954,123 @@
   "modified": "未改"
  },
  {
+  "part": "film",
+  "title": "5 部大片 · 动画镜头",
+  "author": "Jayden 车队 · AI 生成（豆包 Seedance）",
+  "license": "自制（AI 生成）",
+  "url": "",
+  "modified": "用自家 AI 画的首帧图生成动画，再剪辑、调色、配乐配音；画面里“豆包AI生成”的标记原样保留。",
+  "note": "人物、车队、赛车和赛事均为虚构，没有用任何真人照片。另有一部分镜头直接在本游戏里拍摄。"
+ },
+ {
+  "part": "film",
+  "title": "开场大片（1 分钟）· 实拍赛车镜头",
+  "author": "The MoonRunners / Bubble Media / Konstantinos Linardos / Ivan Chumak / Jaxon Matthew Willis / Philip Wels / Erik Mclean",
+  "license": "Pexels License (https://www.pexels.com/license/)",
+  "url": "https://www.pexels.com/video/moody-night-drift-with-muscle-car-on-urban-streets-30843744/",
+  "modified": "各取 1 秒以内，裁切、调色、加颗粒，部分慢放，不带原声。",
+  "note": "片段页：pexels.com/video/ 后接 …30843744、…27974755、…32303408、…15774006、…14854556、…15017304、…14212050、…16834481。"
+ },
+ {
+  "part": "film",
+  "title": "开场大片（1 分钟）· 配乐 Rock Thing",
+  "author": "Creo",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "url": "https://freemusicarchive.org/music/Creo/single/Rock_Thing/",
+  "credit": "\"Rock Thing\" by Creo (freemusicarchive.org/music/Creo), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: re-cut to 62 seconds, 0.8% faster, reverb tail added, volume-adjusted.",
+  "modified": "重新剪成 62 秒，加快 0.8%，加混响尾音，调音量。"
+ },
+ {
+  "part": "film",
+  "title": "5 部大片 · 音效",
+  "author": "audible-edge / PauliusI / squareal / magnuswaker / qubodup / Pól / Kinoton / xkeril / weaveofkev / CeebFrack / modusmogulus / IENBA / Crinkem / eguobyte；低音、转场、心跳、雷雨、水下、烟花、海浪声为本项目自制",
+  "license": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+  "url": "https://freesound.org/people/audible-edge/sounds/71739/",
+  "modified": "截取、混合、调音量，和自己合成的低音、转场声叠在一起。",
+  "note": "真实录音来自 Freesound 和 Wikimedia Commons，都是 CC0。"
+ },
+ {
+  "part": "film",
+  "title": "《夺冠之夜》· 实拍镜头（Pexels）",
+  "author": "Kelly / Big Bag Films / Anastasia Shuraeva / TR Studio / Cristian Geza / Sourabh Narwade / Abdelmoughit LAHBABI / 정규송 Nui MALAMA / Arjun Majhi / Artur Szczubelek",
+  "license": "Pexels License (https://www.pexels.com/license/)",
+  "url": "https://www.pexels.com/video/aerial-view-of-a-soccer-field-at-night-2249402/",
+  "modified": "各取 1–4 秒，裁切、调色，部分慢放，不带原声。",
+  "note": "片段编号：2249402、8515272、9607153、31795069、26744501、36499729、33025193、29373995、17735952、12298312"
+ },
+ {
+  "part": "film",
+  "title": "《夺冠之夜》· 实拍镜头（Mixkit）",
+  "author": "Mixkit",
+  "license": "Mixkit Stock Video Free License (https://mixkit.co/license/)",
+  "url": "https://mixkit.co/free-stock-video/close-up-shot-of-metallic-confetti-falling-over-a-black-99994/",
+  "modified": "各取 1–4 秒，裁切、调色，部分慢放，不带原声。",
+  "note": "片段编号：99994"
+ },
+ {
+  "part": "film",
+  "title": "《夺冠之夜》· 配乐 Race The Sun",
+  "author": "Scott Buckley",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "url": "https://www.scottbuckley.com.au/library/race-the-sun/",
+  "credit": "\"Race The Sun\" by Scott Buckley (www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: re-cut to 62 seconds, volume-adjusted.",
+  "modified": "重新剪短、调音量。"
+ },
+ {
+  "part": "film",
+  "title": "《完赛英雄》· 实拍镜头（Pexels）",
+  "author": "gürkan midyat / Mihriban Bşrı / Tetrakis Sphericon / Marek Piwnicki / Berk Özden / Mario Krimer / zeynep / Dmitry Varennikov / 정규송 Nui MALAMA",
+  "license": "Pexels License (https://www.pexels.com/license/)",
+  "url": "https://www.pexels.com/video/scenic-coastal-drive-at-sunset-in-europe-29492458/",
+  "modified": "各取 1–4 秒，裁切、调色，部分慢放，不带原声。",
+  "note": "片段编号：29492458、16067295、7691418、38297156、15344317、11280513、41538942、38908605、12803292、13382270、29373995"
+ },
+ {
+  "part": "film",
+  "title": "《完赛英雄》· 配乐 Simplicity",
+  "author": "Scott Buckley",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "url": "https://www.scottbuckley.com.au/library/simplicity/",
+  "credit": "\"Simplicity\" by Scott Buckley (www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: re-cut to 61.5 seconds, volume-adjusted.",
+  "modified": "重新剪短、调音量。"
+ },
+ {
+  "part": "film",
+  "title": "《暴雨出击》· 实拍镜头（Pexels）",
+  "author": "James Cheney / Ilya Klimenko / Orhan Namlı / Arto Suraj / Kelly / igor cokrlic / Wayne Speedy / Klaus / Evgenij Mikhailov / 정규송 Nui MALAMA / Nelson Axigoth / Major &Wang",
+  "license": "Pexels License (https://www.pexels.com/license/)",
+  "url": "https://www.pexels.com/video/dark-storm-clouds-rolling-timelapse-27583824/",
+  "modified": "各取 1–4 秒，裁切、调色，部分慢放，不带原声。",
+  "note": "片段编号：27583824、4312867、36023141、37872704、2491284、41565431、7949070、5378927、30284434、37050680、5843699、37984585"
+ },
+ {
+  "part": "film",
+  "title": "《暴雨出击》· 配乐 Failures of Infinity",
+  "author": "Nihilore",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "url": "https://www.nihilore.com/industrial",
+  "credit": "\"Failures of Infinity\" by Nihilore (www.nihilore.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: re-cut to 61.5 seconds, reverb tail added, volume-adjusted.",
+  "modified": "重新剪短、调音量。"
+ },
+ {
+  "part": "film",
+  "title": "《海底出发》· 实拍镜头（Pexels）",
+  "author": "Berk Özden / Engin Akyurt / Shobi anand / Tommy Shih / princess / H Graves / JUN HO LEE / Nidhi Shah / Giuseppe Di Maria / Hideyoshi isai / Andi saiful Sidik / Daniel Torobekov / Adrien JACTA / James Cheney / El der®",
+  "license": "Pexels License (https://www.pexels.com/license/)",
+  "url": "https://www.pexels.com/video/silhouette-of-a-man-and-a-child-walking-by-the-sea-at-sunset-11280513/",
+  "modified": "各取 1–4 秒，裁切、调色，部分慢放，不带原声。",
+  "note": "片段编号：11280513、7036654、7010443、9618898、39056887、40793438、8574769、34046687、34436225、35881802、34973477、33820869、3616330、28960567、31828491、39481485、5277928、40432354、2632737、37519121"
+ },
+ {
+  "part": "film",
+  "title": "《海底出发》· 配乐 Machinery of the Stars",
+  "author": "Scott Buckley",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "url": "https://www.scottbuckley.com.au/library/machinery-of-the-stars/",
+  "credit": "\"Machinery of the Stars\" by Scott Buckley (www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: re-cut to 63 seconds, volume-adjusted.",
+  "modified": "重新剪短、调音量。"
+ },
+ {
   "part": "fish、sea2-fish",
   "title": "Yellowtail, Brazil.JPG",
   "author": "Fernando Mistrorigo de Almeida",
@@ -1550,63 +1691,113 @@
  },
  {
   "part": "music",
-  "use": "intro",
-  "title": "Furious Freak",
-  "author": "Kevin MacLeod (incompetech.com)",
-  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Furious%20Freak.mp3",
+  "use": "main",
+  "title": "Propulsion",
+  "author": "Musca",
+  "url": "https://freemusicarchive.org/music/musca/luna-tick/propulsion/",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
-  "credit": "\"Furious Freak\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
-  "modified": "从原曲 31 秒（起势）剪到 71.9 秒，原曲 59.40–71.85 秒（8 小节）做成循环段；响度统一到 -16 LUFS（实测 -16.7），转 AAC 112kbps 立体声（public/music/intro.m4a）"
+  "credit": "\"Propulsion\" by Musca (freemusicarchive.org/music/musca), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed, looped and volume-adjusted.",
+  "modified": "截取原曲 68.45–120.95 秒；循环段是原曲 68.45–120.95 秒（28 小节），循环段尾部 0.35 秒与起点前的音乐交叉淡化；响度统一到 -14 LUFS（实测 -14.0），转 AAC 立体声（public/music/m3-main.m4a）"
  },
  {
   "part": "music",
-  "use": "menu",
-  "title": "Flying Kerfuffle",
-  "author": "Kevin MacLeod (incompetech.com)",
-  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Flying%20Kerfuffle.mp3",
-  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
-  "credit": "\"Flying Kerfuffle\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
-  "modified": "截取原曲 9.97–36.63 秒（16 小节）做成无缝循环，循环段尾部 0.417 秒与起点前的音乐等功率交叉淡化；响度统一到 -16 LUFS（实测 -16.1），转 AAC 112kbps 立体声（public/music/menu.m4a）"
+  "use": "garage",
+  "title": "Funked Up",
+  "author": "Joth",
+  "url": "https://opengameart.org/content/funked-up",
+  "license": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+  "credit": "\"Funked Up\" by Joth (opengameart.org/content/funked-up), CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Edited: trimmed, looped and volume-adjusted.",
+  "modified": "截取原曲 11.11–66.28 秒；循环段是原曲 11.11–66.28 秒（20 小节），循环段尾部 0.35 秒与起点前的音乐交叉淡化；响度统一到 -14 LUFS（实测 -14.1），转 AAC 立体声（public/music/m3-garage.m4a）"
  },
  {
   "part": "music",
-  "use": "race",
-  "title": "Exhilarate",
-  "author": "Kevin MacLeod (incompetech.com)",
-  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Exhilarate.mp3",
-  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
-  "credit": "\"Exhilarate\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
-  "modified": "截取原曲 31.44–65.32 秒（24 小节）做成无缝循环，循环段尾部 0.352 秒与起点前的音乐等功率交叉淡化；响度统一到 -16 LUFS（实测 -16.1），转 AAC 112kbps 立体声（public/music/race.m4a）"
+  "use": "tune",
+  "title": "Groovy Baby",
+  "author": "Jason Shaw (Audionautix)",
+  "url": "https://freemusicarchive.org/music/Jason_Shaw/Audionautix_Tech_Urban_Dance/RP-GroovyBaby/",
+  "license": "CC BY 3.0 US (https://creativecommons.org/licenses/by/3.0/us/)",
+  "credit": "\"Groovy Baby\" by Jason Shaw (audionautix.com), licensed under CC BY 3.0 US (https://creativecommons.org/licenses/by/3.0/us/). Edited: trimmed, looped and volume-adjusted.",
+  "modified": "截取原曲 18.75–82.75 秒；循环段是原曲 18.75–82.75 秒（32 小节），循环段尾部 0.35 秒与起点前的音乐交叉淡化；响度统一到 -14 LUFS（实测 -14.0），转 AAC 立体声（public/music/m3-tune.m4a）"
  },
  {
   "part": "music",
-  "use": "race2",
-  "title": "Upbeat Forever",
-  "author": "Kevin MacLeod (incompetech.com)",
-  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Upbeat%20Forever.mp3",
+  "use": "maps",
+  "title": "Motion Blur",
+  "author": "Nihilore",
+  "url": "https://www.nihilore.com/synthwave",
+  "license": "CC BY 4.0 (https://www.nihilore.com/license)",
+  "credit": "\"Motion Blur\" by Nihilore (www.nihilore.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed, looped and volume-adjusted.",
+  "modified": "截取原曲 25.41–84.48 秒；循环段是原曲 25.41–84.48 秒（32 小节），循环段尾部 0.35 秒与起点前的音乐交叉淡化；响度统一到 -14 LUFS（实测 -14.0），转 AAC 立体声（public/music/m3-maps.m4a）"
+ },
+ {
+  "part": "music",
+  "use": "book",
+  "title": "Quirky",
+  "author": "JMHBM (Beat Mekanik)",
+  "url": "https://freemusicarchive.org/music/beat-mekanik/single/quirky/",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
-  "credit": "\"Upbeat Forever\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
-  "modified": "截取原曲 7.61–54.44 秒（32 小节）做成无缝循环，循环段尾部 0.366 秒与起点前的音乐等功率交叉淡化；响度统一到 -16 LUFS（实测 -16.1），转 AAC 112kbps 立体声（public/music/race2.m4a）"
+  "credit": "\"Quirky\" by JMHBM / Beat Mekanik (freemusicarchive.org/music/beat-mekanik), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed, looped and volume-adjusted.",
+  "modified": "截取原曲 48.55–96.55 秒；循环段是原曲 48.55–96.55 秒（24 小节），循环段尾部 0.35 秒与起点前的音乐交叉淡化；响度统一到 -14 LUFS（实测 -14.0），转 AAC 立体声（public/music/m3-book.m4a）"
+ },
+ {
+  "part": "music",
+  "use": "city",
+  "title": "Dominator",
+  "author": "TeknoAXE",
+  "url": "https://teknoaxe.com/Link_Code_3.php?q=1744",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Dominator\" by TeknoAXE (teknoaxe.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed, looped and volume-adjusted.",
+  "modified": "截取原曲 64.11–128.11 秒；循环段是原曲 64.11–128.11 秒（48 小节），循环段尾部 0.35 秒与起点前的音乐交叉淡化；响度统一到 -14 LUFS（实测 -14.0），转 AAC 立体声（public/music/m3-city.m4a）"
+ },
+ {
+  "part": "music",
+  "use": "city2",
+  "title": "Sports FM",
+  "author": "Shane Ivers (Silverman Sound Studios)",
+  "url": "https://freemusicarchive.org/music/shane-ivers/single/sports-fm/",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Sports FM\" by Shane Ivers (silvermansound.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed, looped and volume-adjusted.",
+  "modified": "截取原曲 32.33–96.33 秒；循环段是原曲 32.33–96.33 秒（32 小节），循环段尾部 0.35 秒与起点前的音乐交叉淡化；响度统一到 -14 LUFS（实测 -14.0），转 AAC 立体声（public/music/m3-city2.m4a）"
  },
  {
   "part": "music",
   "use": "storm",
-  "title": "Blown Away",
-  "author": "Kevin MacLeod (incompetech.com)",
-  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Blown%20Away.mp3",
-  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
-  "credit": "\"Blown Away\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
-  "modified": "截取原曲 100.12–133.98 秒（24 小节）做成无缝循环，循环段尾部 0.352 秒与起点前的音乐等功率交叉淡化；响度统一到 -16 LUFS（实测 -16.0），转 AAC 112kbps 立体声（public/music/storm.m4a）"
+  "title": "Failures of Infinity",
+  "author": "Nihilore",
+  "url": "https://www.nihilore.com/industrial",
+  "license": "CC BY 4.0 (https://www.nihilore.com/license)",
+  "credit": "\"Failures of Infinity\" by Nihilore (www.nihilore.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed, looped and volume-adjusted.",
+  "modified": "截取原曲 296.09–364.66 秒；循环段是原曲 296.09–364.66 秒（48 小节），循环段尾部 0.35 秒与起点前的音乐交叉淡化；响度统一到 -14 LUFS（实测 -14.0），转 AAC 立体声（public/music/m3-storm.m4a）"
  },
  {
   "part": "music",
   "use": "sea",
-  "title": "Airship Serenity",
-  "author": "Kevin MacLeod (incompetech.com)",
-  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Airship%20Serenity.mp3",
+  "title": "Black Diamond",
+  "author": "Joth",
+  "url": "https://opengameart.org/content/black-diamond",
+  "license": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+  "credit": "\"Black Diamond\" by Joth (opengameart.org/content/black-diamond), CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Edited: trimmed, looped and volume-adjusted.",
+  "modified": "截取原曲 140.77–194.48 秒；循环段是原曲 140.77–194.48 秒（32 小节），循环段尾部 0.35 秒与起点前的音乐交叉淡化；响度统一到 -14 LUFS（实测 -14.0），转 AAC 立体声（public/music/m3-sea.m4a）"
+ },
+ {
+  "part": "music",
+  "use": "finish",
+  "title": "Race The Sun",
+  "author": "Scott Buckley",
+  "url": "https://www.scottbuckley.com.au/library/race-the-sun/",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
-  "credit": "\"Airship Serenity\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
-  "modified": "截取原曲 48.89–126.84 秒（24 小节）做成无缝循环，循环段尾部 0.5 秒与起点前的音乐等功率交叉淡化；响度统一到 -16 LUFS（实测 -16.0），转 AAC 112kbps 立体声（public/music/sea.m4a）"
+  "credit": "'Race The Sun' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au. Edited: trimmed, looped and volume-adjusted.",
+  "modified": "截取原曲 194.89–257.33 秒；循环段是原曲 194.89–257.33 秒（32 小节），循环段尾部 0.35 秒与起点前的音乐交叉淡化；响度统一到 -14 LUFS（实测 -14.0），转 AAC 立体声（public/music/m3-finish.m4a）"
+ },
+ {
+  "part": "music",
+  "use": "calm",
+  "title": "Calm Waters",
+  "author": "Purrple Cat",
+  "url": "https://freemusicarchive.org/music/purrple-cat/mellow-skies/calm-waters/",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Calm Waters\" by Purrple Cat (freemusicarchive.org/music/purrple-cat), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed, looped and volume-adjusted.",
+  "modified": "截取原曲 54.67–108.00 秒；循环段是原曲 54.67–108.00 秒（20 小节），循环段尾部 0.35 秒与起点前的音乐交叉淡化；响度统一到 -14 LUFS（实测 -14.0），转 AAC 立体声（public/music/m3-calm.m4a）"
  },
  {
   "part": "music",
@@ -2161,11 +2352,19 @@
  },
  {
   "part": "voice",
-  "title": "Qwen3-TTS-12Hz-1.7B-CustomVoice（语音合成模型，mlx 8bit 转换版），预设音色 Vivian（女声，全部提示、夸奖、动物介绍）和 Dylan（男声，赛车解说：开场、起跑、终点、冠军）",
+  "title": "Qwen3-TTS-12Hz-1.7B-CustomVoice（语音合成模型，mlx 8bit 转换版），预设音色 Vivian（中文女声：全部提示、夸奖、动物介绍）、Dylan（中文男声：赛车解说），英文版用预设音色 Aiden（美式英语男声：赛车解说，public/voice/en/）",
   "author": "Qwen Team, Alibaba Cloud；mlx 转换 mlx-community",
   "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice ；https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
   "license": "Apache-2.0（模型权重和代码；生成的语音可商用、可公开发布，需保留许可声明）",
-  "modified": "本机离线合成，只用模型自带的预设音色和文字语气要求，没有克隆任何真人声音；每句合成 2–4 遍，用语音识别挑读得最准的一遍；去头尾静音、响度统一到 -16 LUFS、峰值 ≤-1.5 dBFS，AAC 单声道 24kHz 48kbps。工具 tools/voice2.py"
+  "modified": "本机离线合成，只用模型自带的预设音色和文字语气要求，没有克隆任何真人声音；每句合成 2–4 遍，用语音识别挑读得最准的一遍；去头尾静音、响度统一到 -16 LUFS、峰值 ≤-1.5 dBFS，AAC 单声道 24kHz 48kbps。工具 tools/voice2.py。中文句子里的英文（Jayden、字母、iPad、Centre Road）不再改写成中文字，改用同一音色中英混说直接念，whisper 听写核对（.work/voice-en/fix_zh.py）。英文版：每句录 2–5 遍，用 whisper 对稿，挑词错率最低、语调起伏最大的一遍，后期同上（.work/voice-en/gen_en.py）"
+ },
+ {
+  "part": "voice",
+  "title": "Kokoro-82M（英文语音合成模型，mlx bf16 转换版），预设音色 af_heart（美式英语女声：英文版全部提示、夸奖、动物介绍，public/voice/en/）",
+  "author": "hexgrad；mlx 转换 mlx-community",
+  "url": "https://huggingface.co/hexgrad/Kokoro-82M ；https://huggingface.co/mlx-community/Kokoro-82M-bf16",
+  "license": "Apache-2.0（模型权重和代码；生成的语音可商用、可公开发布，需保留许可声明）",
+  "modified": "本机离线合成，只用模型自带的预设音色，没有克隆任何真人声音；Jayden、Clayton、Grand Prix、Centre 等词按音标标注读法；去头尾静音、响度 -16 LUFS、峰值 ≤-1.5 dBFS，AAC 单声道 24kHz 48kbps"
  },
  {
   "part": "voice",
@@ -2181,6 +2380,22 @@
   "author": "FunASR / k2-fsa",
   "url": "https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models",
   "license": "Apache-2.0",
+  "modified": "未改"
+ },
+ {
+  "part": "voice",
+  "title": "misaki（Kokoro 用的英文注音程序库，只用于生成，不进游戏；没用 espeak 兜底）",
+  "author": "hexgrad",
+  "url": "https://github.com/hexgrad/misaki",
+  "license": "Apache-2.0",
+  "modified": "未改"
+ },
+ {
+  "part": "voice",
+  "title": "whisper.cpp 和 Whisper large-v3-turbo 模型（语音识别，只用于核对英文读音，不进游戏）",
+  "author": "Georgi Gerganov 等；OpenAI",
+  "url": "https://github.com/ggml-org/whisper.cpp ；https://huggingface.co/openai/whisper-large-v3-turbo",
+  "license": "MIT",
   "modified": "未改"
  },
  {
