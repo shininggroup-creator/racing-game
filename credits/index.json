@@ -1844,6 +1844,46 @@
   "modified": "截取开头 8.6 秒，结尾 1.2 秒淡出；响度统一到 -16 LUFS（实测 -16.0），转 AAC 112kbps 立体声（public/music/win.m4a）"
  },
  {
+  "part": "music",
+  "use": "map_w",
+  "title": "Hot Roadway",
+  "author": "MintoDog",
+  "url": "https://opengameart.org/content/hot-roadway",
+  "license": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+  "credit": "\"Hot Roadway\" by MintoDog (opengameart.org/content/hot-roadway), CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Edited: trimmed, looped and volume-adjusted.",
+  "modified": "截取原曲 4.19–64.79 秒；循环段是原曲 4.49–64.49 秒（40 小节），循环段尾部 0.35 秒与起点前的音乐交叉淡化；响度统一到 -14 LUFS（实测 -14.0），转 AAC 立体声（public/music/m4-w.m4a）"
+ },
+ {
+  "part": "music",
+  "use": "map_g",
+  "title": "Who Likes to Party",
+  "author": "Kevin MacLeod (incompetech.com)",
+  "url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200075",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Who Likes to Party\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/ Edited: trimmed, looped and volume-adjusted.",
+  "modified": "截取原曲 59.71–134.15 秒；循环段是原曲 60.01–133.85 秒（36 小节），循环段尾部 0.35 秒与起点前的音乐交叉淡化；响度统一到 -14 LUFS（实测 -14.0），转 AAC 立体声（public/music/m4-g.m4a）"
+ },
+ {
+  "part": "music",
+  "use": "map_m",
+  "title": "Surf Riot",
+  "author": "joeBaxterWebb",
+  "url": "https://opengameart.org/content/surf-riot",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Surf Riot\" by joeBaxterWebb (opengameart.org/content/surf-riot), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed, looped and volume-adjusted.",
+  "modified": "截取原曲 12.83–64.29 秒；循环段是原曲 13.13–63.99 秒（32 小节），循环段尾部 0.35 秒与起点前的音乐交叉淡化；响度统一到 -14 LUFS（实测 -14.0），转 AAC 立体声（public/music/m4-m.m4a）"
+ },
+ {
+  "part": "music",
+  "use": "map_o",
+  "title": "Summer Highway Cruising",
+  "author": "TeknoAXE",
+  "url": "https://teknoaxe.com/Link_Code_3.php?q=1731",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "credit": "\"Summer Highway Cruising\" by TeknoAXE (teknoaxe.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed, looped and volume-adjusted.",
+  "modified": "截取原曲 95.72–196.32 秒；循环段是原曲 96.02–196.02 秒（50 小节），循环段尾部 0.35 秒与起点前的音乐交叉淡化；响度统一到 -14 LUFS（实测 -14.0），转 AAC 立体声（public/music/m4-o.m4a）"
+ },
+ {
   "part": "people",
   "title": "Microsoft Rocketbox Avatar Library（成人、孩子虚拟人 Female_Adult_01/02/04/05/08、Male_Adult_01/02/03/05/09、Female_Child_01/02、Male_Child_01/02）",
   "author": "Microsoft",
@@ -2431,6 +2471,278 @@
   "url": "https://github.com/ggml-org/whisper.cpp ；https://huggingface.co/openai/whisper-large-v3-turbo",
   "license": "MIT",
   "modified": "未改"
+ },
+ {
+  "part": "wild/tex/litter",
+  "title": "Poly Haven：Winter Leaves",
+  "author": "Dimitrios Savva（Poly Haven）",
+  "url": "https://polyhaven.com/a/winter_leaves",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "2K 原图缩到 1024 webp；粗糙度、AO、高度合进一张 _r（R=AO，G=粗糙度，B=高度）。用途：林下落叶土"
+ },
+ {
+  "part": "wild/tex/mudbank",
+  "title": "Poly Haven：Excavated Soil Wall",
+  "author": "Amal Kumar（Poly Haven）",
+  "url": "https://polyhaven.com/a/excavated_soil_wall",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "2K 原图缩到 1024 webp；粗糙度、AO、高度合进一张 _r（R=AO，G=粗糙度，B=高度）。用途：湿泥土坎"
+ },
+ {
+  "part": "wild/tex/mossrock",
+  "title": "Poly Haven：Rock Wall 02",
+  "author": "Rob Tuytel（Poly Haven）",
+  "url": "https://polyhaven.com/a/rock_wall_02",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "2K 原图缩到 1024 webp；粗糙度、AO、高度合进一张 _r（R=AO，G=粗糙度，B=高度）。用途：苔藓石"
+ },
+ {
+  "part": "wild/tex/sandstone",
+  "title": "Poly Haven：Cliff Side",
+  "author": "James Ray Cock, Jenelle van Heerden, Dario Barresi（Poly Haven）",
+  "url": "https://polyhaven.com/a/cliff_side",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "2K 原图缩到 1024 webp；粗糙度、AO、高度合进一张 _r（R=AO，G=粗糙度，B=高度）。用途：砂岩崖壁"
+ },
+ {
+  "part": "wild/tex/gravel",
+  "title": "Poly Haven：Rock Ground 02",
+  "author": "Rob Tuytel（Poly Haven）",
+  "url": "https://polyhaven.com/a/rock_ground_02",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "2K 原图缩到 1024 webp；粗糙度、AO、高度合进一张 _r（R=AO，G=粗糙度，B=高度）。用途：碎石路肩"
+ },
+ {
+  "part": "wild/tex/sandwet",
+  "title": "Poly Haven：Damp Beach Sand",
+  "author": "Dimitrios Savva（Poly Haven）",
+  "url": "https://polyhaven.com/a/damp_beach_sand",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "2K 原图缩到 1024 webp；粗糙度、AO、高度合进一张 _r（R=AO，G=粗糙度，B=高度）。用途：海滩湿沙"
+ },
+ {
+  "part": "wild/tex/sanddry",
+  "title": "Poly Haven：Dense Sand",
+  "author": "Dimitrios Savva（Poly Haven）",
+  "url": "https://polyhaven.com/a/dense_sand",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "2K 原图缩到 1024 webp；粗糙度、AO、高度合进一张 _r（R=AO，G=粗糙度，B=高度）。用途：海滩干沙"
+ },
+ {
+  "part": "wild/tex/reef",
+  "title": "Poly Haven：Rock Face 04",
+  "author": "Dimitrios Savva（Poly Haven）",
+  "url": "https://polyhaven.com/a/rock_face_04",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "2K 原图缩到 1024 webp；粗糙度、AO、高度合进一张 _r（R=AO，G=粗糙度，B=高度）。用途：礁石"
+ },
+ {
+  "part": "wild/tex/coastgrass",
+  "title": "Poly Haven：Grass Ground",
+  "author": "Charlotte Baglioni（Poly Haven）",
+  "url": "https://polyhaven.com/a/grass_ground",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "2K 原图缩到 1024 webp；粗糙度、AO、高度合进一张 _r（R=AO，G=粗糙度，B=高度）。用途：海边草坡"
+ },
+ {
+  "part": "wild/tex/asphalt",
+  "title": "ambientCG：Asphalt026C",
+  "author": "Lennart Demes（ambientCG）",
+  "url": "https://ambientcg.com/view?id=Asphalt026C",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "2K 原图缩到 1024 webp；粗糙度、AO、高度合进一张 _r。用途：旧沥青"
+ },
+ {
+  "part": "wild/tex/drygrass",
+  "title": "Poly Haven：Withered Grass",
+  "author": "Charlotte Baglioni（Poly Haven）",
+  "url": "https://polyhaven.com/a/withered_grass",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "2K 原图缩到 1024 webp；粗糙度、AO、高度合进一张 _r（R=AO，G=粗糙度，B=高度）。用途：干草地"
+ },
+ {
+  "part": "wild/sky/forest",
+  "title": "Poly Haven：Kloppenheim 03 (Pure Sky)",
+  "author": "Greg Zaal, Jarod Guest（Poly Haven）",
+  "url": "https://polyhaven.com/a/kloppenheim_03_puresky",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "4K HDR 缩成 1024×512 RGBE；太阳亮度封顶 12；另存 4096×512 云细节图 forest-hi.webp（格式同 public/tex/sky-hi.webp）。丹德农山森林图用"
+ },
+ {
+  "part": "wild/sky/coast",
+  "title": "Poly Haven：Kloofendal 38d Partly Cloudy (Pure Sky)",
+  "author": "Greg Zaal, Jarod Guest（Poly Haven）",
+  "url": "https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "同上，另存 coast-hi.webp。大洋路海边图用"
+ },
+ {
+  "part": "wild/snd/kookaburra",
+  "title": "Freesound 427327：Kookaburras in the Victorian Bush",
+  "author": "Sassaby（Freesound）",
+  "url": "https://freesound.org/people/Sassaby/sounds/427327/",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "取 0 秒起 27.5 秒，首尾 2.5 秒交叉淡化成循环，去低频、响度统一到 -20 LUFS，转 AAC。笑翠鸟群笑（维州林子里）"
+ },
+ {
+  "part": "wild/snd/lyrebird",
+  "title": "Freesound 646044：Lyrebird-FitzroyFalls-20220709.wav",
+  "author": "curmudgeon56（Freesound）",
+  "url": "https://freesound.org/people/curmudgeon56/sounds/646044/",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "取 47 秒起 32 秒，首尾 2.5 秒交叉淡化成循环，去低频、响度统一到 -21 LUFS，转 AAC。琴鸟鸣唱（学别的鸟叫）"
+ },
+ {
+  "part": "wild/snd/bellbird",
+  "title": "Freesound 322971：bellbirds (mostly)",
+  "author": "RevEwwEr（Freesound）",
+  "url": "https://freesound.org/people/RevEwwEr/sounds/322971/",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "取 140 秒起 33 秒，首尾 2.5 秒交叉淡化成循环，去低频、响度统一到 -22 LUFS，转 AAC。钟雀（叮叮的铃声鸟）"
+ },
+ {
+  "part": "wild/snd/windtrees",
+  "title": "Freesound 574549：Wind forest slow shifts fairly strong trees bright Irving Nature Park 190929.flac",
+  "author": "TRP（Freesound）",
+  "url": "https://freesound.org/people/TRP/sounds/574549/",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "取 2 秒起 36 秒，首尾 2.5 秒交叉淡化成循环，去低频、响度统一到 -24 LUFS，转 AAC。风穿过树林（循环）"
+ },
+ {
+  "part": "wild/snd/waves",
+  "title": "Freesound 623052：Ocean Waves on Beach",
+  "author": "goochiano（Freesound）",
+  "url": "https://freesound.org/people/goochiano/sounds/623052/",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "取 20 秒起 36 秒，首尾 2.5 秒交叉淡化成循环，去低频、响度统一到 -21 LUFS，转 AAC。海浪拍沙滩（循环）"
+ },
+ {
+  "part": "wild/snd/gulls",
+  "title": "Freesound 201284：surf waves seagulls australia",
+  "author": "moto_harmony（Freesound）",
+  "url": "https://freesound.org/people/moto_harmony/sounds/201284/",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "取 3 秒起 38 秒，首尾 2.5 秒交叉淡化成循环，去低频、响度统一到 -22 LUFS，转 AAC。澳洲海滩：浪声和海鸥"
+ },
+ {
+  "part": "wild/snd/surffar",
+  "title": "Freesound 837248：Distant Waves on Beach",
+  "author": "bdgdoherty（Freesound）",
+  "url": "https://freesound.org/people/bdgdoherty/sounds/837248/",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "取 50 秒起 36 秒，首尾 2.5 秒交叉淡化成循环，去低频、响度统一到 -26 LUFS，转 AAC。远处的浪声（悬崖上的路听到的）"
+ },
+ {
+  "part": "wild/plants/bark_ash",
+  "title": "Poly Haven：Bark Blue gum",
+  "author": "Dimitrios Savva（Poly Haven）",
+  "url": "https://polyhaven.com/a/bark_bluegum",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "调成山灰桉上半截的浅灰白色，1024 webp"
+ },
+ {
+  "part": "wild/plants/bark_stock",
+  "title": "Poly Haven：Eucalyptus Bark",
+  "author": "Charlotte Baglioni（Poly Haven）",
+  "url": "https://polyhaven.com/a/eucalyptus_bark",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "提亮、往灰褐靠，512 webp；山灰桉下半截粗皮（“袜子”）和树蕨树干"
+ },
+ {
+  "part": "wild/plants/fern",
+  "title": "Poly Haven：Fern 02",
+  "author": "Rob Tuytel, Rico Cilliers（Poly Haven）",
+  "url": "https://polyhaven.com/a/fern_02",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "扫描网格原样放进 plants.gltf（fern1–3，各自居中、放大到 1.7–2.4 米宽）；贴图带透明缩到 1024 webp"
+ },
+ {
+  "part": "wild/plants/foliage",
+  "title": "ambientCG：LeafSet013",
+  "author": "Lennart Demes（ambientCG）",
+  "url": "https://ambientcg.com/view?id=LeafSet013",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "叶片、草叶、草穗抠出来重新上色，用脚本拼成桉树枝叶簇、灌木叶团、草丛（foliage.webp 图集）"
+ },
+ {
+  "part": "wild/plants/foliage",
+  "title": "ambientCG：LeafSet020",
+  "author": "Lennart Demes（ambientCG）",
+  "url": "https://ambientcg.com/view?id=LeafSet020",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "叶片、草叶、草穗抠出来重新上色，用脚本拼成桉树枝叶簇、灌木叶团、草丛（foliage.webp 图集）"
+ },
+ {
+  "part": "wild/plants/foliage",
+  "title": "ambientCG：Foliage001",
+  "author": "Lennart Demes（ambientCG）",
+  "url": "https://ambientcg.com/view?id=Foliage001",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "叶片、草叶、草穗抠出来重新上色，用脚本拼成桉树枝叶簇、灌木叶团、草丛（foliage.webp 图集）"
+ },
+ {
+  "part": "wild/plants/foliage",
+  "title": "ambientCG：Foliage002",
+  "author": "Lennart Demes（ambientCG）",
+  "url": "https://ambientcg.com/view?id=Foliage002",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "叶片、草叶、草穗抠出来重新上色，用脚本拼成桉树枝叶簇、灌木叶团、草丛（foliage.webp 图集）"
+ },
+ {
+  "part": "wild/plants/foliage",
+  "title": "ambientCG：Foliage003",
+  "author": "Lennart Demes（ambientCG）",
+  "url": "https://ambientcg.com/view?id=Foliage003",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "叶片、草叶、草穗抠出来重新上色，用脚本拼成桉树枝叶簇、灌木叶团、草丛（foliage.webp 图集）"
+ },
+ {
+  "part": "wild/plants/foliage",
+  "title": "ambientCG：Foliage004",
+  "author": "Lennart Demes（ambientCG）",
+  "url": "https://ambientcg.com/view?id=Foliage004",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "叶片、草叶、草穗抠出来重新上色，用脚本拼成桉树枝叶簇、灌木叶团、草丛（foliage.webp 图集）"
+ },
+ {
+  "part": "wild/plants/foliage",
+  "title": "ambientCG：Foliage006",
+  "author": "Lennart Demes（ambientCG）",
+  "url": "https://ambientcg.com/view?id=Foliage006",
+  "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": "叶片、草叶、草穗抠出来重新上色，用脚本拼成桉树枝叶簇、灌木叶团、草丛（foliage.webp 图集）"
+ },
+ {
+  "part": "wild/plants/models",
+  "title": "野外植物模型（自制）",
+  "author": "本项目（脚本 city-src/wild_plants_x.mjs）",
+  "url": "",
+  "license": "自制",
+  "modified": "树干、枝、叶片位置全部由脚本生成，贴图用上面几条的照片；远处立牌 far_*.webp 是这些模型的平光渲染"
+ },
+ {
+  "part": "wild/sea/water",
+  "title": "海面法线（自制）",
+  "author": "本项目（脚本 city-src/wild_sea_x.py）",
+  "url": "",
+  "license": "自制",
+  "modified": "Phillips 海浪谱 + 傅里叶变换生成，可平铺"
+ },
+ {
+  "part": "wild/sea/video",
+  "title": "Wikimedia Commons：Aerial view of sand beach. Top view sea waves. Drone footage",
+  "author": "Nature video, HD - 4K（YouTube，经 Wikimedia Commons）",
+  "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_sand_beach._Top_view_sea_waves._Drone_footage.webm",
+  "license": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+  "modified": "取 20–25 秒做岸边白浪 24 帧动画（只留泡沫，转灰度，首尾交叉淡化循环）；取 31 秒一帧做可平铺泡沫图；24 秒一帧做颜色参考 ref.jpg"
+ },
+ {
+  "part": "wild/index",
+  "title": "野外图素材清单（自制）",
+  "author": "本项目（脚本 city-src/wild_index_x.py）",
+  "url": "",
+  "license": "自制",
+  "modified": "每个素材的文件、现实尺寸、朝向、用途"
  },
  {
   "part": "wx",
