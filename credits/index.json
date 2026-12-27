@@ -3127,6 +3127,14 @@
   "modified": "树皮做成能接上的平铺图；叶子图是一片片叶子的高低图，近处用来镂空叶团"
  },
  {
+  "part": "wild/snd/rail_whistle",
+  "title": "Wikimedia Commons：Parovoz sound.ogg（蒸汽机车汽笛）",
+  "author": "Alex Alex Lep（Wikimedia Commons 用户，自己录的）",
+  "url": "https://commons.wikimedia.org/wiki/File:Parovoz_sound.ogg",
+  "license": "Public domain（作者放弃版权，Commons 标为 PD）",
+  "modified": "去掉开头静音、尾巴 0.25 秒淡出、响度统一到 -16 LUFS，转成 44.1kHz 单声道 AAC 64k m4a（28KB）。用途：e 图小火车开车和玩家追上来时鸣笛"
+ },
+ {
   "part": "wx",
   "title": "天气和车身特效（雨丝、雨幕、地面水花和薄雾、湿路面和水坑倒影、雨点涟漪、两段式闪电、阵风、云影、车灯光晕、挡风玻璃水珠、车漆清漆层和金属细闪、海底车身环境色、轮胎烟、排气热气、回火火花、积水水幕）",
   "author": "本项目自己写的程序（src/wx.js），没有用外部素材",

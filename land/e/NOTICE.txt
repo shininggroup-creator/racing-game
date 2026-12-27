@@ -1,0 +1,73 @@
+OpenStreetMap (Overpass API, snapshot 2026-12-27)
+© OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/
+https://overpass-api.de/ — 惠灵顿路（Wellington Road，C413）和贝尔格雷夫–根布鲁克路选线、弧线还原、倒圆和 5 米重采样；路口、限速、让行/停车/信号灯、公交站、停车场、野餐区，附近道路、窄轨铁路、溪流、湖和水库、水塘、堆石坝、建筑轮廓、土地利用、围栏、树行、电线；简化和量化。衍生地图数据库按 ODbL 1.0 提供。只保留公共路名和公共地标名，住宅和店铺不写名字和门牌。
+
+Vicmap Elevation DEM 10m (Vicmap as a Service, accessed 2026-12-27)
+© State of Victoria (Department of Transport and Planning)
+https://discover.data.vic.gov.au/dataset/vicmap-elevation-dem-10m
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+路面纵断面（中值去尖、涵洞处补平、高斯平滑、坡度变化限制）、路边 5 米精细地形（路面两侧切方、填方接回山坡，水塘压低、岸边垫高）、30 米中景和 110 米远景地形；插值和量化。
+
+Vicmap Vegetation Tree Urban (Vicmap as a Service, accessed 2026-12-27)
+© State of Victoria (Department of Transport and Planning)
+https://discover.data.vic.gov.au/dataset/vicmap-vegetation-tree-urban-rest-api
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+LiDAR 单木位置、树高、冠半径：生成冠层高度栅格和路边 60 米内单木表；去重、筛掉压在路面和房子上的、量化。
+
+Vicmap Vegetation Tree Extent (Vicmap as a Service, accessed 2026-12-27)
+© State of Victoria (Department of Transport and Planning)
+https://discover.data.vic.gov.au/dataset/vicmap-as-a-service-vaas
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+树冠范围切片：按 10 米格子算覆盖率，和 OSM 土地利用合成地面覆盖。桉树林 / 蕨类湿林的区分是按海拔和沟谷推断，不是测量结果。
+
+Vicmap Property — Vicmap_Parcel (Vicmap as a Service, accessed 2026-12-27)
+© State of Victoria (Department of Transport and Planning)
+https://discover.data.vic.gov.au/dataset/vicmap-property-rest-api
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+只用地块边界的几何（不取任何属性），量出路两边路权边界的位置，用来放路边围栏线。
+
+Microsoft Global ML Building Footprints, Australia (2026-02-03)
+© Microsoft
+https://github.com/microsoft/GlobalMLBuildingFootprints
+CDLA Permissive 2.0 https://cdla.dev/permissive-2-0/
+只补 OSM 没画的房子（src 写着 ms 的）和房子高度；简化和量化。
+
+推算内容（不是测量数据）：围栏的样式；全部护栏（OSM 在这条路边没有护栏记录，按路外侧地形落差和湖边推算）；环岛、袋鼠、路滑、棕色旅游牌的位置；没有单木数据的林地树高（按本图同类实测中位数）；水塘深度。
+
+Community Data License Agreement - Permissive - Version 2.0
+
+This is the Community Data License Agreement - Permissive, Version 2.0 (the "agreement"). Data Provider(s) and Data Recipient(s) agree as follows:
+
+1. Provision of the Data
+
+1.1. A Data Recipient may use, modify, and share the Data made available by Data Provider(s) under this agreement if that Data Recipient follows the terms of this agreement.
+
+1.2. This agreement does not impose any restriction on a Data Recipient's use, modification, or sharing of any portions of the Data that are in the public domain or that may be used, modified, or shared under any other legal exception or limitation.
+
+2. Conditions for Sharing Data
+
+2.1. A Data Recipient may share Data, with or without modifications, so long as the Data Recipient makes available the text of this agreement with the shared Data.
+
+3. No Restrictions on Results
+
+3.1. This agreement does not impose any restriction or obligations with respect to the use, modification, or sharing of Results.
+
+4. No Warranty; Limitation of Liability
+
+4.1. All Data Recipients receive the Data subject to the following terms:
+
+THE DATA IS PROVIDED ON AN "AS IS" BASIS, WITHOUT REPRESENTATIONS, WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED INCLUDING, WITHOUT LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
+
+NO DATA PROVIDER SHALL HAVE ANY LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING WITHOUT LIMITATION LOST PROFITS), HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE DATA OR RESULTS, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+5. Definitions
+
+5.1. "Data" means the material received by a Data Recipient under this agreement.
+
+5.2. "Data Provider" means any person who is the source of Data provided under this agreement and in reliance on a Data Recipient's agreement to its terms.
+
+5.3. "Data Recipient" means any person who receives Data directly or indirectly from a Data Provider and agrees to the terms of this agreement.
+
+5.4. "Results" means any outcome obtained by computational analysis of Data, including for example machine learning models and models' insights.
