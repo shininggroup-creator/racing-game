@@ -334,6 +334,40 @@
   "modified": "全部在 src/env/city/ground.js 的着色器和几何里生成"
  },
  {
+  "part": "city-king-signs",
+  "title": "Noto Serif CJK SC（只取用到的字）",
+  "author": "Adobe / Google",
+  "url": "https://github.com/notofonts/noto-cjk",
+  "license": "SIL Open Font License 1.1",
+  "modified": "Black 字重，只保留格伦韦弗利招牌上用到的约 460 个字，转成 WOFF（cityart/king/kserif.woff）"
+ },
+ {
+  "part": "city-king-signs",
+  "title": "Kingsway 店招、菜单、海报、路牌",
+  "author": "Jayden 车队（程序在游戏里现画）",
+  "url": "",
+  "license": "自制",
+  "modified": "全部用代码画出，没有照片；店名、电话、门牌、徽标都是虚构的"
+ },
+ {
+  "part": "city-king",
+  "title": "Kingsway 店面墙面图集（砖、抹灰、波纹板、瓷砖、人行道砖）",
+  "author": "Poly Haven / ambientCG 作者（见 cityart.json 里 Brick Wall、White Plaster、Corrugated Iron、Rectangular Facade Tiles 等条目）",
+  "url": "https://polyhaven.com/",
+  "license": "CC0-1.0",
+  "file": "public/cityart/king/wall_c.webp, wall_n.webp, wall_r.webp, walls.json",
+  "modified": "用游戏里已有的 cityart/tex 贴图重新拼成 4×2 图集（tools/king-walls.py），缩放、压平、转 webp"
+ },
+ {
+  "part": "city-king",
+  "title": "Kingsway 店内照片图集（火锅、烧腊、点心、奶茶、面馆等 24 种店内）",
+  "author": "Jayden 车队用图像生成工具制作（Kingsway 组）",
+  "url": "",
+  "license": "自制（AI 生成）",
+  "file": "public/cityart/king/rooms.webp, rooms.json",
+  "modified": "AI 生成的虚构店内照片，人物、店名、品牌都是虚构的；裁成 384×256 拼图集，转 webp（tools/king-rooms.py）"
+ },
+ {
   "part": "city/landmarks 地标材质图集",
   "title": "16 张 AI 生成的材质底图，拼成一张 public/cityart/landmark.webp（2048×2048）+ landmark.json：清水混凝土、桥护板、深灰墙板、红砖菱形花墙、米黄砖带窗墙、奶油色带窗墙、竖百叶、波纹铝板、青绿玻璃幕墙、木条板、铺地砖、大学混凝土楼立面、店面、站厅玻璃隔断、车厢侧面、车头",
   "author": "Jayden 车队 · AI 生成（用图像生成工具按文字描述画的底图）",
