@@ -2143,6 +2143,22 @@
  },
  {
   "part": "race",
+  "title": "观众照片人物库 public/people/ph/（近处大图 nc0–nc2、na、nf，远处小图 fc、fa、ff，ph.json）",
+  "author": "本项目素材师（图像生成，虚构人物）",
+  "url": "",
+  "license": "本项目自有（AI 生成）",
+  "modified": "80 个 AI 生成的虚构人物 × 5 个姿势（看、举手机/指、鼓掌、半举手、欢呼），外加旧图集 real.webp 里 54 个同样是 AI 生成的人；一人一格切开、按脚对齐、鞋上的标记磨掉、算出身体厚度和光流（photo/split5.py、photo/pack5.py）。游戏里一人一张卡片，各自的钟、姿势之间用光流过渡，按太阳和棚顶算光。没有任何真人照片"
+ },
+ {
+  "part": "race",
+  "title": "裁判、技师、摄影师小图集 public/people/staff.webp",
+  "author": "本项目素材师（图像生成，虚构人物）",
+  "url": "",
+  "license": "本项目自有（AI 生成）",
+  "modified": "从 public/people/real.webp 里只裁出这 11 个人（photo/staff.py）；站着不动，只有旗子摆"
+ },
+ {
+  "part": "race",
   "title": "维修房正面照片 public/cityart/photo/race_garage.webp",
   "author": "本项目素材师（图像生成）",
   "url": "",
